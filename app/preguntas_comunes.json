@@ -108,7 +108,7 @@
    "tema_nombre": "La Constitución española",
    "pregunta": "¿Qué es la moción de censura?",
    "opciones": [
-    "Una crítica del Senado al Gobierno, sin efectos jurídicos sobre su continuidad en el cargo",
+    "Una crítica del Senado al Gobierno",
     "Un mecanismo por el que las Cortes Generales deciden la disolución anticipada del Congreso",
     "El procedimiento por el que el Congreso exige la responsabilidad política del Gobierno",
     "Una propuesta de ley que presenta la oposición para sustituir una norma aprobada por el Gobierno"
@@ -538,7 +538,7 @@
    "pregunta": "Según el artículo 1.3 de la Constitución, la forma política del Estado español es:",
    "opciones": [
     "La Monarquía absoluta, en la que el Rey ejerce de manera directa el poder legislativo y el ejecutivo",
-    "La República parlamentaria, con un Presidente elegido por las Cortes Generales y con funciones de Jefe del Estado",
+    "La República parlamentaria",
     "La Monarquía parlamentaria, cuyo titular es el Rey como Jefe del Estado",
     "El Estado federal, formado por Comunidades con soberanía propia y con una Constitución en cada una"
    ],
@@ -554,7 +554,7 @@
    "tema_nombre": "La Constitución española",
    "pregunta": "La soberanía nacional, según el artículo 1.2 de la Constitución, reside en:",
    "opciones": [
-    "El Gobierno de la Nación, que la ejerce en nombre del Rey y con el refrendo de las Cortes Generales",
+    "El Gobierno de la Nación",
     "El Rey, como símbolo de la unidad y de la permanencia del Estado y titular único de la soberanía",
     "El pueblo español, del que emanan los poderes del Estado",
     "Las Cortes Generales, que la ejercen en exclusiva y la delegan en el Gobierno cuando lo estiman necesario"
@@ -572,7 +572,7 @@
    "pregunta": "La reforma total de la Constitución, o una reforma parcial que afecte al Título Preliminar, al Capítulo II Sección primera del Título I o al Título II, sigue el procedimiento:",
    "opciones": [
     "De simple mayoría absoluta del Congreso de los Diputados, seguida de la aprobación del Senado en el plazo de dos meses",
-    "De decreto-ley dictado por el Gobierno en caso de extraordinaria y urgente necesidad, con convalidación posterior del Congreso",
+    "De decreto-ley dictado por el Gobierno en caso de extraordinaria y urgente necesidad",
     "Agravado del artículo 168: dos tercios de cada Cámara, disolución de las Cortes, ratificación y referéndum",
     "Ordinario del artículo 167, con mayoría de tres quintos de cada Cámara y posible referéndum a petición de una décima parte"
    ],
@@ -707,7 +707,7 @@
    "tema_nombre": "La Constitución española",
    "pregunta": "Según el artículo 103 de la Constitución, la Administración Pública sirve con objetividad los intereses generales y actúa de acuerdo con los principios de:",
    "opciones": [
-    "Libre mercado, competencia entre servicios y rentabilidad económica, con sometimiento solo a los reglamentos de cada departamento",
+    "Libre mercado, competencia entre servicios y rentabilidad económica",
     "Discrecionalidad e independencia respecto del Gobierno, con sometimiento exclusivo a los criterios de sus responsables técnicos",
     "Eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho",
     "Jerarquía y secreto de las actuaciones administrativas, con sometimiento a las instrucciones internas de cada ministerio"
@@ -776,7 +776,7 @@
     "Cada empresario o empresaria, con obligaciones específicas según el tamaño de su plantilla",
     "El Gobierno de la Nación, que aplica directamente los planes de igualdad en cada centro de trabajo del país",
     "Los empleados y empleadas, que deben elaborar por su cuenta el diagnóstico y las medidas de igualdad",
-    "Un organismo privado de certificación, elegido libremente por cada empresa para gestionar su política de igualdad"
+    "Un organismo privado de certificación"
    ],
    "correcta": 0,
    "explicacion": "Art. 42-45: empresario debe promover igualdad.",
@@ -826,7 +826,7 @@
    "pregunta": "¿Cuál es el objetivo principal de la Ley Orgánica 3/2007?",
    "opciones": [
     "Garantizar la igualdad de trato y oportunidades entre hombres y mujeres",
-    "Favorecer a las mujeres en todos los ámbitos de la vida económica, laboral y social, con preferencia absoluta",
+    "Favorecer a las mujeres en todos los ámbitos de la vida económica",
     "Eliminar a los hombres de los puestos de responsabilidad en las empresas y en las Administraciones Públicas",
     "Crear un régimen jurídico especial para las mujeres, con derechos que no se reconocen a los hombres"
    ],
@@ -842,7 +842,7 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "¿Qué se entiende por discriminación directa según la Ley de Igualdad?",
    "opciones": [
-    "La diferencia de salarios entre hombres y mujeres en un mismo grupo profesional, aunque tenga causa objetiva",
+    "La diferencia de salarios entre hombres y mujeres en un mismo grupo profesional",
     "Tratar a una persona de manera menos favorable que a otra en situación comparable por razón de sexo",
     "Cualquier conducta que cause daño a una persona en el ámbito laboral, con independencia de su causa o motivo",
     "Las medidas de acción positiva que adoptan los poderes públicos para corregir desigualdades de hecho entre sexos"
@@ -859,7 +859,7 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "¿Qué se entiende por discriminación indirecta en la Ley de Igualdad?",
    "opciones": [
-    "La diferencia en la experiencia laboral de los trabajadores, que justifica un trato distinto en el salario",
+    "La diferencia en la experiencia laboral de los trabajadores",
     "La discriminación deliberada de una persona por su sexo, ejercida de forma expresa y manifiesta por el empresario",
     "Una disposición, criterio o práctica aparentemente neutra que sitúa a personas de un sexo en desventaja",
     "La edad de los trabajadores como criterio para decidir los ascensos dentro de la plantilla de una empresa"
@@ -897,7 +897,7 @@
     "El rechazo de una persona al acoso sexual, que da lugar a un trato favorable en su carrera profesional",
     "Un comportamiento por razón del sexo de una persona que busca atentar contra su dignidad",
     "La falta de representación equilibrada de mujeres y hombres en los consejos de administración de las empresas",
-    "La diferencia entre salarios de hombres y mujeres por trabajos de igual valor, tras aplicar la antigüedad"
+    "La diferencia entre salarios de hombres y mujeres por trabajos de igual valor"
    ],
    "correcta": 1,
    "explicacion": "El artículo 7.2 define acoso por razón de sexo como el comportamiento relacionado con el sexo de una persona que tiene el propósito o efecto de atentar contra su dignidad.",
@@ -911,7 +911,7 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "¿Qué es un Plan de Igualdad según la Ley?",
    "opciones": [
-    "Un programa de ayudas dirigido exclusivamente a las mujeres, que se financia con los presupuestos de la empresa",
+    "Un programa de ayudas dirigido exclusivamente a las mujeres",
     "Una sanción que se impone a las empresas que han sido condenadas por discriminación en un procedimiento",
     "Un conjunto de medidas dirigidas a alcanzar la igualdad de trato y oportunidades",
     "Un documento orientativo, sin carácter vinculante, que las empresas pueden adoptar o ignorar cuando lo estimen"
@@ -929,7 +929,7 @@
    "pregunta": "¿Quién es responsable de vigilar el cumplimiento de la igualdad en la Administración Pública?",
    "opciones": [
     "Ninguno en particular, pues la vigilancia se deja a la iniciativa de cada empleado público en su servicio",
-    "Solo los directivos de cada unidad administrativa, que responden ante el Consejo de Ministros de su gestión",
+    "Solo los directivos de cada unidad administrativa",
     "La Inspección de Trabajo y Seguridad Social, que es la única entidad con competencia para vigilar el cumplimiento",
     "El órgano competente en materia de igualdad de la Administración correspondiente"
    ],
@@ -965,7 +965,7 @@
     "Presencia equilibrada, con cada sexo entre el 40 % y el 60 %",
     "No existe ningún requisito específico, pues se deja a la libre decisión de cada órgano en su composición",
     "Un 50 % de hombres y un 50 % de mujeres, exactamente y de forma obligatoria en todos los casos",
-    "Un mínimo del 30 % del sexo subrepresentado, con carácter orientativo y sin que sea exigible a los órganos"
+    "Un mínimo del 30 % del sexo subrepresentado"
    ],
    "correcta": 0,
    "explicacion": "La disposición adicional primera de la LO 3/2007 define la composición equilibrada: las personas de cada sexo no superan el 60 % ni son menos del 40 %.",
@@ -979,7 +979,7 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "Según el TREBEP (art. 49), tras el Real Decreto-ley 9/2025, ¿cuál es la duración del permiso por nacimiento del progenitor distinto de la madre biológica?",
    "opciones": [
-    "16 semanas, como establecía la regulación anterior, antes de las reformas aprobadas en el año 2025",
+    "16 semanas, como establecía la regulación anterior",
     "19 semanas, igual que el permiso de la madre biológica",
     "15 días de permiso, ampliables a un mes cuando existan hijos menores a cargo del empleado público",
     "17 semanas, dos menos que las que corresponden a la madre biológica, según la modificación del año 2025"
@@ -997,7 +997,7 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "¿A quién compete establecer políticas de igualdad en las Administraciones Públicas?",
    "opciones": [
-    "Únicamente a los órganos de la Administración local, que son los más cercanos a la ciudadanía y a sus necesidades",
+    "Únicamente a los órganos de la Administración local",
     "A las organizaciones privadas que trabajan en el sector de la igualdad, mediante convenios con el Estado",
     "A cada Administración Pública, en su ámbito de competencias",
     "Solo al Gobierno central, que las establece con carácter obligatorio para todas las demás Administraciones"
@@ -1017,7 +1017,7 @@
     "Una diferencia en el nivel educativo de hombres y mujeres, medida en los distintos tramos de la formación reglada",
     "Una diferencia injustificada en la remuneración entre hombres y mujeres",
     "La falta de experiencia de un trabajador en el puesto, que se compensa con un complemento salarial temporal",
-    "Una diferencia de edad entre los empleados de una misma empresa, que se refleja en los tramos de antigüedad"
+    "Una diferencia de edad entre los empleados de una misma empresa"
    ],
    "correcta": 1,
    "explicacion": "La brecha salarial es la diferencia de retribución entre hombres y mujeres por trabajo de igual valor, siendo objeto especial de prevención en la Ley.",
@@ -1086,7 +1086,7 @@
    "opciones": [
     "Se trata de manera menos favorable a una mujer por razón de su embarazo o de su maternidad en el trabajo habitual",
     "Una disposición, criterio o práctica aparentemente neutros desfavorece a un sexo, salvo justificación objetiva",
-    "Se produce cualquier trato desfavorable en el ámbito laboral, con independencia de su causa o de su motivo concreto",
+    "Se produce cualquier trato desfavorable en el ámbito laboral",
     "Un superior jerárquico realiza comportamientos de naturaleza sexual hacia una persona que está a su cargo directo"
    ],
    "correcta": 1,
@@ -1221,7 +1221,7 @@
    "pregunta": "Según el artículo 19 de la LO 3/2007, los proyectos de disposiciones de carácter general deberán incorporar:",
    "opciones": [
     "Una encuesta de satisfacción de los ciudadanos sobre los servicios públicos que afecta la futura norma",
-    "Un anexo presupuestario únicamente, con la estimación del gasto público derivado de la futura disposición",
+    "Un anexo presupuestario únicamente",
     "Un informe sobre su impacto por razón de género",
     "Un estudio de mercado sobre los sectores económicos que podrían resultar afectados por la nueva regulación"
    ],
@@ -1238,7 +1238,7 @@
    "pregunta": "Los derechos de conciliación de la vida personal, familiar y laboral, según el artículo 44 de la LO 3/2007:",
    "opciones": [
     "Solo se aplican en el sector público, quedando las empresas privadas al margen de esa regulación específica de conciliación",
-    "Se reconocen únicamente a las mujeres, que son quienes asumen mayoritariamente las responsabilidades familiares en la práctica",
+    "Se reconocen únicamente a las mujeres",
     "Se limitan al permiso de lactancia, sin que existan otros derechos de conciliación reconocidos en la ley orgánica",
     "Se reconocerán a trabajadores y trabajadoras para asumir equilibradamente las responsabilidades familiares"
    ],
@@ -1323,7 +1323,7 @@
    "pregunta": "El condicionamiento de un derecho o expectativa de derecho a la aceptación de una situación de acoso sexual o por razón de sexo se considera:",
    "opciones": [
     "Una falta administrativa leve, sancionable únicamente con un apercibimiento por escrito del superior jerárquico competente",
-    "Una cuestión ajena a la LO 3/2007, que queda regulada en exclusiva por el Código Penal y por el Estatuto de los Trabajadores",
+    "Una cuestión ajena a la LO 3/2007",
     "Un acto lícito si lo consiente la persona afectada, incluso cuando exista una relación de dependencia jerárquica entre ambas",
     "Un acto de discriminación por razón de sexo"
    ],
@@ -1355,7 +1355,7 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "¿Cómo se estructura el II Plan de Igualdad del Ayuntamiento de Zaragoza?",
    "opciones": [
-    "3 ejes, 10 líneas de actuación, 20 objetivos específicos y 40 acciones concretas en el conjunto del plan",
+    "3 ejes, 10 líneas de actuación",
     "5 ejes, 12 líneas de actuación, 25 objetivos específicos y 50 acciones concretas en el conjunto del plan",
     "4 ejes, 8 líneas de actuación, 16 objetivos específicos y 30 acciones concretas en el conjunto del plan",
     "4 ejes, 12 líneas, 21 objetivos específicos y 44 acciones"
@@ -1481,7 +1481,7 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "Según el diagnóstico de la plantilla del II Plan de Igualdad (datos de 2019), ¿cómo se repartía la plantilla municipal por sexos?",
    "opciones": [
-    "50 % hombres y 50 % mujeres, con una plantilla paritaria en todos los grupos y en todas las áreas municipales",
+    "50 % hombres y 50 % mujeres",
     "63,3 % hombres y 36,7 % mujeres",
     "36,7 % hombres y 63,3 % mujeres, con un predominio de mujeres en la plantilla del conjunto del Ayuntamiento",
     "87 % hombres y 13 % mujeres, con un predominio casi absoluto de hombres en la plantilla del Ayuntamiento"
@@ -1619,7 +1619,7 @@
    "tema_nombre": "El Estatuto de Autonomía de Aragón",
    "pregunta": "¿Quién es el jefe del Ejecutivo autonómico?",
    "opciones": [
-    "El Presidente de las Cortes de Aragón, que además dirige la acción del Gobierno y coordina a los consejeros",
+    "El Presidente de las Cortes de Aragón",
     "El Senador de Aragón, que representa a la Comunidad Autónoma ante el Gobierno de la Nación y preside su Gobierno",
     "El Alcalde de Zaragoza, por ser la capital de la Comunidad y presidir la Diputación General de Aragón",
     "El Presidente de la Comunidad Autónoma"
@@ -1704,7 +1704,7 @@
    "tema_nombre": "El Estatuto de Autonomía de Aragón",
    "pregunta": "¿Qué es el Título Preliminar del Estatuto de Autonomía de Aragón?",
    "opciones": [
-    "Normas sobre elecciones a las Cortes de Aragón, que regulan el sistema electoral y la duración de la legislatura",
+    "Normas sobre elecciones a las Cortes de Aragón",
     "Las disposiciones finales del Estatuto, que regulan su entrada en vigor y la derogación de las normas anteriores",
     "Disposiciones generales que establecen los principios fundamentales",
     "La regulación del Tribunal Superior de Justicia de Aragón y de la organización judicial en el territorio aragonés"
@@ -1739,7 +1739,7 @@
    "tema_nombre": "El Estatuto de Autonomía de Aragón",
    "pregunta": "Según el art. 53 del Estatuto de Autonomía de Aragón, ¿qué ejerce el Gobierno de Aragón o Diputación General?",
    "opciones": [
-    "Solo funciones legislativas, que ejerce por delegación de las Cortes de Aragón, con control del Justicia",
+    "Solo funciones legislativas",
     "La función ejecutiva y la potestad reglamentaria",
     "Solo funciones de representación institucional de la Comunidad Autónoma ante el Estado y las demás Comunidades",
     "La potestad jurisdiccional, a través de los jueces y magistrados que forman parte de la Diputación General"
@@ -2068,7 +2068,7 @@
     "Una nacionalidad histórica que ejerce su autogobierno conforme al Estatuto y al derecho a la autonomía",
     "Una provincia del Estado, con la misma organización y competencias que las demás provincias del territorio nacional",
     "Un territorio foral independiente, con una hacienda propia y con un sistema de concierto económico con el Estado",
-    "Una región administrativa sin autonomía política, cuyas competencias ejerce directamente el Gobierno de la Nación"
+    "Una región administrativa sin autonomía política"
    ],
    "correcta": 0,
    "explicacion": "El art. 1 EAA (LO 5/2007) proclama que Aragón, nacionalidad histórica, ejerce su autogobierno de acuerdo con el Estatuto, en el ejercicio del derecho a la autonomía que la Constitución reconoce y garantiza a las nacionalidades y regiones.",
@@ -2082,7 +2082,7 @@
    "tema_nombre": "El Estatuto de Autonomía de Aragón",
    "pregunta": "A los efectos del Estatuto de Autonomía, gozan de la condición política de aragoneses:",
    "opciones": [
-    "Los residentes en España mayores de edad, con independencia de su nacionalidad y de su municipio de residencia",
+    "Los residentes en España mayores de edad",
     "Los ciudadanos españoles con vecindad administrativa en cualquiera de los municipios de Aragón",
     "Quienes trabajen en Aragón, aunque residan fuera de la Comunidad Autónoma y no tengan vecindad administrativa",
     "Solo los nacidos en Aragón, aunque residan en otra Comunidad Autónoma y tengan allí su vecindad administrativa"
@@ -2117,7 +2117,7 @@
    "pregunta": "El Justicia de Aragón tiene como misión, conforme al Estatuto de Autonomía:",
    "opciones": [
     "Proteger y defender los derechos individuales y colectivos del Estatuto y tutelar el ordenamiento aragonés",
-    "Recaudar los tributos autonómicos y gestionar la hacienda de la Comunidad Autónoma de Aragón, con rendición de cuentas",
+    "Recaudar los tributos autonómicos y gestionar la hacienda de la Comunidad Autónoma de Aragón",
     "Juzgar y ejecutar lo juzgado en los asuntos de derecho civil foral aragonés, con competencia exclusiva en el territorio",
     "Presidir el Gobierno de Aragón y dirigir la acción de los consejeros, con el respaldo de la mayoría de las Cortes"
    ],
@@ -2135,7 +2135,7 @@
    "opciones": [
     "Por el Gobierno de España, que lo propone al Rey para su nombramiento tras consultar con los grupos parlamentarios",
     "Directamente por la ciudadanía aragonesa, mediante sufragio universal, libre, igual, directo y secreto en toda la Comunidad",
-    "Por sorteo entre los diputados de las Cortes de Aragón, de entre los que pertenezcan al grupo parlamentario mayoritario",
+    "Por sorteo entre los diputados de las Cortes de Aragón",
     "Por las Cortes de Aragón de entre sus miembros, y nombrado por el Rey"
    ],
    "correcta": 3,
@@ -2288,7 +2288,7 @@
    "opciones": [
     "Un órgano indefinido, que se determina en cada caso por el interesado al presentar su escrito de interposición",
     "Un tribunal de la jurisdicción contencioso-administrativa, que resuelve en única instancia los recursos de alzada",
-    "El mismo órgano que dictó el acto impugnado, que lo revisa y lo resuelve de forma definitiva en el plazo de un mes",
+    "El mismo órgano que dictó el acto impugnado",
     "El órgano jerárquicamente superior al que dictó el acto"
    ],
    "correcta": 3,
@@ -2306,7 +2306,7 @@
     "La renuncia voluntaria de la autoridad a tramitar expedientes complejos, cuando carece de medios para resolverlos en plazo",
     "El derecho de la persona interesada a no declarar en un procedimiento administrativo ni aportar documentos que le perjudiquen",
     "El deber de no intervenir en un procedimiento cuando concurre una causa legal, como el interés personal",
-    "La facultad del interesado de pedir que un funcionario no intervenga en su expediente, sin necesidad de alegar ninguna causa"
+    "La facultad del interesado de pedir que un funcionario no intervenga en su expediente"
    ],
    "correcta": 2,
    "explicacion": "Art. 23 de la Ley 40/2015. La segunda opción es la recusación, que promueve el interesado (art. 24).",
@@ -2338,7 +2338,7 @@
    "tema_nombre": "Ley 39/2015 del Procedimiento Administrativo Común",
    "pregunta": "¿Cuál es el ámbito de aplicación de la Ley 39/2015?",
    "opciones": [
-    "Solo a la Administración central del Estado, sin alcanzar a las Comunidades Autónomas ni a las entidades locales",
+    "Solo a la Administración central del Estado",
     "A todas las Administraciones Públicas españolas",
     "Solo a los Ayuntamientos y demás entidades que integran la Administración local en el ámbito de sus competencias",
     "Solo a las empresas privadas que presten servicios públicos mediante concesión o contrato con la Administración"
@@ -2476,7 +2476,7 @@
    "pregunta": "¿Cuál es el concepto de acto administrativo?",
    "opciones": [
     "Una manifestación de voluntad de la Administración que produce efectos jurídicos",
-    "Cualquier contrato que la Administración celebra con un particular, sometido en todo caso a las normas del derecho civil",
+    "Cualquier contrato que la Administración celebra con un particular",
     "Una orden verbal de un superior jerárquico, que no queda documentada ni produce efecto alguno sobre los interesados",
     "Un acuerdo privado entre dos particulares, que la Administración se limita a registrar sin intervenir en su contenido"
    ],
@@ -2493,7 +2493,7 @@
    "pregunta": "¿Qué requisitos debe cumplir un acto administrativo para ser válido?",
    "opciones": [
     "Solo ser notificado a los interesados dentro de los plazos que establezca la ley de procedimiento administrativo común",
-    "Ningún requisito especial, porque la Administración goza de una presunción de validez absoluta en todos sus actos",
+    "Ningún requisito especial",
     "Solo estar firmado por la autoridad competente y llevar el sello del registro en el que se haya dictado el acto",
     "Competencia, forma, procedimiento, objeto y causa"
    ],
@@ -2509,7 +2509,7 @@
    "tema_nombre": "Ley 39/2015 del Procedimiento Administrativo Común",
    "pregunta": "¿Qué es la motivación en un acto administrativo?",
    "opciones": [
-    "Una opinión personal del funcionario que firma la resolución, que expresa su parecer sobre el asunto tramitado",
+    "Una opinión personal del funcionario que firma la resolución",
     "Un trámite que no es necesario en ningún caso, porque la ley no exige explicar los fundamentos de los actos",
     "La intención privada del funcionario que dicta el acto, que no tiene por qué constar en el expediente administrativo",
     "La exposición de las razones de hecho y de derecho en que se basa el acto"
@@ -2528,7 +2528,7 @@
    "opciones": [
     "Un tribunal judicial de la jurisdicción contencioso-administrativa, al que se remite el expediente una vez instruido",
     "El órgano administrativo competente",
-    "El Presidente del Gobierno, que resuelve todos los procedimientos tramitados por la Administración General del Estado",
+    "El Presidente del Gobierno",
     "Cualquier funcionario de la unidad administrativa que haya tramitado el expediente, aunque no tenga atribuida la competencia"
    ],
    "correcta": 1,
@@ -2581,7 +2581,7 @@
    "opciones": [
     "Laborables según el calendario de cada empresa o entidad en la que preste servicio la persona interesada",
     "Naturales, incluyendo los sábados y los domingos, aunque coincidan con días declarados festivos en la localidad",
-    "Hábiles, excluyéndose únicamente los domingos y los festivos, pero computándose los sábados como días hábiles",
+    "Hábiles, excluyéndose únicamente los domingos y los festivos",
     "Hábiles, excluyéndose del cómputo los sábados, los domingos y los festivos"
    ],
    "correcta": 3,
@@ -2716,7 +2716,7 @@
    "pregunta": "Según el artículo 32 de la Ley 39/2015, la Administración podrá conceder de oficio o a petición de los interesados una ampliación de los plazos establecidos:",
    "opciones": [
     "Sin ningún límite temporal, si lo solicita el interesado y alega la existencia de circunstancias que lo justifiquen ante el órgano",
-    "Por el doble del plazo inicial en cualquier momento, incluso una vez vencido el plazo que se pretende ampliar",
+    "Por el doble del plazo inicial en cualquier momento",
     "Solo en procedimientos sancionadores, y siempre que se haya solicitado por el interesado con un mes de antelación",
     "Que no exceda de la mitad de los plazos, sin perjudicar a terceros, y acordada antes de su vencimiento"
    ],
@@ -2732,7 +2732,7 @@
    "tema_nombre": "Ley 39/2015 del Procedimiento Administrativo Común",
    "pregunta": "Según el artículo 54 de la Ley 39/2015, los procedimientos administrativos podrán iniciarse:",
    "opciones": [
-    "Solo por denuncia de un particular, que debe presentarla ante el órgano competente en el plazo de un mes",
+    "Solo por denuncia de un particular",
     "Únicamente de oficio, por acuerdo del órgano competente, sin que los interesados puedan promoverlos en ningún caso",
     "Por orden judicial exclusivamente, que se dicta a petición del Ministerio Fiscal o del Defensor del Pueblo",
     "De oficio o a solicitud del interesado"
@@ -2783,7 +2783,7 @@
    "tema_nombre": "Ley 39/2015 del Procedimiento Administrativo Común",
    "pregunta": "Las fases del procedimiento administrativo común son, ordenadamente:",
    "opciones": [
-    "Solicitud, pago de la tasa correspondiente y archivo del expediente, sin ninguna otra fase intermedia ni posterior",
+    "Solicitud, pago de la tasa correspondiente y archivo del expediente",
     "Instrucción, iniciación y recurso, seguidas de la ejecución del acto y de la notificación final al interesado",
     "Iniciación, ordenación, instrucción y finalización, con la eventual ejecución posterior",
     "Audiencia, prueba y silencio administrativo, que se suceden siempre en ese orden en todos los procedimientos"
@@ -2938,7 +2938,7 @@
    "opciones": [
     "Anulada de oficio por el órgano competente, que debe notificar la anulación al interesado en el plazo de un mes",
     "Desestimada por silencio administrativo",
-    "Estimada por silencio administrativo, con efectos desde la fecha en que se presentó la solicitud de indemnización",
+    "Estimada por silencio administrativo",
     "Prorrogada automáticamente por un periodo igual al inicial, sin necesidad de acuerdo expreso de ampliación"
    ],
    "correcta": 1,
@@ -3022,7 +3022,7 @@
    "opciones": [
     "Únicamente el término municipal de Zaragoza",
     "Todo el territorio de Aragón, incluidas las provincias de Huesca y de Teruel y sus municipios",
-    "Todo Aragón y una parte de Cataluña, por la proximidad de los municipios limítrofes de la frontera",
+    "Todo Aragón y una parte de Cataluña",
     "La provincia de Zaragoza completa, con todos los municipios que la integran, y no solo la capital"
    ],
    "correcta": 0,
@@ -3039,7 +3039,7 @@
    "opciones": [
     "El Gobernador Civil, como representante del Gobierno de la Nación en la provincia de Zaragoza y su capital",
     "El Alcalde y el Ayuntamiento",
-    "El Presidente de Aragón, que dirige la Administración municipal como capital de la Comunidad Autónoma",
+    "El Presidente de Aragón",
     "El Delegado del Gobierno en Aragón, que ejerce las competencias municipales por delegación del Estado"
    ],
    "correcta": 1,
@@ -3073,7 +3073,7 @@
    "opciones": [
     "Adoptar decisiones sobre el gobierno y la administración de Zaragoza",
     "Ejecutar las obras municipales y dirigir el personal encargado de su realización, bajo la autoridad del Alcalde",
-    "Solo recaudar los impuestos municipales y gestionar la tesorería, sin competencias en otras materias del municipio",
+    "Solo recaudar los impuestos municipales y gestionar la tesorería",
     "Nombrar a los jueces de paz y a los magistrados que ejercen en el término municipal de la ciudad"
    ],
    "correcta": 0,
@@ -3193,7 +3193,7 @@
    "pregunta": "Las relaciones entre el Gobierno de Aragón y el Ayuntamiento de Zaragoza, en el marco del régimen de capitalidad, se rigen por los principios de:",
    "opciones": [
     "Competencia exclusiva del Gobierno de Aragón, que dirige la actuación del Ayuntamiento en todas las materias",
-    "Independencia absoluta entre ambas instituciones, sin mecanismos de relación ni órganos de coordinación",
+    "Independencia absoluta entre ambas instituciones",
     "Jerarquía y subordinación del Ayuntamiento al Gobierno de Aragón, que puede revocar sus acuerdos",
     "Colaboración, cooperación, coordinación y lealtad institucional"
    ],
@@ -3211,7 +3211,7 @@
    "opciones": [
     "Leyes municipales, aprobadas por el Pleno y publicadas en el Boletín Oficial de Aragón como normas con rango de ley",
     "Ordenanzas y reglamentos municipales",
-    "Decretos-leyes locales, dictados por el Alcalde en caso de extraordinaria y urgente necesidad, con convalidación del Pleno",
+    "Decretos-leyes locales",
     "Órdenes ministeriales, dictadas por el ministerio competente en materia de Administración Local en su ámbito"
    ],
    "correcta": 1,
@@ -3245,7 +3245,7 @@
    "opciones": [
     "Entidades locales menores independientes, con personalidad jurídica propia y con hacienda separada de la municipal de la ciudad",
     "Delegaciones del Gobierno de Aragón, que ejercen en cada zona de la ciudad las competencias autonómicas de gestión y control",
-    "Circunscripciones electorales autonómicas, en las que se eligen los diputados de las Cortes de Aragón en cada convocatoria",
+    "Circunscripciones electorales autonómicas",
     "Divisiones territoriales del municipio, con gestión desconcentrada, que impulsan la participación ciudadana"
    ],
    "correcta": 3,
@@ -3278,7 +3278,7 @@
    "pregunta": "La condición de Zaragoza como capital de Aragón comporta, entre otros aspectos:",
    "opciones": [
     "Ser sede de las instituciones autonómicas y asumir las cargas de la capitalidad, lo que justifica su régimen especial",
-    "Su dependencia jerárquica del Gobierno de Aragón, que puede dirigir y revocar los acuerdos adoptados por el Ayuntamiento",
+    "Su dependencia jerárquica del Gobierno de Aragón",
     "La pérdida de sus competencias urbanísticas, que pasan a ejercerse por el Gobierno de Aragón de forma exclusiva y permanente",
     "La supresión de su régimen municipal ordinario, que se sustituye por un régimen de administración directa por la Comunidad"
    ],
@@ -3295,7 +3295,7 @@
    "pregunta": "El ámbito de aplicación de la Ley de capitalidad es:",
    "opciones": [
     "El municipio de Zaragoza, en cuanto capital de Aragón",
-    "Las tres capitales de provincia aragonesas, esto es, Zaragoza, Huesca y Teruel, con el mismo régimen de capitalidad",
+    "Las tres capitales de provincia aragonesas, esto es",
     "Toda la provincia de Zaragoza, incluyendo todos los municipios que la integran y sus entidades locales menores",
     "La comarca central y sus municipios limítrofes, que comparten con Zaragoza los servicios y las cargas de capitalidad"
    ],
@@ -3398,7 +3398,7 @@
     "Patrimonio de la Humanidad, por el conjunto monumental de su casco histórico y de sus principales edificios",
     "Sitio Emblemático de la Cultura de Paz",
     "Ciudad Creativa de la UNESCO, por la calidad y la proyección internacional de su producción cultural y artística",
-    "Capital Europea de la Cultura, título concedido por la Unión Europea tras un proceso de selección entre candidatas"
+    "Capital Europea de la Cultura"
    ],
    "correcta": 1,
    "explicacion": "Art. 6 Ley 10/2017: además de sus títulos históricos, Zaragoza ostenta el título de «Sitio Emblemático de la Cultura de Paz» otorgado por la UNESCO.",
@@ -3449,7 +3449,7 @@
    "tema_nombre": "Ley de capitalidad de Zaragoza",
    "pregunta": "Según el art. 8.1.a) de la Ley 10/2017, el Pleno del Ayuntamiento de Zaragoza es:",
    "opciones": [
-    "El órgano colegiado ejecutivo de dirección política, que ejerce las funciones de gobierno del municipio",
+    "El órgano colegiado ejecutivo de dirección política",
     "Un órgano directivo, integrado por personal profesional y sometido a la dirección del Gobierno de Zaragoza",
     "Un órgano consultivo, que emite dictámenes no vinculantes a petición del Alcalde o de la Alcaldía",
     "El órgano de máxima representación política de la ciudadanía"
@@ -3610,7 +3610,7 @@
    "opciones": [
     "Los créditos bancarios, que financian de forma ordinaria el funcionamiento corriente de la mayoría de los ayuntamientos",
     "Las donaciones privadas, que aportan cada año la parte más importante de los recursos de los municipios españoles",
-    "Las subvenciones estatales, que cubren normalmente la mayor parte de los gastos corrientes de los ayuntamientos",
+    "Las subvenciones estatales",
     "Los ingresos tributarios (impuestos, tasas y contribuciones especiales)"
    ],
    "correcta": 3,
@@ -3694,7 +3694,7 @@
    "tema_nombre": "Haciendas Locales",
    "pregunta": "¿Cuáles son los ingresos patrimoniales de una hacienda local?",
    "opciones": [
-    "Las tasas municipales por la prestación de servicios, que son tributos y no ingresos de derecho privado",
+    "Las tasas municipales por la prestación de servicios",
     "Únicamente los alquileres de los locales municipales, sin contar otros rendimientos de bienes y de derechos",
     "Los salarios de los funcionarios municipales, que constituyen un gasto de personal y no un ingreso patrimonial",
     "Los rendimientos de bienes inmuebles y derechos del municipio"
@@ -3714,7 +3714,7 @@
     "Subvenciones del Estado y de otras Administraciones para financiar gastos corrientes",
     "Préstamos a largo plazo que se conciertan con entidades financieras para financiar inversiones del municipio",
     "Pagos a proveedores por los bienes y servicios que el ayuntamiento adquiere para su funcionamiento corriente",
-    "Inversiones en obras públicas, que se registran en el capítulo de gastos de capital del presupuesto municipal"
+    "Inversiones en obras públicas"
    ],
    "correcta": 0,
    "explicacion": "Las transferencias corrientes son fondos recibidos de otros entes públicos para financiar gastos ordinarios de funcionamiento.",
@@ -3801,7 +3801,7 @@
     "El ICIO y el impuesto sobre el incremento de valor de terrenos (plusvalía)",
     "El Impuesto sobre Actividades Económicas y el de Vehículos de Tracción Mecánica, que son potestativos para el municipio",
     "El Impuesto sobre Bienes Inmuebles y el Impuesto sobre Actividades Económicas, cuyo establecimiento es potestativo",
-    "El Impuesto sobre Vehículos de Tracción Mecánica y el de Bienes Inmuebles, que cada ayuntamiento decide si exige"
+    "El Impuesto sobre Vehículos de Tracción Mecánica y el de Bienes Inmuebles"
    ],
    "correcta": 0,
    "explicacion": "El art. 59.2 TRLHL permite a los ayuntamientos establecer y exigir, con carácter potestativo, el ICIO y el IIVTNU (plusvalía municipal), mediante la correspondiente ordenanza fiscal.",
@@ -3850,7 +3850,7 @@
    "pregunta": "El Impuesto sobre Vehículos de Tracción Mecánica grava:",
    "opciones": [
     "El consumo de carburante de los vehículos, que se mide a través de los litros repostados en las estaciones de servicio",
-    "El uso de las vías públicas urbanas por los vehículos, en función de los kilómetros recorridos en el término municipal",
+    "El uso de las vías públicas urbanas por los vehículos",
     "La compraventa de vehículos usados, que se exige al adquirente cuando se inscribe el cambio de titularidad en Tráfico",
     "La titularidad de los vehículos aptos para circular por las vías públicas, de cualquier clase y categoría"
    ],
@@ -3868,7 +3868,7 @@
    "opciones": [
     "El precio público es siempre de mayor cuantía que la tasa, porque se fija libremente por el ayuntamiento en cada caso",
     "No existe diferencia jurídica alguna, porque ambos son tributos que se regulan por la misma ordenanza fiscal municipal",
-    "La tasa la cobra el Estado por los servicios que presta en el municipio, y el precio público lo cobra el ayuntamiento",
+    "La tasa la cobra el Estado por los servicios que presta en el municipio",
     "La tasa se exige por servicios de recepción obligatoria o que no presta el sector privado; el precio público, no"
    ],
    "correcta": 3,
@@ -3885,7 +3885,7 @@
    "opciones": [
     "La titularidad de bienes inmuebles en el término municipal, con independencia de las obras o servicios realizados",
     "La utilización privativa del dominio público local, mediante la ocupación de la vía pública con instalaciones o terrazas",
-    "El ejercicio de actividades empresariales o profesionales en el término municipal, sea cual sea su cifra de negocios",
+    "El ejercicio de actividades empresariales o profesionales en el término municipal",
     "La obtención de un beneficio o aumento de valor de sus bienes por obras públicas o servicios públicos"
    ],
    "correcta": 3,
@@ -3936,7 +3936,7 @@
    "opciones": [
     "El valor catastral de los inmuebles, que integra el del suelo y el de las construcciones",
     "El precio de compraventa del inmueble que figure en la última escritura pública de transmisión otorgada por el titular",
-    "La renta media del barrio en que se ubica el inmueble, que determina cada año el Instituto Nacional de Estadística",
+    "La renta media del barrio en que se ubica el inmueble",
     "La superficie en metros cuadrados del inmueble, multiplicada por un valor fijo que establece cada ordenanza municipal"
    ],
    "correcta": 0,
@@ -3954,7 +3954,7 @@
     "Un convenio con la Agencia Tributaria, que sustituye a la ordenanza y fija las cuotas de los tributos locales",
     "Una ley municipal, que aprueba el Pleno con la mayoría de dos tercios y publica el Boletín Oficial de Aragón",
     "Las ordenanzas fiscales, con el procedimiento de aprobación, publicación e información pública establecido",
-    "Un simple decreto de alcaldía sin publicidad, que se notifica solo a los contribuyentes afectados por el tributo"
+    "Un simple decreto de alcaldía sin publicidad"
    ],
    "correcta": 2,
    "explicacion": "Los arts. 15 a 17 TRLHL exigen que los acuerdos de imposición y las ordenanzas fiscales reguladoras se aprueben por el Pleno, se sometan a información pública y se publiquen íntegramente antes de su aplicación.",
@@ -4005,7 +4005,7 @@
     "Un precio público de carácter obligatorio, que se exige por los servicios que el ayuntamiento presta en régimen de monopolio",
     "Una tasa por la utilización privativa o el aprovechamiento especial del dominio público local",
     "Una contribución especial, que se exige a los propietarios beneficiados por la realización de las obras públicas locales",
-    "El impuesto sobre el incremento de valor de los terrenos de naturaleza urbana, conocido como plusvalía municipal"
+    "El impuesto sobre el incremento de valor de los terrenos de naturaleza urbana"
    ],
    "correcta": 1,
    "explicacion": "El art. 20 TRLHL habilita a las entidades locales a establecer tasas por la utilización privativa o el aprovechamiento especial del dominio público local (terrazas, vados, quioscos, andamios...).",
@@ -4105,7 +4105,7 @@
     "Derecho a salario, promoción, formación, protección social y participación, entre otros",
     "Solo el derecho al salario, sin que existan otros derechos reconocidos en el estatuto de los empleados públicos",
     "Sin derechos específicos, pues su relación con la Administración se rige por la voluntad unilateral de esta última",
-    "Solo el derecho al descanso semanal y a las vacaciones anuales, sin otros derechos de carácter profesional o social"
+    "Solo el derecho al descanso semanal y a las vacaciones anuales"
    ],
    "correcta": 0,
    "explicacion": "Los empleados públicos tienen derecho a: salario, promoción, seguridad e higiene, formación, protección social y otros reconocidos por ley.",
@@ -4121,7 +4121,7 @@
    "opciones": [
     "Ocultar información a los ciudadanos cuando se la soliciten, para proteger los intereses de la propia Administración",
     "No trabajar fuera del horario establecido, aunque las necesidades del servicio exijan su presencia en el puesto",
-    "Guardar secreto profesional sobre todos los asuntos del servicio, incluso frente a los órganos de control y a los jueces",
+    "Guardar secreto profesional sobre todos los asuntos del servicio",
     "Cumplir el ordenamiento jurídico y desempeñar las funciones con diligencia"
    ],
    "correcta": 3,
@@ -4187,7 +4187,7 @@
    "tema_nombre": "Los empleados públicos",
    "pregunta": "¿Cuál es el requisito para acceder a un puesto como funcionario?",
    "opciones": [
-    "Solo una recomendación de un cargo público, que acredite los méritos del candidato ante el órgano de selección",
+    "Solo una recomendación de un cargo público",
     "Tener amigos en la Administración, que puedan presentar al candidato ante los miembros del tribunal calificador",
     "Aprobar una oposición o proceso de selección público",
     "Pagar una cuota de inscripción elevada, que da derecho a una plaza sin necesidad de superar ninguna prueba selectiva"
@@ -4294,7 +4294,7 @@
     "Funcionarios, contratados administrativos y becarios, que son las únicas categorías que reconoce el estatuto básico",
     "Funcionarios de carrera, interinos, personal laboral y personal eventual",
     "Personal fijo y personal temporal, sin distinguir entre el régimen funcionarial y el régimen laboral de la relación",
-    "Funcionarios de carrera y personal laboral únicamente, sin que existan los funcionarios interinos ni el personal eventual"
+    "Funcionarios de carrera y personal laboral únicamente"
    ],
    "correcta": 1,
    "explicacion": "El art. 8.2 del TREBEP clasifica a los empleados públicos en funcionarios de carrera, funcionarios interinos, personal laboral (fijo, por tiempo indefinido o temporal) y personal eventual.",
@@ -4310,7 +4310,7 @@
    "opciones": [
     "Quienes desempeñan funciones de confianza o asesoramiento especial, y cuyo nombramiento y cese son libres por la autoridad",
     "Quienes son nombrados por razones de necesidad y urgencia para ejecutar programas de carácter temporal o cubrir vacantes",
-    "Quienes prestan servicios retribuidos mediante un contrato laboral fijo, regulado por la legislación laboral y los convenios",
+    "Quienes prestan servicios retribuidos mediante un contrato laboral fijo",
     "Quienes, por nombramiento legal, tienen una relación estatutaria para servicios retribuidos de carácter permanente"
    ],
    "correcta": 3,
@@ -4328,7 +4328,7 @@
     "Solo realiza funciones de confianza o asesoramiento especial, con nombramiento y cese libres, y cesa con la autoridad",
     "Realiza funciones reservadas a los funcionarios de carrera, y su nombramiento se produce tras superar un proceso selectivo",
     "Se selecciona siempre por oposición libre, igual que el resto de los empleados públicos que acceden a la Administración",
-    "Adquiere la condición de funcionario de carrera a los dos años de servicio, tras superar un curso de formación obligatoria"
+    "Adquiere la condición de funcionario de carrera a los dos años de servicio"
    ],
    "correcta": 0,
    "explicacion": "El art. 12 TREBEP reserva al personal eventual las funciones de confianza o asesoramiento especial; su nombramiento y cese son libres y cesa automáticamente al cesar la autoridad que lo nombró.",
@@ -4495,7 +4495,7 @@
    "tema_nombre": "Los empleados públicos",
    "pregunta": "Son retribuciones básicas de los funcionarios:",
    "opciones": [
-    "El complemento de destino y el complemento de productividad, que forman parte de las retribuciones complementarias",
+    "El complemento de destino y el complemento de productividad",
     "El sueldo asignado a cada subgrupo de clasificación y los trienios",
     "Las gratificaciones por servicios extraordinarios y las indemnizaciones por razón del servicio, que no son retribuciones básicas",
     "Las dietas y la indemnización por residencia, que se abonan en función de los gastos ocasionados por el servicio"
@@ -4566,7 +4566,7 @@
     "No devengan retribuciones ni computan a efectos de ascensos, trienios y Seguridad Social durante su duración",
     "Dan derecho a percibir retribuciones, aunque se reducen a la mitad mientras dure la situación de excedencia del funcionario",
     "Se conceden por un máximo de un mes, transcurrido el cual el funcionario debe reincorporarse a su puesto de trabajo",
-    "Suponen la pérdida de la condición de funcionario, que solo puede recuperarse superando de nuevo un proceso selectivo"
+    "Suponen la pérdida de la condición de funcionario"
    ],
    "correcta": 0,
    "explicacion": "En la excedencia voluntaria por interés particular el funcionario no percibe retribuciones y el tiempo no computa a efectos de trienios, carrera y derechos pasivos, conservando no obstante la condición de funcionario con derecho a reingreso.",
@@ -4583,7 +4583,7 @@
     "Ejerce funciones directivas profesionales, con evaluación y responsabilidad, y se designa por mérito y capacidad",
     "Es siempre personal eventual, designado libremente por la autoridad política y cesado cuando esta deja el cargo que ocupa",
     "Se selecciona por sorteo entre los funcionarios del subgrupo A1 que lo soliciten, con independencia de sus méritos profesionales",
-    "No existe como categoría en el empleo público, que solo reconoce funcionarios de carrera, interinos y personal laboral"
+    "No existe como categoría en el empleo público, que solo reconoce funcionarios de carrera"
    ],
    "correcta": 0,
    "explicacion": "El art. 13 TREBEP regula el personal directivo profesional, definido por sus funciones directivas, su designación con criterios de mérito, capacidad e idoneidad y publicidad, y su sujeción a evaluación y responsabilidad por la gestión.",
@@ -4614,7 +4614,7 @@
    "tema_nombre": "Los empleados públicos",
    "pregunta": "Las faltas graves, según el artículo 96 del TREBEP, se sancionan, entre otras posibilidades, con:",
    "opciones": [
-    "La inhabilitación absoluta para el ejercicio de cargos públicos, que impone el juez penal en caso de delito grave",
+    "La inhabilitación absoluta para el ejercicio de cargos públicos",
     "Suspensión firme de funciones o demérito, según establezcan las leyes de función pública",
     "Una simple amonestación verbal del superior jerárquico, que no se anota en el expediente personal del funcionario",
     "La separación del servicio, que solo puede imponerse como sanción por la comisión de faltas muy graves por el empleado"
@@ -4646,7 +4646,7 @@
    "tema_nombre": "Los empleados públicos",
    "pregunta": "Según el TREBEP, ¿qué sanción solo puede imponerse por faltas muy graves?",
    "opciones": [
-    "La suspensión firme de funciones, que puede imponerse tanto por faltas graves como por faltas muy graves del empleado",
+    "La suspensión firme de funciones",
     "El apercibimiento, que es la sanción más leve y se impone por la comisión de faltas leves en el desempeño del puesto",
     "El traslado forzoso, que puede imponerse por faltas graves cuando así lo prevean las leyes de función pública aplicables",
     "La separación del servicio de los funcionarios o el despido disciplinario del personal laboral"
@@ -4665,7 +4665,7 @@
    "opciones": [
     "El proceso para estimar la magnitud de los riesgos no evitados y decidir las medidas preventivas",
     "La auditoría externa del sistema de prevención, que verifica el cumplimiento de la normativa por una entidad especializada",
-    "La investigación de un accidente después de que ocurra, para determinar sus causas y evitar que se repita en el futuro",
+    "La investigación de un accidente después de que ocurra",
     "El reconocimiento médico periódico de los trabajadores, que vigila su estado de salud en función de los riesgos del puesto"
    ],
    "correcta": 0,
@@ -4701,7 +4701,7 @@
     "Un elemento decorativo que se coloca en el puesto de trabajo para mejorar su aspecto y la comodidad de los empleados",
     "Equipo destinado a ser llevado o sujetado por el trabajador para protegerse de riesgos laborales",
     "La ropa casual que el trabajador utiliza en su jornada, siempre que sea adecuada a la actividad y a la temperatura del lugar",
-    "Una herramienta de trabajo que se emplea para realizar las tareas del puesto, como un destornillador o un taladro"
+    "Una herramienta de trabajo que se emplea para realizar las tareas del puesto"
    ],
    "correcta": 1,
    "explicacion": "Un EPI es cualquier equipo destinado a ser llevado o sujetado por el trabajador para protegerse contra riesgos.",
@@ -4732,7 +4732,7 @@
    "tema_nombre": "Empleados públicos locales y prevención de riesgos laborales",
    "pregunta": "¿Qué es un accidente de trabajo?",
    "opciones": [
-    "Solo los sucesos que causan la muerte del trabajador, pues los demás se consideran incidentes de carácter menor",
+    "Solo los sucesos que causan la muerte del trabajador",
     "Un incidente sin importancia, que no produce lesión alguna ni exige comunicación o registro por parte del empresario",
     "Una ausencia laboral por enfermedad común, que se produce fuera del lugar y del tiempo de trabajo del empleado",
     "Suceso que causa daño corporal o perturbación funcional derivado del trabajo"
@@ -4766,7 +4766,7 @@
    "tema_nombre": "Empleados públicos locales y prevención de riesgos laborales",
    "pregunta": "¿Cuál es el derecho de los empleados públicos en materia de prevención?",
    "opciones": [
-    "No tienen derechos reconocidos en esta materia, porque su relación con la Administración se rige por el derecho administrativo",
+    "No tienen derechos reconocidos en esta materia",
     "Derechos limitados, que solo se reconocen a los empleados que presten servicio en centros de trabajo de más de cincuenta personas",
     "Los mismos que los trabajadores de la empresa privada",
     "Solo en caso de peligro grave e inminente, y únicamente para abandonar el puesto sin posibilidad de reclamar otras medidas"
@@ -4852,7 +4852,7 @@
    "tema_nombre": "Empleados públicos locales y prevención de riesgos laborales",
    "pregunta": "¿Qué órganos de participación de trabajadores existen en prevención?",
    "opciones": [
-    "Solo los sindicatos, que representan a los trabajadores en la empresa y designan a sus propios delegados de forma exclusiva",
+    "Solo los sindicatos",
     "Ninguno obligatorio, ya que la participación de los trabajadores en prevención es siempre voluntaria para la empresa",
     "Los Delegados de Prevención y los Comités de Seguridad y Salud",
     "Ninguno, porque la ley atribuye la gestión de la prevención solo al empresario y a su servicio de prevención propio"
@@ -4869,7 +4869,7 @@
    "tema_nombre": "Empleados públicos locales y prevención de riesgos laborales",
    "pregunta": "¿Cuál es la formación mínima requerida en prevención de riesgos?",
    "opciones": [
-    "Sin regulación específica, de modo que cada empresa decide libremente si ofrece formación preventiva a los trabajadores",
+    "Sin regulación específica",
     "Una capacitación teórica y práctica, proporcionada por el empresario",
     "Ninguna formación, siempre que el trabajador tenga experiencia previa en puestos similares en otras empresas del sector",
     "Solo teórica, mediante la entrega de un manual de instrucciones que el trabajador firma al incorporarse a la empresa"
@@ -5008,7 +5008,7 @@
    "pregunta": "Los funcionarios de administración local con habilitación de carácter nacional se integran en las siguientes subescalas:",
    "opciones": [
     "Administrativa y auxiliar, que son subescalas de la escala de Administración General de las entidades locales",
-    "Técnica, de gestión y subalterna, que se integran en la escala de Administración Especial de las corporaciones",
+    "Técnica, de gestión y subalterna",
     "Secretaría y contabilidad, con una subescala específica para los funcionarios encargados de las funciones de tesorería",
     "Secretaría, intervención-tesorería y secretaría-intervención"
    ],
@@ -5109,7 +5109,7 @@
    "tema_nombre": "Empleados públicos locales y prevención de riesgos laborales",
    "pregunta": "La organización de los recursos para las actividades preventivas puede realizarse por el empresario mediante alguna de las siguientes modalidades:",
    "opciones": [
-    "Únicamente contratando un servicio de prevención ajeno, que es la única modalidad que admite la ley en todas las empresas",
+    "Únicamente contratando un servicio de prevención ajeno",
     "Delegando en el comité de empresa, que asume la organización de las actividades preventivas por mandato del empresario",
     "Encargándolo a la Inspección de Trabajo, que organiza y ejecuta las actividades preventivas de las empresas que lo soliciten",
     "Asunción personal, designación de trabajadores, servicio de prevención propio o servicio de prevención ajeno"
@@ -5229,7 +5229,7 @@
    "pregunta": "Los daños derivados del trabajo, según la LPRL, se definen como:",
    "opciones": [
     "Cualquier molestia leve que sufra el trabajador, aunque desaparezca por sí sola sin ninguna asistencia ni tratamiento médico",
-    "Únicamente los accidentes que dan lugar a la baja laboral del trabajador, quedando fuera las demás lesiones sufridas en el trabajo",
+    "Únicamente los accidentes que dan lugar a la baja laboral del trabajador",
     "Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo",
     "Solo las enfermedades profesionales reconocidas oficialmente en el cuadro de enfermedades profesionales de la Seguridad Social"
    ],
@@ -5298,7 +5298,7 @@
     "Funcionarios de carrera, personal laboral y personal eventual",
     "Solo funcionarios de carrera, ya que el personal laboral y el eventual no pueden prestar servicios en las entidades locales",
     "Funcionarios y becarios en prácticas, que se incorporan a las entidades locales mediante convenios con las universidades",
-    "Personal directivo y personal laboral únicamente, sin que existan funcionarios de carrera en la Administración local"
+    "Personal directivo y personal laboral únicamente"
    ],
    "correcta": 0,
    "explicacion": "Art. 89 LBRL: funcionarios de carrera, contratados en régimen de derecho laboral y personal eventual que desempeña puestos de confianza o asesoramiento especial. La Ley 7/1999 de Aragón (art. 235) añade expresamente al personal interino.",
@@ -5385,7 +5385,7 @@
    "tema_nombre": "Empleados públicos locales y prevención de riesgos laborales",
    "pregunta": "Según el art. 94 de la LBRL, la jornada de trabajo de los funcionarios de la Administración local en cómputo anual es:",
    "opciones": [
-    "La que fije libremente cada Ayuntamiento, mediante acuerdo del Pleno, sin sujeción a límite alguno de carácter estatal",
+    "La que fije libremente cada Ayuntamiento, mediante acuerdo del Pleno",
     "La que fije el convenio colectivo del sector, que se negocia cada año entre los sindicatos y las organizaciones patronales",
     "La misma que se fije para los funcionarios de la Administración Civil del Estado",
     "La de treinta y cinco horas semanales en todo caso, por ser la jornada máxima de los funcionarios de la Administración local"
@@ -5422,7 +5422,7 @@
    "pregunta": "Según el art. 104 de la LBRL, el número, características y retribuciones del personal eventual los determina:",
    "opciones": [
     "El Alcalde, que lo determina en cualquier momento del mandato mediante decreto, sin necesidad de acuerdo plenario previo",
-    "La Junta de Gobierno Local cada año, en el momento de aprobar el proyecto de presupuesto y la plantilla de personal",
+    "La Junta de Gobierno Local cada año",
     "El Gobierno de Aragón, mediante una orden del consejero competente en materia de administración local, con carácter general",
     "El Pleno de cada Corporación, al comienzo de su mandato"
    ],
@@ -5476,7 +5476,7 @@
    "pregunta": "Según el art. 247 de la Ley 7/1999 de Administración Local de Aragón, los tribunales de selección de funcionarios locales se componen de:",
    "opciones": [
     "Tres vocales sin presidente, designados por el Pleno de la Corporación entre los miembros de la misma corporación local",
-    "Cinco concejales de la Corporación, nombrados por el Alcalde entre los miembros del grupo político mayoritario del Pleno",
+    "Cinco concejales de la Corporación",
     "Un presidente y cuatro vocales, uno de los cuales actúa como secretario",
     "Un presidente y dos vocales designados por los sindicatos más representativos, con voz pero sin voto en las decisiones"
    ],
@@ -5493,7 +5493,7 @@
    "tema_nombre": "Empleados públicos locales y prevención de riesgos laborales",
    "pregunta": "Según el art. 239 de la Ley 7/1999 de Administración Local de Aragón, el régimen estatutario de los funcionarios locales (adquisición y pérdida, situaciones, derechos, deberes y régimen disciplinario) será:",
    "opciones": [
-    "El que fije cada Ayuntamiento libremente en sus ordenanzas, sin sujeción a la normativa autonómica ni a la estatal de función pública",
+    "El que fije cada Ayuntamiento libremente en sus ordenanzas",
     "Equivalente al de los funcionarios de la Comunidad Autónoma",
     "El del Estatuto de los Trabajadores, que se aplica con carácter general a los funcionarios de las entidades locales aragonesas",
     "El de los funcionarios del Estado exclusivamente, con aplicación directa de la normativa estatal sin ninguna adaptación autonómica"
@@ -5513,7 +5513,7 @@
    "opciones": [
     "Es mérito preferente para el acceso a la función pública, siempre que se haya desempeñado durante al menos dos años continuados",
     "Da derecho a la condición de funcionario de carrera a los dos años de servicios, previa solicitud del interesado ante la corporación",
-    "Computa como servicio en la carrera horizontal, a efectos de la progresión de grado, categoría o escalón del empleado",
+    "Computa como servicio en la carrera horizontal, a efectos de la progresión de grado",
     "En ningún caso constituirá mérito para el acceso a la función pública ni para la promoción interna"
    ],
    "correcta": 3,
@@ -6956,7 +6956,7 @@
    "pregunta": "El Real Decreto 902/2020 regula:",
    "opciones": [
     "Los planes de igualdad y su registro, con el diagnóstico negociado con la representación legal de las personas trabajadoras",
-    "El protocolo frente al acoso sexual y por razón de sexo en la Administración, con el procedimiento de actuación y las medidas cautelares",
+    "El protocolo frente al acoso sexual y por razón de sexo en la Administración",
     "El permiso de nacimiento y cuidado del menor, con su duración, su régimen de disfrute y las prestaciones económicas asociadas",
     "La igualdad retributiva entre mujeres y hombres, con registro y auditoría retributiva"
    ],
@@ -7041,7 +7041,7 @@
    "pregunta": "En una competencia compartida entre el Estado y Aragón:",
    "opciones": [
     "El Estado legisla y ejecuta, sin que Aragón intervenga en el desarrollo ni en la ejecución de la materia competencial",
-    "Aragón legisla y ejecuta sin límite alguno, sin que el Estado pueda fijar las bases ni la legislación en la materia",
+    "Aragón legisla y ejecuta sin límite alguno",
     "Aragón solo ejecuta la legislación estatal, sin facultad alguna de desarrollo normativo de las bases fijadas por el Estado",
     "El Estado fija las bases y Aragón las desarrolla y ejecuta"
    ],
@@ -7264,7 +7264,7 @@
     "Fijo o eventual, según la naturaleza del contrato celebrado y las necesidades de personal de la Administración Pública",
     "Fijo, por tiempo indefinido o temporal",
     "Solo fijo, porque el personal laboral temporal no puede prestar servicios en las Administraciones Públicas españolas",
-    "Interino o eventual, que son las únicas modalidades de contrato de trabajo previstas en el estatuto básico del empleado público"
+    "Interino o eventual"
    ],
    "correcta": 1,
    "explicacion": "El personal laboral es fijo, por tiempo indefinido o temporal (art. 11); el eventual (art. 12) es una clase distinta, de confianza o asesoramiento especial.",
@@ -7647,7 +7647,7 @@
    "pregunta": "Según el Estatuto de Autonomía de Aragón, en las competencias compartidas (art. 75):",
    "opciones": [
     "Aragón legisla y ejecuta en exclusiva, sin que el Estado pueda fijar las bases ni la legislación en la materia competencial",
-    "El Estado legisla por completo y Aragón solo ejecuta, sin facultad de desarrollo normativo de las bases estatales",
+    "El Estado legisla por completo y Aragón solo ejecuta",
     "Aragón dicta las bases y el Estado las desarrolla, mediante leyes y reglamentos de aplicación en todo el territorio nacional",
     "El Estado dicta las bases y Aragón desarrolla y ejecuta"
    ],
@@ -7662,7 +7662,7 @@
    "tema_nombre": "El Estatuto de Autonomía de Aragón",
    "pregunta": "Según el Estatuto de Autonomía de Aragón, en las competencias ejecutivas (art. 77):",
    "opciones": [
-    "Aragón legisla y ejecuta en exclusiva, sin que el Estado conserve ninguna competencia normativa sobre la materia de que se trate",
+    "Aragón legisla y ejecuta en exclusiva",
     "El Estado dicta las bases y Aragón desarrolla la ley mediante normas propias, que completan la regulación estatal básica",
     "El Estado legisla por completo y Aragón solo ejecuta",
     "Aragón legisla y el Estado ejecuta, a través de los órganos de la Administración periférica del Estado en el territorio aragonés"
@@ -7726,7 +7726,7 @@
    "tema_nombre": "El Estatuto de Autonomía de Aragón",
    "pregunta": "Según el Estatuto de Autonomía de Aragón, el aragonés y el catalán de Aragón son:",
    "opciones": [
-    "Lenguas oficiales únicamente en sus zonas de uso, donde gozan de cooficialidad junto con el castellano por mandato estatutario",
+    "Lenguas oficiales únicamente en sus zonas de uso",
     "Lenguas y modalidades propias, protegidas, pero no cooficiales",
     "Lenguas cooficiales junto al castellano en todo el territorio de la Comunidad Autónoma, con el mismo régimen jurídico que este",
     "Dialectos sin protección estatutaria, que no merecen ninguna atención específica de los poderes públicos de la Comunidad Autónoma"
@@ -7774,7 +7774,7 @@
    "tema_nombre": "Ley de capitalidad de Zaragoza",
    "pregunta": "Según la Ley 10/2017, el artículo 6 regula:",
    "opciones": [
-    "La legitimación procesal del municipio, que le permite plantear conflictos en defensa de la autonomía local ante el Tribunal Constitucional",
+    "La legitimación procesal del municipio",
     "El término municipal y su alteración, que corresponde al Gobierno de Aragón conforme a la legislación de régimen local",
     "Los títulos honoríficos de la ciudad de Zaragoza",
     "Los símbolos de la ciudad, entre ellos el escudo y la bandera, que se aprueban por el Pleno del Ayuntamiento de Zaragoza"

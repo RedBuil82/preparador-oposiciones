@@ -247,7 +247,7 @@
    "pregunta": "Según la Constitución de la OMS, la salud es:",
    "opciones": [
     "Un estado de equilibrio físico y mental que permite a la persona trabajar y llevar una vida productiva",
-    "La capacidad de funcionamiento del organismo en su entorno social, medida por la ausencia de limitaciones",
+    "La capacidad de funcionamiento del organismo en su entorno social",
     "La ausencia de enfermedades diagnosticadas y de invalidez, certificada por un profesional sanitario colegiado",
     "Un estado de completo bienestar físico, mental y social, y no solo la ausencia de enfermedad"
    ],
@@ -393,7 +393,7 @@
     "La asistencia sanitaria prestada en los centros de salud y hospitales del sistema público a los pacientes que la solicitan",
     "El conjunto de actividades organizadas por las Administraciones para prevenir la enfermedad y proteger la salud",
     "La actividad de las mutuas de accidentes de trabajo, que gestionan las prestaciones por contingencias profesionales",
-    "El conjunto de servicios hospitalarios financiados por el Estado, que atienden los procesos agudos y crónicos de la población"
+    "El conjunto de servicios hospitalarios financiados por el Estado"
    ],
    "correcta": 1,
    "explicacion": "Es la definición del art. 1 de la Ley 33/2011: actividades organizadas por las AAPP, con participación social, para prevenir la enfermedad y proteger, promover y recuperar la salud individual y colectiva."
@@ -455,7 +455,7 @@
    "pregunta": "La prevención cuaternaria tiene como objetivo:",
    "opciones": [
     "Diagnosticar precozmente las enfermedades mediante pruebas de cribado dirigidas a toda la población adulta",
-    "Rehabilitar a los pacientes con secuelas, para recuperar el máximo de su capacidad funcional tras la enfermedad",
+    "Rehabilitar a los pacientes con secuelas",
     "Evitar la sobremedicalización y las intervenciones sanitarias innecesarias",
     "Vacunar a la población de riesgo, para evitar la aparición de enfermedades infecciosas prevenibles en la comunidad"
    ],
@@ -537,7 +537,7 @@
     "La gestión de todos los hospitales públicos del territorio, con independencia de las competencias de las Comunidades Autónomas",
     "La sanidad exterior y las bases y coordinación general de la sanidad",
     "La inspección de las piscinas de uso público, que corresponde en exclusiva a la Administración General del Estado",
-    "El control sanitario de los alimentos en el comercio minorista, que se ejerce directamente por los órganos estatales"
+    "El control sanitario de los alimentos en el comercio minorista"
    ],
    "correcta": 1,
    "explicacion": "El Estado tiene la sanidad exterior y las bases y coordinación general de la sanidad; la gestión corresponde a las CCAA y a los municipios en sus competencias."
@@ -795,7 +795,7 @@
     "Los accidentes de tráfico, que provocan cada año la mayor parte de las muertes en la población de todo el mundo",
     "La desnutrición, que es la causa más frecuente de muerte en los países de todos los niveles de ingresos",
     "Las enfermedades no transmisibles, que causan la mayor parte de las muertes en el mundo",
-    "Las enfermedades infecciosas, que causan la mayoría de las muertes en el conjunto de los países del mundo"
+    "Las enfermedades infecciosas"
    ],
    "correcta": 2,
    "explicacion": "Las enfermedades no transmisibles causan en torno a tres de cada cuatro muertes en el mundo; las cardiovasculares son la primera causa.",
@@ -949,7 +949,7 @@
     "17 metas, una por cada ODS, que se agrupan en torno a la salud y al bienestar de todas las personas",
     "13 metas: 9 de resultado y 4 de medios de implementación (3.a a 3.d)",
     "10 metas de resultado, sin metas dedicadas a los medios de implementación ni a la cooperación internacional",
-    "169 metas, que son las que comprende el conjunto de la Agenda 2030, con los 17 Objetivos de Desarrollo Sostenible"
+    "169 metas, que son las que comprende el conjunto de la Agenda 2030"
    ],
    "correcta": 1,
    "explicacion": "El ODS 3 tiene 13 metas: de la 3.1 a la 3.9 y las de medios 3.a a 3.d."
@@ -1045,7 +1045,7 @@
     "Lograr la cobertura sanitaria universal, incluida la protección contra los riesgos financieros y el acceso a servicios de calidad",
     "Fortalecer la aplicación del Convenio Marco de la OMS para el Control del Tabaco",
     "Apoyar la investigación y el desarrollo de vacunas y medicamentos para las enfermedades que afectan a los países en desarrollo",
-    "Reforzar la capacidad de alerta temprana, reducción y gestión de los riesgos para la salud nacional y mundial"
+    "Reforzar la capacidad de alerta temprana"
    ],
    "correcta": 1,
    "explicacion": "3.a tabaco; 3.b vacunas y medicamentos; 3.c personal sanitario; 3.d alerta temprana y gestión de riesgos sanitarios. La cobertura universal es la meta 3.8."
@@ -1371,7 +1371,7 @@
    "pregunta": "El modelo de determinantes de la salud de Lalonde (1974) se publicó en:",
    "opciones": [
     "Suiza, en la Constitución de la OMS, que recogió por primera vez los determinantes de la salud de la población",
-    "España, en la Ley General de Sanidad, que estableció el sistema nacional de salud y los determinantes de la salud",
+    "España, en la Ley General de Sanidad",
     "Canadá, en el informe «Nuevas perspectivas sobre la salud de los canadienses»",
     "Reino Unido, en el informe Black, que analizó las desigualdades en salud entre las clases sociales del país"
    ],
@@ -1386,7 +1386,7 @@
    "tema_nombre": "Determinantes de la Salud",
    "pregunta": "Los cuatro grupos de determinantes de la salud del modelo de Lalonde son:",
    "opciones": [
-    "Determinantes estructurales, intermedios, individuales y sanitarios, agrupados según su proximidad con la persona",
+    "Determinantes estructurales, intermedios, individuales y sanitarios",
     "La renta, la educación, el empleo y la vivienda, considerados los cuatro grandes determinantes de la salud",
     "La edad, el sexo, la herencia y los estilos de vida, que son los factores que condicionan la salud de cada persona",
     "Biología humana, medio ambiente, estilos de vida y sistema de asistencia sanitaria"
@@ -1549,7 +1549,7 @@
     "Aumentar el número de hospitales y camas hospitalarias para atender la demanda de la población más desfavorecida",
     "Medir y analizar el problema y evaluar los efectos de las intervenciones",
     "Priorizar la medicina privada, para que la población con más recursos descargue de demanda al sistema público",
-    "Centrar la acción en los estilos de vida individuales, dejando de lado las condiciones sociales de la población"
+    "Centrar la acción en los estilos de vida individuales"
    ],
    "correcta": 1,
    "explicacion": "Las recomendaciones son: mejorar las condiciones de vida cotidianas; luchar contra la distribución desigual del poder, el dinero y los recursos; y medir y analizar el problema y evaluar las intervenciones."
@@ -1991,7 +1991,7 @@
    "opciones": [
     "Prevención, protección y promoción de la salud, que son las tres líneas de acción de la salud pública en la Unión",
     "Identificación, control y registro de los peligros, que son las tres fases del plan de autocontrol de las empresas",
-    "Inspección, auditoría y muestreo, que son los tres instrumentos del control oficial de los alimentos en cada Estado",
+    "Inspección, auditoría y muestreo",
     "Evaluación, gestión y comunicación del riesgo"
    ],
    "correcta": 3,
@@ -2327,7 +2327,7 @@
    "opciones": [
     "Los contenidos máximos de determinados contaminantes en los productos alimenticios comercializados en la Unión Europea",
     "Los criterios microbiológicos aplicables a los productos alimenticios y su control por los operadores de empresas alimentarias",
-    "Los aditivos alimentarios autorizados, con sus condiciones de uso y las listas de la Unión de aditivos permitidos",
+    "Los aditivos alimentarios autorizados",
     "La información alimentaria facilitada al consumidor"
    ],
    "correcta": 3,
@@ -2626,7 +2626,7 @@
    "opciones": [
     "La protección de la calidad alimentaria, la lucha contra el fraude y la defensa de los consumidores",
     "La certificación sanitaria en exportaciones, con los controles previos a la salida de los productos hacia países terceros",
-    "El cumplimiento de la legislación en producción primaria, bienestar animal, sanidad vegetal e higiene de las explotaciones",
+    "El cumplimiento de la legislación en producción primaria, bienestar animal",
     "Los intercambios fronterizos de animales y plantas, con los controles en puestos de inspección y su certificación"
    ],
    "correcta": 0,
@@ -2673,7 +2673,7 @@
    "pregunta": "Respecto al plan autonómico de control de la cadena alimentaria de Aragón (PACCAA):",
    "opciones": [
     "Lo aprueba la AESAN, que lo elabora directamente para todas las comunidades autónomas sin su participación en el proceso",
-    "Ya se ha publicado el PACCAA 2026-2030, que sustituye con efectos inmediatos al plan anterior de la Comunidad Autónoma",
+    "Ya se ha publicado el PACCAA 2026-2030",
     "El último publicado es el 2021-2025 y aún no hay uno 2026-2030",
     "Aragón no elabora plan propio y aplica directamente el PNCOCA en todo su territorio, sin adaptarlo a sus necesidades"
    ],
@@ -2706,7 +2706,7 @@
    "opciones": [
     "Sin previo aviso y con una frecuencia basada en el riesgo",
     "Siempre con aviso previo de una semana, para que el operador pueda preparar la documentación que la autoridad solicite",
-    "Una vez al año en todos los establecimientos por igual, con independencia del riesgo que presente cada actividad",
+    "Una vez al año en todos los establecimientos por igual",
     "Solo a petición del operador, que decide cuándo desea que la autoridad realice el control en su establecimiento"
    ],
    "correcta": 0,
@@ -2913,7 +2913,7 @@
    "pregunta": "Entre los programas de seguridad alimentaria del plan nacional de control figuran, entre otros:",
    "opciones": [
     "El control de la legionela en torres de refrigeración y condensadores evaporativos de instalaciones de riesgo",
-    "El control de piscinas y aguas de baño, con la vigilancia de los parámetros físico-químicos y microbiológicos del agua",
+    "El control de piscinas y aguas de baño",
     "El control de la calidad del aire, con la vigilancia de los contaminantes atmosféricos en las estaciones de la red",
     "Alérgenos, información al consumidor, contaminantes y residuos de plaguicidas"
    ],
@@ -3282,7 +3282,7 @@
    "opciones": [
     "Debe estar disponible antes de la compra, salvo las fechas",
     "Solo debe entregarse junto con el producto, en el momento de la recepción del pedido por parte del consumidor final",
-    "Solo es obligatoria para los alimentos frescos, y no para los envasados que se venden por internet o por teléfono",
+    "Solo es obligatoria para los alimentos frescos",
     "No es obligatoria, porque el consumidor puede consultar la etiqueta cuando reciba el producto en su domicilio"
    ],
    "correcta": 0,
@@ -3555,7 +3555,7 @@
     "Lo que caduca antes sale primero, con independencia del orden en que haya entrado en el almacén de la empresa",
     "Lo primero que entra es lo primero que sale",
     "Se sirve primero lo más barato, para reducir las pérdidas económicas que supone el almacenamiento de las existencias",
-    "Lo último que entra es lo primero que sale, de modo que las mercancías más recientes se consumen siempre antes"
+    "Lo último que entra es lo primero que sale"
    ],
    "correcta": 1,
    "explicacion": "FIFO: primero en entrar, primero en salir; FEFO: primero en caducar, primero en salir."
@@ -3571,7 +3571,7 @@
     "Separados del suelo y de la pared, en un lugar limpio, seco, ventilado y protegido de plagas",
     "Directamente sobre el suelo, para facilitar la limpieza diaria de las estanterías y reducir el espacio que ocupan los productos",
     "Al sol, para que la luz directa evite la humedad y destruya los microorganismos que se encuentran en el envase",
-    "Junto a los productos de limpieza, para tener a mano los materiales necesarios para la desinfección del almacén"
+    "Junto a los productos de limpieza"
    ],
    "correcta": 0,
    "explicacion": "Se colocan en palés o estanterías, separados de pared y suelo, lejos de los productos químicos."
@@ -4081,7 +4081,7 @@
    "pregunta": "La AESAN recomienda que las embarazadas y los niños menores de 10 años eviten el consumo de:",
    "opciones": [
     "La merluza y el bacalao, por su elevado contenido en parásitos que resisten la cocción habitual",
-    "Las sardinas y los boquerones, por su alto contenido en histamina cuando se consumen en fresco",
+    "Las sardinas y los boquerones",
     "Pez espada, tiburón, atún rojo y lucio, por su contenido en mercurio",
     "El salmón de piscifactoría, por su contenido en residuos de antibióticos utilizados en su cría"
    ],
@@ -4386,7 +4386,7 @@
    "opciones": [
     "Los insectos, que se posan sobre los alimentos y transportan microorganismos desde la basura y los desechos",
     "El agua de riego contaminada por residuos fecales, que moja las hortalizas durante su cultivo en campo",
-    "Las esporas presentes en el suelo, que se depositan sobre los productos vegetales durante su recolección",
+    "Las esporas presentes en el suelo",
     "Los manipuladores (fosas nasales, heridas)"
    ],
    "correcta": 3,
@@ -4403,7 +4403,7 @@
     "Vómitos de aparición rápida, entre 1 y 6 horas después",
     "Fiebre alta que aparece varios días después de haber ingerido el alimento contaminado por la bacteria",
     "Síndrome urémico hemolítico, con insuficiencia renal aguda en los niños y personas de edad avanzada",
-    "Parálisis flácida descendente, que comienza por los músculos de la cara y afecta después a la respiración"
+    "Parálisis flácida descendente"
    ],
    "correcta": 0,
    "explicacion": "La enterotoxina estafilocócica provoca vómitos en pocas horas; al ser termoestable, el recalentamiento no la destruye."
@@ -4496,7 +4496,7 @@
    "tema_nombre": "Contaminantes biológicos de los alimentos",
    "pregunta": "La variante de la enfermedad de Creutzfeldt-Jakob se relaciona con:",
    "opciones": [
-    "La toxoplasmosis, enfermedad parasitaria que se transmite por carne poco cocinada o por heces de gatos",
+    "La toxoplasmosis",
     "El norovirus, causante de gastroenteritis aguda que se transmite por alimentos y por contacto entre personas",
     "La triquinosis, enfermedad parasitaria que se transmite por el consumo de carne de cerdo o de jabalí",
     "La encefalopatía espongiforme bovina, causada por priones"
@@ -4515,7 +4515,7 @@
     "0 ºC durante 48 horas, temperatura que no basta para destruir las larvas del parásito en el pescado",
     "-18 ºC durante 2 horas, tiempo que resulta insuficiente para inactivar las larvas presentes en el pescado",
     "-20 ºC o menos durante al menos 24 horas",
-    "-5 ºC durante una semana, temperatura que no basta para destruir las larvas del parásito en el pescado"
+    "-5 ºC durante una semana"
    ],
    "correcta": 2,
    "explicacion": "-20 ºC al menos 24 h (o -35 ºC 15 h). También se destruye cocinando a 60 ºC o más."
@@ -4528,7 +4528,7 @@
    "tema_nombre": "Contaminantes biológicos de los alimentos",
    "pregunta": "Los establecimientos de restauración deben congelar previamente el pescado que sirvan:",
    "opciones": [
-    "Frito en aceite, ya que el tratamiento térmico a temperaturas elevadas destruye las larvas del parásito",
+    "Frito en aceite",
     "Cocido en agua a ebullición durante el tiempo suficiente para que se alcancen los 60 ºC en el centro",
     "En conserva esterilizada, porque el tratamiento térmico aplicado destruye las larvas del parásito presentes",
     "Crudo o casi crudo"
@@ -4689,7 +4689,7 @@
    "pregunta": "¿Cuál de las siguientes NO es una de las 5 claves de la OMS para la inocuidad de los alimentos?",
    "opciones": [
     "Consumir siempre los alimentos crudos, sin cocinarlos",
-    "Separar los alimentos crudos de los cocinados, que es una de las cinco claves de la OMS sobre inocuidad",
+    "Separar los alimentos crudos de los cocinados",
     "Usar agua y materias primas seguras, que es una de las cinco claves de la OMS sobre inocuidad",
     "Mantener la limpieza de manos, superficies y utensilios, que es una de las cinco claves de la OMS"
    ],
@@ -4832,7 +4832,7 @@
    "tema_nombre": "Toma de muestras de alimentos",
    "pregunta": "El análisis dirimente se realiza cuando:",
    "opciones": [
-    "El interesado no está presente en el acto de la toma de muestras, y no ha designado representante alguno",
+    "El interesado no está presente en el acto de la toma de muestras",
     "La muestra es perecedera, y no puede conservarse el tiempo necesario para realizar un análisis contradictorio",
     "Los resultados del análisis inicial y del contradictorio no coinciden",
     "El laboratorio oficial no está acreditado, por lo que sus resultados carecen de validez para el procedimiento"
@@ -5057,7 +5057,7 @@
    "pregunta": "Para tomar muestras de superficies de trabajo se emplean:",
    "opciones": [
     "Conos Imhoff, que se utilizan para medir los sólidos sedimentables en muestras de aguas residuales",
-    "Botellas Niskin, que se emplean para tomar muestras de agua a distintas profundidades en medios marinos",
+    "Botellas Niskin",
     "Frascos con tiosulfato sódico, que se utilizan para neutralizar el cloro en las muestras de agua de consumo",
     "Hisopos o placas de contacto"
    ],
@@ -5346,7 +5346,7 @@
    "opciones": [
     "100 ºC durante 5 minutos, temperatura y tiempo que se exigen para la esterilización de los alimentos envasados",
     "Al menos 74 ºC durante 15 segundos",
-    "63 ºC durante 20 segundos, temperatura que se exige para el mantenimiento en caliente de la comida preparada",
+    "63 ºC durante 20 segundos",
     "65 ºC durante 1 minuto, que es la temperatura exigida para la regeneración de alimentos en las cocinas centrales"
    ],
    "correcta": 1,
@@ -5489,7 +5489,7 @@
    "pregunta": "¿Qué riesgo es característico de los grandes guisos de carne preparados con antelación y enfriados lentamente?",
    "opciones": [
     "La formación de acrilamida, que se produce al someter alimentos ricos en almidón a temperaturas elevadas",
-    "La presencia de Anisakis en las carnes, que aparece cuando se cocinan a temperaturas inferiores a 60 ºC",
+    "La presencia de Anisakis en las carnes",
     "La contaminación por bisfenol A, que procede de los recipientes plásticos en que se almacenan los guisos",
     "La proliferación de Clostridium perfringens"
    ],
@@ -5506,7 +5506,7 @@
    "opciones": [
     "La congelación de los productos expuestos, que se produce por las bajas temperaturas ambientales de las ferias",
     "La utilización de ovoproductos en las elaboraciones, que se emplean para sustituir el huevo crudo en las recetas",
-    "El exceso de controles oficiales, que impide a los feriantes desarrollar con normalidad su actividad comercial",
+    "El exceso de controles oficiales",
     "La falta de agua, de frío y de lavamanos"
    ],
    "correcta": 3,
@@ -5523,7 +5523,7 @@
     "No se exige ninguna formación a los manipuladores, porque se considera suficiente la experiencia previa en el puesto",
     "Solo deben recibir formación los responsables del establecimiento, y no el resto de los trabajadores que manipulan",
     "El operador garantiza la formación; ya no hay carné obligatorio",
-    "Es obligatorio un carné expedido por la comunidad autónoma, que se renueva cada cuatro años mediante un examen"
+    "Es obligatorio un carné expedido por la comunidad autónoma"
    ],
    "correcta": 2,
    "explicacion": "El R. 852/2004 (Anexo II, cap. XII) obliga al operador a formar a los manipuladores; el carné de manipulador desapareció."
@@ -5845,7 +5845,7 @@
    "tema_nombre": "Sanidad ambiental y contaminación atmosférica",
    "pregunta": "Los niveles más altos de ozono troposférico suelen registrarse:",
    "opciones": [
-    "En invierno por la mañana, y en particular en el centro de las ciudades con mayor intensidad de tráfico",
+    "En invierno por la mañana",
     "En verano por la tarde, a menudo en zonas periurbanas",
     "En otoño, y sobre todo en los márgenes de las autopistas y de las vías con mayor intensidad de circulación",
     "De noche, y sobre todo en las zonas industriales en las que se concentran las emisiones de los procesos productivos"
@@ -5861,7 +5861,7 @@
    "tema_nombre": "Sanidad ambiental y contaminación atmosférica",
    "pregunta": "La principal fuente de óxidos de nitrógeno en las ciudades es:",
    "opciones": [
-    "Las calefacciones de leña, que emiten sobre todo partículas y monóxido de carbono durante el invierno en las ciudades",
+    "Las calefacciones de leña",
     "La agricultura, que emite principalmente amoníaco y metano procedentes de los fertilizantes y de la ganadería intensiva",
     "Los vertederos, que emiten principalmente metano y otros gases procedentes de la descomposición de los residuos orgánicos",
     "El tráfico, sobre todo diésel"
@@ -5974,7 +5974,7 @@
    "pregunta": "Los umbrales de información y de alerta a la población por ozono son, respectivamente:",
    "opciones": [
     "180 y 240 µg/m³ (valores horarios)",
-    "120 y 180 µg/m³, valores que corresponden al objetivo a largo plazo y al umbral de información, respectivamente",
+    "120 y 180 µg/m³",
     "240 y 360 µg/m³, valores que corresponden al umbral de alerta y al umbral de emergencia, respectivamente en la norma",
     "100 y 200 µg/m³, valores que corresponden a las recomendaciones de la OMS y al valor límite horario de la norma"
    ],
@@ -6152,7 +6152,7 @@
     "Se superó el valor límite anual de PM2,5 en la mayor parte de las estaciones de la red de la ciudad de Zaragoza",
     "Se superó el valor límite anual de NO2 en todas las estaciones de la red de control de la ciudad de Zaragoza",
     "No se superó ningún valor límite legal de NO2, PM10, PM2,5, O3, SO2 ni CO",
-    "Se activó varias veces el umbral de alerta por ozono, con avisos a la población en las estaciones periurbanas de la ciudad"
+    "Se activó varias veces el umbral de alerta por ozono"
    ],
    "correcta": 2,
    "explicacion": "En 2024 el NO2 medio anual estuvo entre 11 y 23 µg/m³, las PM10 entre 11 y 18 y las PM2,5 entre 7 y 10, sin superar ningún valor límite."
@@ -6680,7 +6680,7 @@
    "pregunta": "El carbón activo se utiliza en potabilización principalmente para:",
    "opciones": [
     "Coagular las partículas coloidales presentes en el agua para que puedan agruparse y separarse después por decantación",
-    "Desinfectar el agua con efecto residual, de modo que quede protegida frente a una posible recontaminación en la red",
+    "Desinfectar el agua con efecto residual",
     "Ajustar el pH del agua hasta valores próximos a la neutralidad antes de su distribución a la red de abastecimiento",
     "Eliminar por adsorción olores, sabores, plaguicidas y materia orgánica"
    ],
@@ -6855,7 +6855,7 @@
    "tema_nombre": "Aguas de consumo y potabilización",
    "pregunta": "El Canal Imperial de Aragón capta el agua del Ebro en:",
    "opciones": [
-    "El embalse de Yesa, que regula las aguas del río Aragón y suministra agua a la ciudad a través del canal de Bardenas",
+    "El embalse de Yesa",
     "El Bocal, en Fontellas (Navarra)",
     "La Almozara, donde se encuentra la toma del bombeo directo del Ebro que abastece a una parte de la ciudad",
     "Mequinenza, donde se encuentra el gran embalse que regula las aguas del Ebro en el tramo inferior de su curso"
@@ -7013,7 +7013,7 @@
    "tema": 21,
    "pregunta": "¿Por qué el cloro es el desinfectante más usado en el agua de consumo?",
    "opciones": [
-    "Porque no forma subproductos de desinfección, por lo que no es necesario controlar su presencia en el agua tratada",
+    "Porque no forma subproductos de desinfección",
     "Porque deja un efecto residual que protege el agua en la red",
     "Porque elimina también los metales pesados, que quedan retenidos en los lodos de la potabilizadora tras la cloración",
     "Porque es el único desinfectante autorizado por la normativa para su uso en el tratamiento del agua de consumo humano"
@@ -7433,7 +7433,7 @@
    "tema_nombre": "Control de calidad del agua de consumo",
    "pregunta": "Según el RD 3/2023, ¿qué parámetros NUNCA pueden reducirse ni eliminarse del control, aunque el PSA esté aprobado?",
    "opciones": [
-    "Los nitratos, los nitritos y el amonio, que pueden reducirse cuando el plan sanitario del agua haya sido aprobado",
+    "Los nitratos, los nitritos y el amonio",
     "E. coli, enterococos intestinales y turbidez",
     "El plomo, el cobre y el níquel, que pueden reducirse cuando el plan sanitario del agua haya sido aprobado",
     "Los plaguicidas y los trihalometanos, que pueden reducirse cuando el plan sanitario del agua haya sido aprobado"
@@ -7723,7 +7723,7 @@
    "opciones": [
     "Las sustancias perfluoroalquiladas (PFAS)",
     "E. coli, que ya figuraba entre los parámetros microbiológicos de la norma anterior sobre calidad del agua de consumo",
-    "Los nitratos, que ya figuraban entre los parámetros químicos de la norma anterior sobre calidad del agua de consumo",
+    "Los nitratos",
     "El arsénico, que ya figuraba entre los parámetros químicos de la norma anterior sobre calidad del agua de consumo"
    ],
    "correcta": 0,
@@ -7818,7 +7818,7 @@
    "pregunta": "Según el RD 3/2023, una situación de excepción solo puede autorizarse para:",
    "opciones": [
     "Determinados parámetros químicos, sin riesgo grave para la salud",
-    "Los parámetros microbiológicos durante un máximo de un año, siempre que el operador presente un plan de mejora",
+    "Los parámetros microbiológicos durante un máximo de un año",
     "El cloro libre residual, cuyo valor puede quedar por debajo del mínimo si el operador lo solicita a la autoridad sanitaria",
     "Cualquier parámetro de los controlados, incluidos los microbiológicos, siempre que el operador presente una solicitud motivada"
    ],
@@ -7977,7 +7977,7 @@
    "tema": 22,
    "pregunta": "Si se detecta contaminación microbiológica en la red de agua de consumo, ¿qué procede?",
    "opciones": [
-    "Aumentar el cloro sin comunicarlo a la autoridad sanitaria, para evitar que se produzca alarma entre la población abastecida",
+    "Aumentar el cloro sin comunicarlo a la autoridad sanitaria",
     "Comunicarlo a la autoridad sanitaria, investigar la causa, corregirla e informar a la población si hay riesgo",
     "Repetir el análisis y no actuar hasta tener dos resultados positivos consecutivos que confirmen la contaminación microbiológica",
     "Cortar siempre el suministro de agua en todo el municipio, aunque la contaminación afecte solo a una parte de la red"
@@ -8646,7 +8646,7 @@
    "tema_nombre": "Legionelosis",
    "pregunta": "El método diagnóstico habitual de la legionelosis es:",
    "opciones": [
-    "La prueba de la tuberculina, que se utiliza para el diagnóstico de la infección tuberculosa latente en personas expuestas",
+    "La prueba de la tuberculina",
     "El cultivo de heces, que se utiliza para el diagnóstico de las infecciones intestinales producidas por bacterias entéricas",
     "La detección del antígeno en orina",
     "La biopsia hepática, que se utiliza para el diagnóstico de enfermedades del hígado cuando no bastan otras pruebas"
@@ -8950,7 +8950,7 @@
    "tema_nombre": "Legionelosis",
    "pregunta": "En una torre de refrigeración, un recuento de Legionella igual o superior a 10.000 UFC/L obliga a:",
    "opciones": [
-    "Mantener los programas actuales de mantenimiento, sin introducir modificaciones en las medidas de prevención y control aplicadas",
+    "Mantener los programas actuales de mantenimiento",
     "Parar la instalación, vaciarla, limpiarla y desinfectarla antes de arrancar",
     "Repetir la muestra a los 15-30 días sin adoptar ninguna otra medida sobre la instalación ni sobre el plan de control",
     "Aumentar la temperatura del agua hasta 30 ºC, para que se destruya la bacteria presente en el circuito de la instalación"
@@ -9215,7 +9215,7 @@
     "El RD 742/2013, de 27 de septiembre",
     "El RD 487/2022, de 21 de junio, que establece los requisitos sanitarios para la prevención y control de la legionelosis",
     "El RD 3/2023, de 10 de enero, que establece los criterios técnico-sanitarios de la calidad del agua de consumo humano",
-    "El RD 1341/2007, de 11 de octubre, sobre la gestión de la calidad de las aguas de baño en las zonas de uso recreativo"
+    "El RD 1341/2007, de 11 de octubre"
    ],
    "correcta": 0,
    "explicacion": "El RD 742/2013 regula las piscinas; el 1341/2007 las aguas de baño."
@@ -9228,7 +9228,7 @@
    "tema_nombre": "Piscinas y aguas de baño",
    "pregunta": "Según el RD 742/2013, una piscina tipo 1 es aquella en la que:",
    "opciones": [
-    "La piscina es un servicio complementario de otra actividad principal, como ocurre en hoteles, campings o centros de turismo rural",
+    "La piscina es un servicio complementario de otra actividad principal, como ocurre en hoteles",
     "La piscina pertenece a una comunidad de propietarios y su uso se limita a los vecinos del edificio y a sus invitados",
     "La actividad acuática es el objetivo principal: piscinas públicas, de ocio, parques acuáticos o spas",
     "La piscina es privada y unifamiliar, y su uso se limita a los miembros de la familia que reside en la vivienda"
@@ -9292,7 +9292,7 @@
    "tema_nombre": "Piscinas y aguas de baño",
    "pregunta": "Según el RD 742/2013, el control de rutina de una piscina se realiza:",
    "opciones": [
-    "Mensualmente en un laboratorio acreditado, mediante la toma de muestras de agua del vaso por parte del personal técnico",
+    "Mensualmente en un laboratorio acreditado",
     "Una vez a la semana, mediante la medición de los parámetros de campo por parte del personal responsable de la instalación",
     "Solo antes de la apertura de la temporada, mediante un análisis completo del agua del vaso en un laboratorio acreditado",
     "Diariamente, por la mañana antes de abrir al público"
@@ -9518,7 +9518,7 @@
    "opciones": [
     "Igual a la del agua del vaso, de forma que no se produzcan diferencias de temperatura entre ambos medios en el recinto",
     "Entre 1 y 2 ºC superior a la del agua",
-    "5 ºC inferior a la del agua del vaso, para que los bañistas no sufran sensación de calor al salir del agua",
+    "5 ºC inferior a la del agua del vaso",
     "10 ºC superior a la del agua del vaso, para que los bañistas no sufran sensación de frío al salir del agua"
    ],
    "correcta": 1,
@@ -9598,7 +9598,7 @@
    "opciones": [
     "Cada año antes del 30 de abril, junto con la comunicación de los datos analíticos de la temporada anterior de la instalación",
     "Al dar de alta la piscina, cuando cambien y como mínimo cada 5 años",
-    "Solo una vez, en el momento del alta de la instalación, sin obligación de actualizar los datos si no se modifica la piscina",
+    "Solo una vez, en el momento del alta de la instalación",
     "Cada mes, junto con la comunicación de los datos analíticos del control de rutina que se realiza de forma diaria en la instalación"
    ],
    "correcta": 1,
@@ -9647,7 +9647,7 @@
     "Tipo 1, 2, 3A y 3B, que son las categorías en las que se clasifican las piscinas según su uso y las actividades que se desarrollan",
     "Insuficiente, suficiente, buena y excelente",
     "Conforme y no conforme, que son las dos únicas categorías que utiliza la norma para calificar los resultados de los controles analíticos",
-    "Apta, apta con no conformidad y no apta, que son las categorías que se utilizan para clasificar el agua de consumo humano"
+    "Apta, apta con no conformidad y no apta"
    ],
    "correcta": 1,
    "explicacion": "La calificación anual usa los datos de la temporada y de las tres anteriores."
@@ -9740,7 +9740,7 @@
    "tema_nombre": "Piscinas y aguas de baño",
    "pregunta": "Las aguas de baño a las que se aplica el RD 1341/2007 son:",
    "opciones": [
-    "Las aguas de las fuentes ornamentales, que son instalaciones con aerosoles que se regulan por la norma sobre legionelosis",
+    "Las aguas de las fuentes ornamentales",
     "Los spas y balnearios, que son instalaciones de uso terapéutico que se regulan por su normativa sectorial específica",
     "Todas las piscinas de uso público, que son instalaciones artificiales que se regulan por su normativa específica de piscinas",
     "Las aguas superficiales continentales y marítimas censadas por las CC. AA."
@@ -9772,7 +9772,7 @@
     "El sistema de alertas de Legionella, que recoge los casos y los brotes de legionelosis notificados por las comunidades autónomas",
     "El sistema de información de aguas de baño, que recoge los datos de las zonas de baño marítimas y continentales de España",
     "El sistema de información nacional de piscinas",
-    "El sistema de información de agua de consumo, que recoge los datos de las zonas de abastecimiento y de sus controles"
+    "El sistema de información de agua de consumo"
    ],
    "correcta": 2,
    "explicacion": "SILOÉ es el sistema de información de piscinas (RD 742/2013). NÁYADE es el de aguas de baño y SINAC el de agua de consumo.",
@@ -9821,7 +9821,7 @@
    "pregunta": "¿Qué es NÁYADE?",
    "opciones": [
     "El registro de establecimientos biocidas, que recoge los datos de las empresas que realizan tratamientos con productos biocidas",
-    "El sistema de información nacional de piscinas, que recoge los datos de las piscinas de uso público y de sus controles",
+    "El sistema de información nacional de piscinas",
     "El sistema de información nacional de aguas de baño",
     "El sistema de información de agua de consumo, que recoge los datos de las zonas de abastecimiento y de sus controles"
    ],
@@ -10004,7 +10004,7 @@
    "tema_nombre": "Muestreo de aguas",
    "pregunta": "La muestra más adecuada para conocer la carga contaminante diaria de un vertido de aguas residuales es:",
    "opciones": [
-    "Una muestra integrada a varias profundidades, tomada con un equipo que recoge porciones del agua del vertido en distintos niveles",
+    "Una muestra integrada a varias profundidades",
     "Una muestra compuesta de 24 horas proporcional al caudal",
     "Una muestra tomada solo durante la noche, cuando el caudal del vertido es menor y la concentración de contaminantes más estable",
     "Una muestra simple tomada a mediodía, cuando el caudal del vertido es mayor y la concentración de contaminantes más elevada"
@@ -10039,7 +10039,7 @@
     "Dejar el difusor puesto y llenar el frasco estéril hasta rebosar, para que no quede aire en su interior antes de cerrarlo",
     "Tomar la primera agua que sale del grifo sin desinfectarlo, para recoger el agua que ha estado en contacto con la instalación",
     "Retirar filtros, desinfectar el grifo, dejar correr 2-3 minutos y llenar el frasco estéril sin tocar el interior",
-    "Enjuagar el frasco estéril con el agua del grifo antes de llenarlo, para que no queden restos de otras sustancias en su interior"
+    "Enjuagar el frasco estéril con el agua del grifo antes de llenarlo"
    ],
    "correcta": 2,
    "explicacion": "Así la muestra representa el agua de la red y no la contaminación del grifo."
@@ -10183,7 +10183,7 @@
     "Congeladas sin ningún conservante, en frascos de vidrio ámbar que se mantienen a -18 ºC hasta el momento del análisis",
     "En plástico, acidificadas con ácido nítrico hasta pH < 2",
     "Con ácido sulfúrico y en la oscuridad, en frascos de vidrio que se mantienen a temperatura ambiente hasta su análisis",
-    "En vidrio ámbar y con tiosulfato sódico, para neutralizar el cloro residual que pueda estar presente en la muestra"
+    "En vidrio ámbar y con tiosulfato sódico"
    ],
    "correcta": 1,
    "explicacion": "El HNO3 mantiene los metales en disolución y evita su adsorción en las paredes."
@@ -10197,7 +10197,7 @@
    "pregunta": "Las muestras de agua para la determinación de la DQO se conservan:",
    "opciones": [
     "Con tiosulfato sódico, que neutraliza el cloro residual y se añade al frasco antes de la toma de la muestra de agua",
-    "Con ácido nítrico hasta pH inferior a 2, que se utiliza para la conservación de las muestras destinadas al análisis de metales",
+    "Con ácido nítrico hasta pH inferior a 2",
     "Sin ningún conservante y a temperatura ambiente, porque la DQO no se altera durante el transporte y almacenamiento de la muestra",
     "Con ácido sulfúrico hasta pH < 2 y refrigeradas"
    ],
@@ -10228,7 +10228,7 @@
    "tema_nombre": "Muestreo de aguas",
    "pregunta": "Las muestras para el análisis de plaguicidas y otros compuestos orgánicos se recogen preferentemente en:",
    "opciones": [
-    "Frascos metálicos de cierre hermético, que protegen la muestra de la luz y de la humedad durante su transporte al laboratorio",
+    "Frascos metálicos de cierre hermético",
     "Plástico transparente de polietileno, que es el material habitual para recoger las muestras destinadas al análisis de aniones y cationes",
     "Bolsas de papel encerado, que protegen la muestra de la luz y de la humedad durante su transporte al laboratorio",
     "Vidrio ámbar, refrigeradas y en la oscuridad"
@@ -10470,7 +10470,7 @@
    "tema_nombre": "Aguas residuales",
    "pregunta": "El tratamiento primario de una EDAR consiste fundamentalmente en:",
    "opciones": [
-    "La desinfección con luz ultravioleta del efluente, para reducir la carga de microorganismos antes de su vertido al cauce",
+    "La desinfección con luz ultravioleta del efluente",
     "La decantación primaria de los sólidos sedimentables",
     "La eliminación biológica de la materia orgánica por los microorganismos del fango activo, con aporte de oxígeno en el reactor",
     "La eliminación de nitrógeno y de fósforo del agua residual, mediante procesos biológicos o químicos específicos de afino"
@@ -10600,7 +10600,7 @@
    "opciones": [
     "125 mg O2/L o una reducción del 75 %",
     "250 mg O2/L, valor máximo que se admite para la DQO tras el tratamiento secundario en aglomeraciones de menos de 2.000 habitantes",
-    "25 mg O2/L o una reducción del 90 %, que son los valores máximos fijados para la DBO5 y no para la DQO del efluente",
+    "25 mg O2/L o una reducción del 90 %",
     "35 mg/L o una reducción del 90 %, que son los valores máximos fijados para los sólidos en suspensión y no para la DQO"
    ],
    "correcta": 0,
@@ -10919,7 +10919,7 @@
    "pregunta": "En la EDAR de La Almozara, el tratamiento biológico es de:",
    "opciones": [
     "Fangos activados de aireación prolongada",
-    "Lechos bacterianos, que son sistemas de biopelícula fija en los que el agua se riega sobre un soporte de piedras o plástico",
+    "Lechos bacterianos",
     "Lagunaje, que es un sistema de depuración natural que se emplea en núcleos pequeños con terreno disponible suficiente",
     "Biodiscos, que son sistemas de biopelícula en los que unos discos giratorios se sumergen parcialmente en el agua residual"
    ],
@@ -11149,7 +11149,7 @@
    "tema_nombre": "Cambio climático y salud",
    "pregunta": "Que un año concreto supere 1,5 ºC de calentamiento:",
    "opciones": [
-    "Supone incumplir automáticamente el Acuerdo de París, porque el umbral de 1,5 ºC se fija para cada año natural por separado",
+    "Supone incumplir automáticamente el Acuerdo de París, porque el umbral de 1",
     "No supone incumplir el Acuerdo de París, que se refiere a promedios de décadas",
     "Anula el Acuerdo de París, que deja de tener efectos jurídicos para los países firmantes cuando se supera el umbral en un año",
     "Obliga a convocar una cumbre extraordinaria de las partes en un plazo máximo de seis meses, según lo previsto en el Acuerdo"
@@ -11166,7 +11166,7 @@
    "pregunta": "El objetivo del Acuerdo de París (2015) es mantener el aumento de la temperatura:",
    "opciones": [
     "En el nivel de 1990, de modo que no se produzca ningún aumento adicional de la temperatura media del planeta respecto a esa fecha",
-    "Por debajo de 1 ºC respecto a los niveles preindustriales, con el compromiso de que todos los países reduzcan sus emisiones a cero en 2030",
+    "Por debajo de 1 ºC respecto a los niveles preindustriales",
     "Por debajo de 3 ºC respecto a los niveles preindustriales, que es el máximo que se considera asumible por parte de los países firmantes",
     "Muy por debajo de 2 ºC y seguir esforzándose por limitarlo a 1,5 ºC"
    ],
@@ -11389,7 +11389,7 @@
    "tema_nombre": "Cambio climático y salud",
    "pregunta": "La Ley Europea del Clima (Reglamento (UE) 2021/1119) fija como objetivo:",
    "opciones": [
-    "Prohibir los combustibles fósiles en 2025 en todos los Estados miembros, sin periodos transitorios ni excepciones de ningún tipo",
+    "Prohibir los combustibles fósiles en 2025 en todos los Estados miembros",
     "Reducir las emisiones un 20 % en 2020 respecto a 1990, que fue el objetivo del paquete de clima y energía anterior",
     "La neutralidad climática en 2030, con una reducción de las emisiones netas del 100 % respecto a los niveles de 1990",
     "La neutralidad climática en 2050 y una reducción del 55 % de las emisiones netas en 2030"

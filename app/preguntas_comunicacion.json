@@ -1259,9 +1259,9 @@
   "pregunta": "El capital social de Zaragoza Cultural está dividido en:",
   "opciones": [
    "100 acciones ordinarias nominativas",
-   "10 acciones de distinta clase",
-   "60 acciones al portador",
-   "1.000 participaciones sociales"
+   "10 acciones de distinta clase, con derechos de voto diferentes según la titularidad",
+   "60 acciones al portador, repartidas entre el Ayuntamiento y otras entidades públicas",
+   "1.000 participaciones sociales, de las que una parte pertenece a entidades privadas"
   ],
   "correcta": 0,
   "explicacion": "Art. 5: 100 acciones ordinarias nominativas, numeradas del 1 al 100, todas del Ayuntamiento.",
@@ -1377,10 +1377,10 @@
   "tema_nombre": "La Sociedad Municipal Zaragoza Cultural S.A.U.",
   "pregunta": "La delegación permanente de facultades del Consejo en una Comisión Ejecutiva requiere:",
   "opciones": [
-   "Unanimidad de los consejeros",
-   "Mayoría simple de los asistentes",
-   "Mayoría absoluta de los presentes",
-   "El voto favorable de dos terceras partes de los componentes del Consejo"
+   "La unanimidad de todos los consejeros, presentes o ausentes, que consten en el registro de la Sociedad",
+   "La mayoría simple de los asistentes a la sesión en que se adopte el acuerdo de delegación",
+   "La mayoría absoluta de los presentes en la sesión, con voto de calidad del Presidente",
+   "El voto favorable de dos terceras partes de los consejeros"
   ],
   "correcta": 3,
   "explicacion": "Art. 16: hacen falta dos tercios del Consejo y no produce efecto hasta su inscripción en el Registro Mercantil.",
@@ -1394,8 +1394,8 @@
   "tema_nombre": "La Sociedad Municipal Zaragoza Cultural S.A.U.",
   "pregunta": "¿Quién asiste a las sesiones del Consejo de Administración con voz pero sin voto?",
   "opciones": [
-   "Nadie puede asistir sin ser consejero",
-   "El Alcalde y el Secretario del Pleno",
+   "Nadie, pues solo pueden asistir a las sesiones los consejeros que hayan sido designados por el Pleno",
+   "El Alcalde y el Secretario del Pleno, que asisten siempre como representantes del Ayuntamiento",
    "El Director/a Gerente y el Interventor General Municipal",
    "Los jefes de todas las unidades de la Sociedad"
   ],
@@ -1411,10 +1411,10 @@
   "tema_nombre": "La Sociedad Municipal Zaragoza Cultural S.A.U.",
   "pregunta": "El Director/a Gerente de Zaragoza Cultural:",
   "opciones": [
-   "Lo designa el Pleno municipal por cuatro años",
-   "Lo elige la Junta General entre funcionarios de carrera",
-   "Lo nombra el Consejo, a propuesta del Presidente, con un contrato de alta dirección",
-   "Es siempre el concejal de Cultura"
+   "Lo designa el Pleno municipal por un periodo de cuatro años, prorrogable por otros cuatro de manera automática",
+   "Lo elige la Junta General entre los funcionarios de carrera del Ayuntamiento que lo soliciten voluntariamente",
+   "Lo nombra el Consejo, a propuesta del Presidente, con contrato de alta dirección",
+   "Es siempre el concejal de Cultura del Ayuntamiento, que ejerce el cargo mientras dure el mandato corporativo"
   ],
   "correcta": 2,
   "explicacion": "Art. 17: lo nombra el Consejo a propuesta del Presidente, con contrato laboral especial de alta dirección, y puede cesarlo libremente.",
@@ -1429,8 +1429,8 @@
   "pregunta": "¿En qué plazo debe el Consejo formular las cuentas anuales?",
   "opciones": [
    "En seis meses desde el cierre del ejercicio",
-   "Antes del 30 de junio",
-   "En el primer mes del año",
+   "Antes del 30 de junio de cada año, para presentarlas ya aprobadas a la Junta General de la Sociedad",
+   "En el primer mes del año siguiente, junto con el informe de auditoría externa que la ley exige",
    "En un máximo de tres meses desde el cierre del ejercicio"
   ],
   "correcta": 3,
@@ -1479,10 +1479,10 @@
   "tema_nombre": "La Sociedad Municipal Zaragoza Cultural S.A.U.",
   "pregunta": "Delicias Discográficas es:",
   "opciones": [
-   "El programa de fiestas del barrio de Delicias",
-   "El festival de música de Harinera ZGZ",
-   "Una sala de conciertos del Auditorio",
-   "El sello que edita en formato físico los trabajos producidos en el Laboratorio Audiovisual"
+   "El programa de fiestas del barrio de Delicias, que se celebra cada año a finales del mes de mayo",
+   "El festival de música que se celebra cada año en el recinto de Harinera ZGZ durante el verano",
+   "Una sala de conciertos del Auditorio de Zaragoza, destinada a los grupos de música de cámara",
+   "El sello que edita en físico los trabajos del Laboratorio Audiovisual"
   ],
   "correcta": 3,
   "explicacion": "Es el sello del Laboratorio Audiovisual, con casi 250 referencias de todos los estilos.",
@@ -1514,8 +1514,8 @@
   "pregunta": "La Sala Multiusos del Auditorio tiene capacidad para unas:",
   "opciones": [
    "2.000 personas sentadas",
-   "800 personas de pie",
-   "10.000 personas de pie",
+   "800 personas de pie, y unas 400 sentadas cuando se monta el escenario en el centro de la sala",
+   "10.000 personas de pie, con una capacidad menor en la modalidad de público sentado en gradas",
    "6.500 personas de pie o 2.500 sentadas"
   ],
   "correcta": 3,
@@ -1531,9 +1531,9 @@
   "pregunta": "¿Cuál de estos objetivos recoge expresamente el art. 2.2 de los Estatutos de Zaragoza Cultural?",
   "opciones": [
    "Promover y participar en la organización de las fiestas tradicionales de la ciudad",
-   "Gestionar los museos de la Ruta de Caesaraugusta",
-   "Conceder licencias de espectáculos públicos",
-   "Gestionar las bibliotecas municipales"
+   "Gestionar los museos de la Ruta de Caesaraugusta y el resto de equipamientos culturales municipales",
+   "Conceder las licencias de espectáculos públicos y actividades recreativas que se celebran en el municipio",
+   "Gestionar las bibliotecas municipales y los centros de documentación del Ayuntamiento de Zaragoza"
   ],
   "correcta": 0,
   "explicacion": "Es el objetivo l) del art. 2.2; por eso la Sociedad organiza el Pilar o San Valero.",
@@ -1564,10 +1564,10 @@
   "tema_nombre": "Actividades y programación cultural. Fiestas del Pilar",
   "pregunta": "¿Cuál fue el lema de las Fiestas del Pilar 2026?",
   "opciones": [
-   "«El Pilar es de todos»",
+   "«El Pilar es de todos», un lema pensado para destacar el carácter popular y participativo de la fiesta",
    "«Este Pilar, te vas a emocionar»",
    "«Zaragoza se encuentra»",
-   "«Vive el Pilar»"
+   "«Vive el Pilar», un lema genérico que ya se había utilizado en ediciones anteriores de la programación"
   ],
   "correcta": 1,
   "explicacion": "Lema oficial de la edición de 2026.",
@@ -1616,9 +1616,9 @@
   "pregunta": "¿Dónde se hizo la presentación institucional de las Fiestas del Pilar 2026?",
   "opciones": [
    "En la Sala Hipóstila del Auditorio",
-   "En el Teatro Principal",
-   "En Harinera ZGZ",
-   "En el Torreón Fortea"
+   "En el Teatro Principal, ante autoridades, medios de comunicación y representantes de las entidades colaboradoras",
+   "En Harinera ZGZ, ante autoridades",
+   "En el Torreón Fortea, ante autoridades, medios de comunicación y representantes de las entidades colaboradoras"
   ],
   "correcta": 0,
   "explicacion": "Fue el 23 de septiembre de 2026 en la Sala Hipóstila del Auditorio.",
@@ -1649,10 +1649,10 @@
   "tema_nombre": "Actividades y programación cultural. Fiestas del Pilar",
   "pregunta": "El ciclo «Historias en Danza» del Pilar 2026 recuperó como escenario:",
   "opciones": [
-   "La Sala Mozart",
-   "La plaza Salamero",
+   "La Sala Mozart del Auditorio, que ya era sede habitual de los conciertos de cámara de la programación",
+   "La plaza Salamero, que ya era sede habitual de los espectáculos de calle del programa de fiestas",
    "El patio del Centro de Historias",
-   "La plaza Aragón"
+   "La plaza Aragón, que ya era sede habitual de los conciertos y actos de la programación del Pilar"
   ],
   "correcta": 2,
   "explicacion": "La principal novedad de artes escénicas fue recuperar el patio del Centro de Historias para la danza.",
@@ -1718,9 +1718,9 @@
   "pregunta": "El Ciclo de Introducción a la Música (CIM) del Auditorio se caracteriza por:",
   "opciones": [
    "Conciertos los domingos por la mañana, de enero a marzo",
-   "Conciertos de jazz en verano",
-   "Conciertos al aire libre en los barrios",
-   "Un festival de una sola semana en octubre"
+   "Conciertos de jazz en las noches de verano",
+   "Conciertos al aire libre en los distintos barrios de la ciudad, con entrada libre hasta completar el aforo",
+   "Un festival de una sola semana que se celebra en octubre, con conciertos de cámara en varias salas"
   ],
   "correcta": 0,
   "explicacion": "En 2026 fue su 46.ª edición: 13 conciertos en domingo entre el 4 de enero y el 29 de marzo.",
@@ -1734,10 +1734,10 @@
   "tema_nombre": "Actividades y programación cultural. Fiestas del Pilar",
   "pregunta": "¿Cuál de estos es uno de los tres grandes ciclos musicales del Auditorio?",
   "opciones": [
-   "Música al Raso",
-   "Teatreate",
-   "Ciclo de Solistas Pilar Bayona",
-   "Delicias a la fresca"
+   "Música al Raso, un ciclo de conciertos al aire libre que se celebra en espacios abiertos durante el verano",
+   "Teatreate, un ciclo de programación teatral dirigido al público familiar que se celebra en varios espacios",
+   "El Ciclo de Solistas Pilar Bayona",
+   "Delicias a la fresca, un ciclo de actividades de verano que se celebra en el barrio de Delicias"
   ],
   "correcta": 2,
   "explicacion": "Los tres ciclos son la Temporada de Grandes Conciertos, el Ciclo de Solistas Pilar Bayona y el CIM.",
@@ -1786,9 +1786,9 @@
   "pregunta": "¿Cómo organiza Harinera ZGZ buena parte de su programación?",
   "opciones": [
    "Con convocatorias abiertas de propuestas por cuatrimestres",
-   "Exclusivamente con la Junta de Distrito",
-   "Por concurso de méritos entre empresas",
-   "Solo con producciones propias de Zaragoza Cultural"
+   "Exclusivamente a través de la Junta de Distrito, que decide en cada periodo qué actividades se programan",
+   "Por concurso de méritos entre empresas del sector, que presentan sus propuestas de programación anual",
+   "Solo con producciones propias de Zaragoza Cultural, sin admitir propuestas de colectivos ni de artistas externos"
   ],
   "correcta": 0,
   "explicacion": "Personas, colectivos y entidades presentan propuestas por formulario web con un dosier en PDF.",
@@ -1819,10 +1819,10 @@
   "tema_nombre": "Actividades y programación cultural. Fiestas del Pilar",
   "pregunta": "¿Qué acontecimiento marcó el contexto de las Fiestas del Pilar 2026?",
   "opciones": [
-   "La Expo 2028",
+   "La Expo 2028, cuya preparación condicionó la programación y el presupuesto de las actividades de fiestas",
    "La designación de Zaragoza como Capital Europea del Deporte 2027",
-   "El centenario del Auditorio",
-   "El 50.º aniversario del Pilar como fiesta de interés turístico"
+   "El centenario del Auditorio, que se celebró con una programación especial a lo largo de todo el año",
+   "El 50.º aniversario de la declaración del Pilar como fiesta de interés turístico, con actos conmemorativos"
   ],
   "correcta": 1,
   "explicacion": "Las fiestas de 2026 estuvieron marcadas por la designación de Zaragoza como Capital Europea del Deporte 2027.",
@@ -1854,9 +1854,9 @@
   "pregunta": "En comunicación, el «ruido» es:",
   "opciones": [
    "Todo lo que distorsiona o dificulta que el mensaje llegue bien",
-   "La respuesta negativa del público",
-   "El número de impactos de una campaña",
-   "El volumen de un anuncio de radio"
+   "La respuesta negativa del público ante el mensaje, que se produce una vez que este ha sido recibido",
+   "El número de impactos de una campaña, que se calcula sumando las veces que el mensaje llega al público",
+   "El volumen de un anuncio de radio, que se mide en decibelios y se regula por la normativa de publicidad"
   ],
   "correcta": 0,
   "explicacion": "Ruido es cualquier interferencia (técnica, semántica, de contexto) entre emisor y receptor.",
@@ -1871,9 +1871,9 @@
   "pregunta": "La estructura de pirámide invertida en una nota de prensa consiste en:",
   "opciones": [
    "Poner lo más importante al principio y los detalles al final",
-   "Empezar por el contexto y terminar con la noticia",
-   "Alternar datos y citas por igual",
-   "Contar los hechos en orden cronológico"
+   "Empezar por el contexto y los antecedentes, y terminar con la noticia como cierre del texto de la nota",
+   "Alternar datos y citas por igual a lo largo del texto",
+   "Contar los hechos por orden cronológico, desde el primero hasta el último, sin destacar ninguno de ellos"
   ],
   "correcta": 0,
   "explicacion": "Si se corta el final no se pierde lo esencial; la entradilla responde a las 5 W.",
@@ -1955,10 +1955,10 @@
   "tema_nombre": "La comunicación en la Administración Pública",
   "pregunta": "La diferencia entre comunicación institucional y comunicación política es que en la institucional:",
   "opciones": [
-   "Se permite la propaganda en periodo electoral",
+   "Se permite la propaganda del gobierno de turno durante el periodo electoral, para dar a conocer su gestión",
    "Habla la institución con neutralidad, no un partido",
-   "Habla el partido que gobierna",
-   "Solo se usan redes sociales"
+   "Habla el partido que gobierna, y por eso puede incluir valoraciones y referencias a sus propios logros",
+   "Solo se usan las redes sociales"
   ],
   "correcta": 1,
   "explicacion": "La comunicación institucional es de servicio público, veraz y neutral.",
@@ -1990,9 +1990,9 @@
   "pregunta": "La convocatoria de prensa sirve para:",
   "opciones": [
    "Avisar a los medios de un acto o rueda de prensa: qué, cuándo y dónde",
-   "Contar la noticia completa ya publicada",
-   "Solicitar presupuestos a imprentas",
-   "Responder a una queja ciudadana"
+   "Contar la noticia completa ya publicada, con todos los datos, declaraciones y fotografías de que se dispone",
+   "Solicitar presupuestos a imprentas para la producción de los materiales impresos de una campaña de difusión",
+   "Responder a la queja de un ciudadano sobre un servicio, con la información que facilite el área responsable"
   ],
   "correcta": 0,
   "explicacion": "Invita a los medios a asistir; la nota de prensa cuenta la noticia.",
@@ -2023,10 +2023,10 @@
   "tema_nombre": "La comunicación en la Administración Pública",
   "pregunta": "¿Cuál es el orden lógico de una campaña de difusión cultural?",
   "opciones": [
-   "Evaluar, planificar, difundir, crear",
-   "Planificar, crear, difundir, evaluar",
-   "Difundir, crear, planificar, evaluar",
-   "Crear, difundir, evaluar, planificar"
+   "Evaluar, planificar",
+   "Planificar, crear, difundir y evaluar",
+   "Difundir, crear, planificar y evaluar, de modo que la planificación se hace una vez lanzados los mensajes",
+   "Crear, difundir, evaluar y planificar, de modo que la planificación se hace al final, cuando ya hay resultados"
   ],
   "correcta": 1,
   "explicacion": "Se planifica (objetivos, públicos, calendario), se crean los materiales, se difunden y se evalúan los resultados.",
@@ -2040,10 +2040,10 @@
   "tema_nombre": "La comunicación en la Administración Pública",
   "pregunta": "Si la web, el folleto y la nota de prensa de una actividad dan horarios distintos, la fuente de referencia es:",
   "opciones": [
-   "La de las redes sociales, por ser la más actual",
+   "La de las redes sociales, por ser la más actual y la que antes ven los ciudadanos interesados",
    "La que se publicó primero",
    "La información validada por la Unidad de Programación",
-   "La que elija el técnico de comunicación"
+   "La que elija el técnico de comunicación según su criterio, tras comparar los distintos soportes publicados"
   ],
   "correcta": 2,
   "explicacion": "Una sola versión de los datos, la de Programación; ante la duda se pregunta, no se inventa.",
@@ -2075,9 +2075,9 @@
   "pregunta": "El retorno que recibe un patrocinador consiste principalmente en:",
   "opciones": [
    "La difusión pública de su marca y su participación",
-   "El derecho a decidir la programación",
-   "Una rebaja de impuestos municipales",
-   "Una subvención pública"
+   "El derecho a decidir la programación de las actividades que patrocina, junto con los responsables culturales",
+   "Una rebaja de los impuestos municipales que le corresponde pagar al Ayuntamiento de Zaragoza cada ejercicio",
+   "Una subvención pública que recibe del Ayuntamiento a cambio de la aportación económica que realiza al evento"
   ],
   "correcta": 0,
   "explicacion": "El patrocinador aporta dinero o especie a cambio de visibilidad: logos, menciones, presencia en soportes.",
@@ -2091,10 +2091,10 @@
   "tema_nombre": "La comunicación en la Administración Pública",
   "pregunta": "En la comunicación pública, la accesibilidad universal implica:",
   "opciones": [
-   "Traducir todos los contenidos al inglés para llegar a los turistas",
-   "Usar siempre lenguaje técnico y jurídico para que la información sea precisa",
+   "Traducir todos los contenidos al inglés, para que la información llegue a los turistas extranjeros que visitan la ciudad",
+   "Usar siempre un lenguaje técnico y jurídico, para que la información publicada sea lo más precisa posible",
    "Adaptar los formatos para que la información llegue también a personas con discapacidad",
-   "Publicar la información únicamente en la web municipal, que es accesible"
+   "Publicar la información únicamente en la web municipal, por ser un canal que se considera accesible por definición"
   ],
   "correcta": 2,
   "explicacion": "Lectura fácil, subtítulos, texto alternativo, contraste suficiente, información clara.",
@@ -2108,10 +2108,10 @@
   "tema_nombre": "La comunicación en la Administración Pública",
   "pregunta": "En una rueda de prensa institucional, el orden de intervención y de colocación de las autoridades lo marca:",
   "opciones": [
-   "Los patrocinadores",
-   "El criterio de los periodistas",
+   "Los patrocinadores del acto, según la cuantía de su aportación económica a la organización del evento",
+   "El criterio de los periodistas que asisten, que se colocan según el interés informativo de cada autoridad",
    "El protocolo y el orden de precedencias",
-   "El orden de llegada"
+   "El orden de llegada de las autoridades a la sala, sin tener en cuenta ninguna regla de precedencia"
   ],
   "correcta": 2,
   "explicacion": "El protocolo respeta la jerarquía institucional; en Zaragoza se regula por un Reglamento.",
@@ -2126,9 +2126,9 @@
   "pregunta": "¿Cuál de estas acciones sirve para evaluar una campaña de difusión de un ciclo cultural?",
   "opciones": [
    "Comparar la asistencia con la del mismo periodo del año anterior",
-   "Contar cuántos carteles se encargaron",
-   "Revisar el presupuesto de la imprenta",
-   "Medir el número de páginas del programa"
+   "Contar cuántos carteles se encargaron a la imprenta",
+   "Revisar el presupuesto de la imprenta que produjo los materiales, como indicador del coste de la campaña",
+   "Medir el número de páginas del programa de mano, como indicador de la amplitud de la oferta cultural"
   ],
   "correcta": 0,
   "explicacion": "Los indicadores de resultado (asistencia, alcance, repercusión en prensa) miden el éxito; los de esfuerzo no.",
@@ -2160,9 +2160,9 @@
   "pregunta": "Según el Manual de redes del Ayuntamiento, ¿cómo se trata a la ciudadanía en los mensajes?",
   "opciones": [
    "De tú (segunda persona del singular)",
-   "De usted, siempre",
-   "En tercera persona",
-   "En primera persona del plural"
+   "De usted en todos los casos, por ser el trato más respetuoso con la ciudadanía en una institución pública",
+   "En tercera persona del singular",
+   "En primera persona del plural, de modo que el Ayuntamiento habla siempre en nombre de todos los vecinos"
   ],
   "correcta": 0,
   "explicacion": "Se prefiere el tuteo, porque el interlocutor se entiende como una persona concreta.",
@@ -2176,9 +2176,9 @@
   "tema_nombre": "Comunicación digital y redes sociales",
   "pregunta": "Según el Manual de redes municipal, escribir un texto entero en mayúsculas:",
   "opciones": [
-   "Es el estilo corporativo en Instagram",
+   "Es el estilo corporativo recomendado para los mensajes institucionales en Instagram y en el resto de redes",
    "Equivale a gritar y solo se usa de forma puntual",
-   "Mejora la accesibilidad",
+   "Mejora la accesibilidad de los mensajes para las personas con dificultades de lectura o baja visión",
    "Es obligatorio en los avisos urgentes"
   ],
   "correcta": 1,
@@ -2227,10 +2227,10 @@
   "tema_nombre": "Comunicación digital y redes sociales",
   "pregunta": "Si un ciudadano deja en redes una queja no urgente sobre un servicio, el Manual indica:",
   "opciones": [
-   "Contestar con una opinión personal",
-   "Ignorarlo",
+   "Contestar con una opinión personal del gestor del perfil, para que el ciudadano vea una respuesta cercana",
+   "Ignorarlo, porque las redes municipales no son un canal adecuado para atender las quejas de la ciudadanía",
    "Derivarlo al formulario de Quejas y sugerencias",
-   "Borrar el comentario"
+   "Borrar el comentario, para evitar que otros usuarios lo vean y se sumen a la queja del ciudadano"
   ],
   "correcta": 2,
   "explicacion": "El formulario de Quejas y sugerencias genera número de registro.",
@@ -2245,8 +2245,8 @@
   "pregunta": "¿Qué se hace con un comentario insultante o racista en un perfil municipal?",
   "opciones": [
    "Responder de forma contundente",
-   "Dejarlo visible para mostrar transparencia",
-   "Bloquear todos los comentarios del perfil",
+   "Dejarlo siempre visible, para mostrar transparencia y que el resto de usuarios pueda juzgar su contenido",
+   "Bloquear todos los comentarios del perfil mientras dure la situación, para evitar que se repitan mensajes similares",
    "Ocultarlo si la red lo permite y, si no, obviarlo"
   ],
   "correcta": 3,
@@ -2261,10 +2261,10 @@
   "tema_nombre": "Comunicación digital y redes sociales",
   "pregunta": "Ante un troll o un tema polémico, el Manual recomienda:",
   "opciones": [
-   "Cerrar temporalmente la cuenta hasta que la polémica se calme",
+   "Cerrar temporalmente la cuenta hasta que la polémica se calme, para evitar que el problema siga creciendo",
    "No discutir, mantener la calma e informar a la Dirección de Comunicación",
-   "Responder con humor e ironía para desactivar la provocación",
-   "Discutir con datos y argumentos hasta convencerle públicamente"
+   "Responder con humor e ironía para desactivar la provocación, adoptando un tono cercano y desenfadado con el usuario",
+   "Discutir con datos y argumentos hasta convencer públicamente al usuario"
   ],
   "correcta": 1,
   "explicacion": "Nunca discutir en línea; actuar con calma y avisar a Comunicación.",
@@ -2279,8 +2279,8 @@
   "pregunta": "Según el Manual de redes, un único comentario negativo:",
   "opciones": [
    "No es una crisis, pero gestionarlo mal sí puede provocarla",
-   "Es siempre una crisis",
-   "Debe borrarse de inmediato",
+   "Es siempre una crisis, porque cualquier comentario negativo afecta a la reputación de la institución en la red",
+   "Debe borrarse de inmediato, para evitar que otros usuarios lo vean y que la situación se vaya agravando",
    "Obliga a publicar un comunicado oficial"
   ],
   "correcta": 0,
@@ -2295,8 +2295,8 @@
   "tema_nombre": "Comunicación digital y redes sociales",
   "pregunta": "¿Qué tipos de crisis en redes distingue el Manual municipal?",
   "opciones": [
-   "Interna y externa",
-   "Leve, grave y muy grave",
+   "Interna y externa, según el origen de la polémica y la relación que tengan con la institución las personas implicadas",
+   "Leve, grave y muy grave, según el número de usuarios implicados y el alcance que tenga la polémica en las redes",
    "Por acumulación, orquestada o espontánea",
    "Técnica, política y económica"
   ],
@@ -2346,10 +2346,10 @@
   "tema_nombre": "Comunicación digital y redes sociales",
   "pregunta": "Según el Manual municipal, YouTube se usa sobre todo como:",
   "opciones": [
-   "Red para atención ciudadana",
-   "Canal de avisos de última hora",
+   "Red para la atención ciudadana, donde se responden las consultas y las quejas que llegan al Ayuntamiento",
+   "Canal de avisos de última hora, para informar de incidencias, cortes de tráfico y otras situaciones urgentes",
    "Repositorio o hemeroteca del material audiovisual",
-   "Red para fotos en formato cuadrado"
+   "Red para compartir fotos en formato cuadrado, con un estilo visual cuidado y mensajes breves para los seguidores"
   ],
   "correcta": 2,
   "explicacion": "X es informativa, Facebook más extensa, Instagram visual y YouTube el archivo de vídeo.",
@@ -2364,9 +2364,9 @@
   "pregunta": "¿Qué recoge el Manual municipal sobre el lenguaje inclusivo en redes?",
   "opciones": [
    "Usar genéricos como «alumnado» o «infancia» y no usar «@» ni «x»",
-   "Usar «x» (todxs)",
-   "Usar «@» para englobar ambos géneros",
-   "Usar siempre el masculino genérico"
+   "Usar la «x» para incluir a todas las personas (todxs), porque es la fórmula que recoge el Manual para el lenguaje inclusivo",
+   "Usar la «@» para englobar ambos géneros (tod@s), porque es la fórmula que recoge el Manual para el lenguaje inclusivo",
+   "Usar siempre el masculino genérico, porque es la fórmula que recoge el Manual para el lenguaje inclusivo en las redes"
   ],
   "correcta": 0,
   "explicacion": "Se prefieren alternativas léxicas; nunca «@» ni «x».",
@@ -2414,10 +2414,10 @@
   "tema_nombre": "Comunicación digital y redes sociales",
   "pregunta": "Según el Manual de redes, ¿dónde va el enlace en una publicación?",
   "opciones": [
-   "Al principio, antes del texto",
-   "Solo en los comentarios",
-   "En mitad del mensaje",
-   "Al final, con una llamada a la acción y acortado"
+   "Al principio del mensaje, antes del texto, para que sea lo primero que vean los usuarios al leer la publicación",
+   "Solo en los comentarios de la publicación, para que el texto principal quede limpio y sin enlaces que distraigan",
+   "En mitad del mensaje, para separar el texto en dos partes y facilitar la lectura de las publicaciones más largas",
+   "Al final, con llamada a la acción y acortado"
   ],
   "correcta": 3,
   "explicacion": "Al final, precedido de «Más info. >» y acortado con Bitly; se prefiere la web municipal.",
@@ -2431,10 +2431,10 @@
   "tema_nombre": "Comunicación digital y redes sociales",
   "pregunta": "Cuando un empleado responde en un perfil municipal, debe hacerlo:",
   "opciones": [
-   "Solo si tiene autorización del Alcalde",
-   "Con su nombre y su opinión",
+   "Solo si tiene autorización expresa del Alcalde",
+   "Con su nombre y su opinión, para dar un tono más cercano a las respuestas que se dan a la ciudadanía",
    "Siempre como institución, nunca a título personal",
-   "Desde su cuenta personal"
+   "Desde su cuenta personal, para que la respuesta llegue directamente al usuario y se considere más cercana"
   ],
   "correcta": 2,
   "explicacion": "Quien publica actúa como portavoz de la institución.",
@@ -2482,10 +2482,10 @@
   "tema_nombre": "Producción de materiales de comunicación cultural",
   "pregunta": "El sangrado de un documento para imprenta es:",
   "opciones": [
-   "El espacio de separación que se deja entre dos columnas de texto",
-   "Una tinta especial que se aplica a los fondos de color intenso",
-   "Un margen extra, normalmente de unos 3 mm, que se corta tras imprimir",
-   "El margen interior que se deja para la encuadernación del folleto"
+   "El espacio de separación que se deja entre dos columnas de texto para facilitar la lectura del documento",
+   "Una tinta especial que se aplica a los fondos de color intenso para evitar que se vean las marcas",
+   "Un margen extra, de unos 3 mm, que se corta tras imprimir",
+   "El margen interior que se deja para la encuadernación del folleto cuando este tiene muchas páginas"
   ],
   "correcta": 2,
   "explicacion": "Evita filos blancos al cortar; va con marcas de corte.",
@@ -2533,10 +2533,10 @@
   "tema_nombre": "Producción de materiales de comunicación cultural",
   "pregunta": "El programa de mano de un concierto es:",
   "opciones": [
-   "El contrato que se firma con los músicos y la orquesta invitada",
-   "El guion técnico con las necesidades de sonido e iluminación",
-   "El cartel de gran formato con el que se anuncia toda la temporada",
-   "El folleto que se entrega al público en la sala con el repertorio y los intérpretes"
+   "El contrato que se firma con los músicos y con la orquesta invitada antes de celebrarse el concierto",
+   "El guion técnico con las necesidades de sonido e iluminación que se envía al personal de la sala",
+   "El cartel de gran formato con el que se anuncia toda la temporada de conciertos en la ciudad",
+   "El folleto que se entrega al público con el repertorio y los intérpretes"
   ],
   "correcta": 3,
   "explicacion": "Incluye ciclo, fecha, sala, intérpretes, repertorio, notas al programa, créditos y patrocinadores.",
@@ -2568,9 +2568,9 @@
   "pregunta": "El arte final que se envía a imprenta debe ir preferentemente en:",
   "opciones": [
    "PDF para imprenta (PDF/X) con las fuentes incrustadas",
-   "Word con las fuentes sin incrustar",
-   "PNG transparente",
-   "JPG en RGB a 72 ppp"
+   "Un documento de Word con las fuentes sin incrustar, para que la imprenta pueda hacer pequeños retoques de texto",
+   "Una imagen PNG con fondo transparente, para que la imprenta pueda colocarla sobre el color de papel elegido",
+   "Una imagen JPG en RGB a 72 ppp, que es el formato más ligero y el más fácil de enviar por correo"
   ],
   "correcta": 0,
   "explicacion": "El PDF/X con fuentes incrustadas evita sustituciones y problemas de color.",
@@ -2585,9 +2585,9 @@
   "pregunta": "El gramaje de un papel indica:",
   "opciones": [
    "Su peso en gramos por metro cuadrado",
-   "Su brillo",
-   "Su porcentaje de reciclado",
-   "Su grosor en milímetros"
+   "Su brillo, es decir, la cantidad de luz que refleja la superficie del papel una vez que ha sido impreso",
+   "Su porcentaje de material reciclado, que se indica en la etiqueta del paquete y en la ficha del fabricante",
+   "Su grosor en milímetros, que se mide con un micrómetro y determina la rigidez de la hoja una vez impresa"
   ],
   "correcta": 0,
   "explicacion": "Se expresa en g/m²: a más gramaje, papel más grueso y pesado.",
@@ -2601,10 +2601,10 @@
   "tema_nombre": "Producción de materiales de comunicación cultural",
   "pregunta": "¿Qué rasgo debe tener un cartel?",
   "opciones": [
-   "Poco texto, que se lea de lejos y con jerarquía clara",
-   "Mucho texto explicativo",
-   "Muchas tipografías distintas",
-   "Letra pequeña para que quepa toda la información"
+   "Poco texto, legible de lejos y con jerarquía clara",
+   "Mucho texto explicativo, para que quien lo lea disponga de toda la información sin tener que buscarla en otro sitio",
+   "Muchas tipografías distintas, para que el diseño resulte más original y llame la atención de las personas que pasan",
+   "Letra pequeña, para que quepa toda la información de la actividad sin necesidad de reducir las imágenes del cartel"
   ],
   "correcta": 0,
   "explicacion": "El cartel se lee de lejos; los detalles van en el folleto o en la web.",
@@ -2635,9 +2635,9 @@
   "tema_nombre": "Producción de materiales de comunicación cultural",
   "pregunta": "La jerarquía visual en un folleto cultural sirve para que:",
   "opciones": [
-   "El diseño sea más llamativo",
-   "Se ahorre papel",
-   "Quepan más patrocinadores",
+   "El diseño sea más llamativo y moderno, para que el folleto destaque entre el resto de materiales de la sala",
+   "Se ahorre papel en la impresión del folleto, al aprovechar mejor el espacio disponible en cada una de sus caras",
+   "Quepan más patrocinadores en las páginas del folleto, con un tamaño proporcional a su aportación económica al evento",
    "Se lean primero qué, cuándo, dónde y cuánto cuesta"
   ],
   "correcta": 3,
@@ -2652,10 +2652,10 @@
   "tema_nombre": "Producción de materiales de comunicación cultural",
   "pregunta": "Para pedir a imprenta un folleto, el técnico de comunicación debe, entre otras cosas:",
   "opciones": [
-   "Pagar la factura en efectivo",
-   "Elegir siempre la oferta más cara",
-   "Contratar directamente a quien quiera sin dejar rastro",
-   "Pedir presupuestos, comparar las ofertas y proponer una"
+   "Pagar la factura en efectivo en el momento de recoger el pedido, para agilizar el proceso con la imprenta elegida",
+   "Elegir siempre la oferta más cara, porque se entiende que garantiza una mejor calidad de impresión del folleto",
+   "Contratar directamente a la imprenta que prefiera sin necesidad de comparar ofertas ni de dejar constancia del proceso",
+   "Pedir presupuestos, comparar ofertas y proponer una"
   ],
   "correcta": 3,
   "explicacion": "Anexo III: pedir, dar la conformidad y seleccionar ofertas, y controlar la ejecución y el presupuesto.",
@@ -2737,9 +2737,9 @@
   "tema_nombre": "Producción de materiales de comunicación cultural",
   "pregunta": "Para que un material sea accesible conviene:",
   "opciones": [
-   "Publicar el PDF solo como imagen",
-   "Escribir todo en mayúsculas",
-   "Letra legible, buen contraste y, si hace falta, una versión en lectura fácil",
+   "Publicar el PDF solo como una imagen escaneada, para que no pueda modificarse el contenido del documento original",
+   "Escribir todo el texto en mayúsculas, para que resulte más visible a las personas con dificultades de visión",
+   "Letra legible, buen contraste y, si hace falta, lectura fácil",
    "Usar solo el color para diferenciar la información"
   ],
   "correcta": 2,
@@ -2788,10 +2788,10 @@
   "tema_nombre": "Tratamiento de la información y revisión ortotipográfica",
   "pregunta": "¿Cómo se escribe correctamente el título de una obra o espectáculo en un texto?",
   "opciones": [
-   "«El Lago de los Cisnes»",
+   "«El Lago de los Cisnes», entre comillas angulares y con mayúscula inicial en todas las palabras del título",
    "El lago de los cisnes, en cursiva",
-   "\"El Lago De Los Cisnes\"",
-   "EL LAGO DE LOS CISNES"
+   "\"El Lago De Los Cisnes\", entre comillas inglesas y con mayúscula inicial en todas las palabras del título",
+   "EL LAGO DE LOS CISNES, todo en mayúsculas y sin cursiva ni comillas, como se hace con los títulos de obras"
   ],
   "correcta": 1,
   "explicacion": "Solo la primera palabra (y los nombres propios) en mayúscula, y en cursiva.",
@@ -2856,10 +2856,10 @@
   "tema_nombre": "Tratamiento de la información y revisión ortotipográfica",
   "pregunta": "Según la RAE, ¿cómo se recomienda separar los millares en un número de más de cuatro cifras?",
   "opciones": [
-   "Con apóstrofo (15'119'919)",
+   "Con apóstrofo (15'119'919), que es la fórmula que recomienda la RAE para separar los millares en cifras grandes",
    "Con un espacio (15 119 919)",
-   "Con coma (15,119,919)",
-   "No se separan nunca"
+   "Con coma (15,119,919), que es la fórmula que recomienda la RAE para separar los millares en cifras grandes",
+   "No se separan nunca, porque la RAE recomienda escribir todas las cifras seguidas, con independencia de su longitud"
   ],
   "correcta": 1,
   "explicacion": "La RAE recomienda el espacio; la Administración usa mucho el punto. Lo importante es ser coherente.",
@@ -2890,10 +2890,10 @@
   "tema_nombre": "Tratamiento de la información y revisión ortotipográfica",
   "pregunta": "¿Cuál es el orden de uso de las comillas en español?",
   "opciones": [
-   "Inglesas, simples, angulares",
+   "Inglesas “ ”, luego simples ‘ ’ y luego angulares « », empezando por las de uso más común en inglés",
    "Angulares « », luego inglesas “ ” y luego simples ‘ ’",
-   "Simples, angulares, inglesas",
-   "Da igual el orden"
+   "Simples ‘ ’, luego angulares « » y luego inglesas “ ”, empezando por las de uso menos frecuente en español",
+   "Da igual el orden en que se usen, porque la RAE no establece ninguna preferencia entre los tres tipos de comillas"
   ],
   "correcta": 1,
   "explicacion": "Primero angulares; dentro de ellas, inglesas, y dentro de estas, simples.",
@@ -2975,10 +2975,10 @@
   "tema_nombre": "Tratamiento de la información y revisión ortotipográfica",
   "pregunta": "¿Cuál es correcto en español?",
   "opciones": [
-   "¿Quieres venir al concierto",
+   "¿Quieres venir al concierto de esta noche, a las ocho, a la sala principal del Auditorio",
    "¿Quieres venir al concierto?",
-   "Quieres venir al concierto¿",
-   "Quieres venir al concierto?"
+   "Quieres venir al concierto de esta noche, a las ocho, a la sala principal del Auditorio¿",
+   "Quieres venir al concierto de esta noche, a las ocho, a la sala principal del Auditorio?"
   ],
   "correcta": 1,
   "explicacion": "Los signos de apertura ¿ ¡ son obligatorios.",
@@ -3060,10 +3060,10 @@
   "tema_nombre": "Tratamiento de la información y revisión ortotipográfica",
   "pregunta": "Señala la frase correctamente escrita:",
   "opciones": [
-   "Sòlo quedan entradas para el domingo",
-   "Solo quedan entradas para el Domingo",
+   "Sòlo quedan entradas para el domingo por la tarde, en las filas centrales de la sala",
+   "Solo quedan entradas para el Domingo por la tarde, en las filas centrales de la sala",
    "Solo quedan entradas para el domingo",
-   "Sólo quedan entradas para el domingo"
+   "Sólo quedan entradas para el domingo por la tarde, en las filas centrales de la sala"
   ],
   "correcta": 2,
   "explicacion": "Desde 2010, «solo» no lleva tilde ni siquiera como adverbio.",
@@ -3179,10 +3179,10 @@
   "tema_nombre": "Tratamiento de la información y revisión ortotipográfica",
   "pregunta": "¿Cómo se escribe el nombre de un periódico en un texto?",
   "opciones": [
-   "el periódico de aragón, en cursiva",
+   "el periódico de aragón, en cursiva y con todas las palabras del nombre en minúscula inicial",
    "El Periódico de Aragón, en cursiva",
    "«El periódico de Aragón»",
-   "EL PERIÓDICO DE ARAGÓN"
+   "EL PERIÓDICO DE ARAGÓN, todo en mayúsculas y sin cursiva ni comillas, como se escriben los titulares"
   ],
   "correcta": 1,
   "explicacion": "Las publicaciones periódicas llevan mayúscula en las palabras significativas y van en cursiva.",
@@ -3197,9 +3197,9 @@
   "pregunta": "La primera vez que aparece una sigla poco conocida en un texto, conviene:",
   "opciones": [
    "Desarrollarla: Ciclo de Introducción a la Música (CIM)",
-   "Escribirla en minúscula para que no parezca un grito",
-   "Escribirla con puntos entre las letras: C.I.M.",
-   "Ponerla en cursiva para que se distinga del texto"
+   "Escribirla en minúscula, para que no parezca que el texto está gritando al público que lo lee",
+   "Escribirla con puntos entre las letras (C.I.M.)",
+   "Ponerla en cursiva, para que se distinga del resto del texto y quien lo lea la identifique con facilidad"
   ],
   "correcta": 0,
   "explicacion": "Se desarrolla la primera vez y después se usa la sigla.",
@@ -3230,10 +3230,10 @@
   "tema_nombre": "Tratamiento de la información y revisión ortotipográfica",
   "pregunta": "Si en la ficha que envía Programación la fecha no coincide con el día de la semana, el técnico de comunicación debe:",
   "opciones": [
-   "Elegir el dato que le parezca más lógico",
-   "Quitar la fecha del folleto",
+   "Elegir el dato que le parezca más lógico, y corregir la ficha si después hay una queja de los usuarios",
+   "Quitar la fecha del folleto, para evitar errores, y que cada persona la consulte después en la web de la sala",
    "Preguntar a Programación y no publicar hasta confirmarlo",
-   "Publicar los dos datos"
+   "Publicar los dos datos, para que cada persona elija el que le parezca más probable según su calendario"
   ],
   "correcta": 2,
   "explicacion": "Una sola fuente de verdad: si un dato no cuadra se pregunta, no se inventa.",
@@ -3247,10 +3247,10 @@
   "tema_nombre": "Tratamiento de la información y revisión ortotipográfica",
   "pregunta": "¿Qué datos debe incluir la ficha de una actividad para difundirla?",
   "opciones": [
-   "Título, imagen y redes del artista; el precio se da en taquilla",
-   "Precio, lugar y patrocinadores; la sinopsis no es necesaria",
-   "Título, fechas, horario, espacio, precio y venta, accesibilidad e imágenes con créditos",
-   "Título y fecha; el resto lo completa Comunicación por su cuenta"
+   "Título, imagen y redes del artista; el precio se da en taquilla, y la accesibilidad se consulta en la sala",
+   "Precio, lugar y patrocinadores de la actividad; la sinopsis no es necesaria para difundirla en los distintos canales",
+   "Título, fechas, horario, espacio, precio, accesibilidad e imágenes con créditos",
+   "Título y fecha de la actividad; el resto de datos los completa el área de Comunicación por su cuenta cuando los necesite"
   ],
   "correcta": 2,
   "explicacion": "Son los datos de la ficha que envía Programación y que hay que comprobar.",

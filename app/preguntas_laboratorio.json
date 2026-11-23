@@ -2710,7 +2710,7 @@
   "tema_nombre": "Radiactividad en agua",
   "pregunta": "El tritio es:",
   "opciones": [
-   "Un gas noble radiactivo, emisor alfa de la serie del uranio, procedente del subsuelo",
+   "Un gas noble radiactivo, emisor alfa de la serie del uranio",
    "Un isótopo estable del carbono, presente de forma habitual en la materia orgánica",
    "Un emisor alfa de la serie del torio, de vida media muy larga y escasa solubilidad",
    "Un isótopo radiactivo del hidrógeno, emisor beta de baja energía"
@@ -2864,7 +2864,7 @@
   "pregunta": "La alcalinidad de un agua se determina mediante:",
   "opciones": [
    "Valoración con hidróxido sódico hasta pH 10, empleando fenolftaleína como indicador del punto final",
-   "Medición directa con un electrodo selectivo de sodio, calibrado con patrones de cloruro sódico",
+   "Medición directa con un electrodo selectivo de sodio",
    "Valoración con ácido fuerte hasta la fenolftaleína (pH 8,3) y el naranja de metilo (pH 4,5)",
    "Precipitación con cloruro de bario y pesada del sulfato de bario formado tras la calcinación"
   ],
@@ -3458,7 +3458,7 @@
   "tema_nombre": "Seguridad en el laboratorio de microbiología",
   "pregunta": "En relación con el pipeteo en el laboratorio de microbiología:",
   "opciones": [
-   "Solo se permite con muestras no patógenas y con pipetas de pequeño volumen, siempre que se use un tapón",
+   "Solo se permite con muestras no patógenas y con pipetas de pequeño volumen",
    "Está permitido si se emplea un filtro de algodón en el extremo de la pipeta y se trabaja con guantes",
    "Solo se prohíbe con ácidos o bases concentrados y con muestras infecciosas de los grupos 3 y 4",
    "Está prohibido pipetear con la boca; deben usarse dispositivos de aspiración mecánica"
@@ -3579,7 +3579,7 @@
   "opciones": [
    "Autoclavado a 134 ºC durante 3 minutos, hasta lograr la destrucción completa de los microorganismos del líquido",
    "Ebullición durante 10 minutos en baño de agua, que elimina las esporas y también las proteínas lábiles",
-   "Filtración por membranas de 5 µm de tamaño de poro, que retienen las bacterias y las esporas del líquido",
+   "Filtración por membranas de 5 µm de tamaño de poro",
    "Filtración a través de membranas de 0,22 µm de tamaño de poro"
   ],
   "correcta": 3,
@@ -3885,7 +3885,7 @@
   "opciones": [
    "Es el patógeno más frecuente en las aguas de consumo y el que causa la mayoría de los brotes hídricos declarados",
    "Sus esporas son muy resistentes y persistentes, e indican contaminación fecal remota",
-   "Crece muy rápidamente a temperatura ambiente en cualquier agua, por lo que da resultados en pocas horas de incubación",
+   "Crece muy rápidamente a temperatura ambiente en cualquier agua",
    "Produce pigmentos visibles que delatan su presencia en el agua, lo que permite detectarlo sin necesidad de cultivo"
   ],
   "correcta": 1,
@@ -4683,7 +4683,7 @@
   "pregunta": "La estufa de incubación del laboratorio de microbiología tiene como función:",
   "opciones": [
    "Esterilizar el material de vidrio mediante calor seco a 160 ºC durante dos horas, con el aire en circulación",
-   "Fundir los medios de cultivo y mantenerlos listos para su vertido en placas de Petri, a una temperatura de 45 ºC",
+   "Fundir los medios de cultivo y mantenerlos listos para su vertido en placas de Petri",
    "Mantener una temperatura constante y homogénea, por ejemplo 37 ºC, para el crecimiento microbiano",
    "Conservar a largo plazo las cepas de reserva a una temperatura de -20 ºC en viales con glicerol como crioprotector"
   ],
@@ -4937,7 +4937,7 @@
   "tema_nombre": "Seguridad en el laboratorio físico-químico",
   "pregunta": "El pictograma CLP de la calavera con tibias cruzadas señala:",
   "opciones": [
-   "Corrosión cutánea y lesiones oculares graves por contacto directo con el producto, que destruye el tejido vivo",
+   "Corrosión cutánea y lesiones oculares graves por contacto directo con el producto",
    "Toxicidad aguda de categorías 1 a 3, con efectos graves o mortales tras una única exposición",
    "Gas a presión contenido en una botella o recipiente, con riesgo de explosión si se calienta el recipiente",
    "Peligro por aspiración en las vías respiratorias, con posible daño pulmonar si se ingiere el líquido"
@@ -5093,7 +5093,7 @@
    "Es selectivo para compuestos halogenados, por su afinidad por los electrones libres que se generan en la llama",
    "No requiere gases auxiliares, porque la llama se alimenta con el propio gas portador que sale de la columna",
    "Responde a compuestos orgánicos con enlaces C-H, ionizados en una llama de hidrógeno-aire; es destructivo",
-   "Detecta gases nobles y compuestos inorgánicos sin alterar la muestra, al ser un detector no destructivo y universal"
+   "Detecta gases nobles y compuestos inorgánicos sin alterar la muestra"
   ],
   "correcta": 2,
   "explicacion": "El FID quema el efluente en una llama de hidrógeno-aire y mide la corriente de iones generada, proporcional a la masa de carbono orgánico: es el detector universal para orgánicos en GC, con excelente linealidad, aunque destruye la muestra.",
@@ -5550,7 +5550,7 @@
   "pregunta": "Como eluyentes en cromatografía iónica de aniones se emplean típicamente:",
   "opciones": [
    "Disoluciones de carbonato y bicarbonato sódico o de hidróxido potásico",
-   "Mezclas de hexano y tolueno, de baja polaridad y baja conductividad, como las de fase normal",
+   "Mezclas de hexano y tolueno, de baja polaridad y baja conductividad",
    "Ácido sulfúrico concentrado, de elevada fuerza iónica y fuerte acción sobre las resinas de la columna",
    "Acetona pura, un disolvente orgánico miscible con el agua y de baja conductividad"
   ],
@@ -6161,7 +6161,7 @@
   "tema_nombre": "Técnicas de recuento de microorganismos",
   "pregunta": "El método del Número Más Probable requiere para el cálculo del resultado:",
   "opciones": [
-   "Un recuento de colonias en placas con entre 30 y 300 unidades, tras la incubación a la temperatura indicada",
+   "Un recuento de colonias en placas con entre 30 y 300 unidades",
    "Una curva de calibrado de absorbancia frente a concentración, construida con patrones de biomasa seca conocida",
    "Un recuento directo de células en cámara de Neubauer, con tinción vital para distinguir las células viables",
    "Series de 3 o 5 tubos por dilución y tablas estadísticas que asignan el NMP y su intervalo de confianza"
@@ -6416,7 +6416,7 @@
   "tema_nombre": "Espectrofotometría de absorción molecular",
   "pregunta": "Para minimizar el error fotométrico, las medidas de absorbancia deben situarse preferentemente:",
   "opciones": [
-   "Por encima de 3 unidades de absorbancia, donde la señal es más intensa y el ruido relativo es menor",
+   "Por encima de 3 unidades de absorbancia",
    "Lo más cerca posible de cero, para evitar la desviación de la ley de Beer a concentraciones altas",
    "En transmitancias inferiores al 1 %, donde llega muy poca luz parásita al detector del equipo",
    "En un rango intermedio, entre 0,1 y 1 de absorbancia, diluyendo la muestra si es necesario"
@@ -6434,7 +6434,7 @@
   "pregunta": "El espectro de absorción de una sustancia es:",
   "opciones": [
    "La representación de la absorbancia frente al tiempo de reacción, a una longitud de onda fija y constante",
-   "Un listado de las concentraciones de los patrones empleados en la calibración del método, con sus absorbancias",
+   "Un listado de las concentraciones de los patrones empleados en la calibración del método",
    "La recta de calibrado que relaciona la absorbancia medida con la concentración del analito en los patrones",
    "La representación de la absorbancia frente a la longitud de onda, cuyo máximo se usa para cuantificar"
   ],
@@ -6571,7 +6571,7 @@
   "opciones": [
    "Limpiar con un paño seco y desechar el paño en la basura común del laboratorio al terminar la limpieza",
    "Cubrir con papel absorbente, desinfectar de fuera hacia dentro, respetar el contacto y eliminar",
-   "Verter agua abundante y arrastrar el derrame hacia el desagüe más cercano, aclarando después con agua fría",
+   "Verter agua abundante y arrastrar el derrame hacia el desagüe más cercano",
    "Aplicar el desinfectante del centro hacia fuera e inmediatamente secar el área con papel limpio, sin esperar"
   ],
   "correcta": 1,
@@ -6673,7 +6673,7 @@
   "opciones": [
    "Son incapaces de formar esporas, por lo que solo indican contaminación fecal muy reciente en el agua analizada",
    "Solo crecen en presencia de oxígeno, por lo que se detectan únicamente en las superficies de los equipos",
-   "Producen colonias fluorescentes en cualquier medio de cultivo, lo que permite contarlas con facilidad y rapidez",
+   "Producen colonias fluorescentes en cualquier medio de cultivo",
    "Sus esporas anaerobias, muy resistentes, revelan contaminación persistente y fallos de tratamiento"
   ],
   "correcta": 3,
@@ -6773,7 +6773,7 @@
   "tema_nombre": "Análisis volumétrico",
   "pregunta": "El factor (f) de una disolución valorante expresa:",
   "opciones": [
-   "La fecha de caducidad de la disolución, calculada según su estabilidad en el tiempo y su conservación",
+   "La fecha de caducidad de la disolución",
    "La relación entre su concentración real, hallada frente a un patrón primario, y la nominal",
    "El volumen exacto de la bureta que se emplea en la valoración con ese reactivo en el laboratorio",
    "La densidad de la disolución a 20 ºC, expresada en relación con la del agua destilada a esa temperatura"
@@ -7063,7 +7063,7 @@
   "pregunta": "El aseguramiento de la validez de los resultados exigido por la ISO 17025 incluye herramientas como:",
   "opciones": [
    "El uso de materiales de referencia, controles internos, duplicados, gráficos de control y ensayos de aptitud",
-   "Únicamente la intuición del analista con más experiencia, sin ningún registro de los controles realizados en la serie",
+   "Únicamente la intuición del analista con más experiencia",
    "La reducción del número de controles, para ahorrar costes y tiempo en las series de rutina del laboratorio acreditado",
    "La eliminación de los registros antiguos, para ahorrar espacio y simplificar los archivos del laboratorio de ensayo"
   ],
@@ -7403,7 +7403,7 @@
   "pregunta": "La digestión de muestras para metales puede acelerarse y mejorarse empleando:",
   "opciones": [
    "Un baño de hielo, que frena la liberación de gases y evita la pérdida de elementos volátiles de la muestra tratada",
-   "La simple agitación a temperatura ambiente durante varias horas, sin ácido ni aporte de calor al sistema de digestión",
+   "La simple agitación a temperatura ambiente durante varias horas",
    "Sistemas de digestión por microondas en vasos cerrados, que reducen tiempos, pérdidas y contaminaciones",
    "Luz ultravioleta únicamente, sin ácido añadido a la muestra, durante todo el tiempo que dure la digestión del material"
   ],
@@ -7522,7 +7522,7 @@
   "pregunta": "El fluoruro en aguas de consumo puede determinarse mediante:",
   "opciones": [
    "Electrodo selectivo de fluoruro, con TISAB, o cromatografía iónica",
-   "El método del DPD, con lectura espectrofotométrica a 515 nm tras la oxidación del reactivo por el fluoruro",
+   "El método del DPD",
    "Gravimetría, con calcinación del precipitado de fluoruro cálcico a 550 ºC hasta masa constante",
    "Recuento en placa, con incubación de la muestra a 22 ºC y a 37 ºC durante 72 horas"
   ],
@@ -7575,7 +7575,7 @@
    "En la mesa central del laboratorio, con las ventanas abiertas para que se renueve el aire y se diluyan los vapores",
    "En el pasillo del laboratorio, lejos de las zonas habituales de trabajo del personal y de los equipos",
    "En una vitrina de gases con extracción verificada y la guillotina a la altura de trabajo adecuada",
-   "En la cabina de flujo laminar horizontal, que protege tanto a la muestra como al operador de los vapores"
+   "En la cabina de flujo laminar horizontal"
   ],
   "correcta": 2,
   "explicacion": "La vitrina de gases confina y extrae los vapores generados; su eficacia exige verificar periódicamente la velocidad de captación y trabajar con la guillotina parcialmente bajada, sin almacenar productos en su interior.",
@@ -7641,7 +7641,7 @@
   "pregunta": "El control ambiental del laboratorio de microbiología (superficies y aire) se realiza mediante:",
   "opciones": [
    "Placas de contacto o hisopos en superficies y placas de sedimentación o muestreadores en el aire",
-   "Inspección visual de las superficies, sin muestreo microbiológico alguno, comprobando que están limpias y ordenadas",
+   "Inspección visual de las superficies, sin muestreo microbiológico alguno",
    "Medida del pH de las superficies y del aire con tiras reactivas, anotando el resultado en el registro de limpieza",
    "Registro de la temperatura y de la humedad ambiente de las salas con un termohigrómetro calibrado"
   ],
@@ -7881,7 +7881,7 @@
    "Ninguna, porque son sinónimos exactos en la norma ISO 17025 y en el vocabulario internacional de metrología",
    "La validación demuestra que el método sirve para su uso; la verificación, que se aplica bien",
    "La verificación es más completa que la validación y la sustituye siempre que se trabaje con equipos calibrados",
-   "La validación solo la hace el fabricante de los equipos, y el laboratorio no interviene en ese proceso de ningún modo"
+   "La validación solo la hace el fabricante de los equipos"
   ],
   "correcta": 1,
   "explicacion": "Los métodos normalizados usados dentro de su alcance se verifican (comprobando en el propio laboratorio precisión, veracidad, LD/LC...); la validación completa se reserva a métodos no normalizados, propios o modificados.",
@@ -7914,7 +7914,7 @@
   "opciones": [
    "No es necesario ningún control, si se entregan el mismo día en que se han tomado las muestras en el punto de muestreo",
    "Las muestras deben ir al sol, para que no se enfríen durante el trayecto hasta el laboratorio de análisis microbiológico",
-   "Basta con llegar al laboratorio en el plazo de una semana desde la toma, sea cual sea la temperatura de transporte",
+   "Basta con llegar al laboratorio en el plazo de una semana desde la toma",
    "Mantener la cadena de frío cuando proceda, con neveras y acumuladores, y registrar la temperatura de llegada"
   ],
   "correcta": 3,
@@ -9000,7 +9000,7 @@
   "tema_nombre": "Análisis bacteriológico del agua",
   "pregunta": "En el control de aguas de piscinas, además de los indicadores fecales habituales, se vigilan específicamente:",
   "opciones": [
-   "Levaduras de panificación y mohos de la corteza de quesos, asociados a la fermentación del agua de la piscina",
+   "Levaduras de panificación y mohos de la corteza de quesos",
    "Rotavirus y norovirus, asociados a gastroenteritis aguda en bañistas con la boca sumergida durante el baño",
    "Pseudomonas aeruginosa y Staphylococcus aureus, asociados a foliculitis, otitis e infecciones cutáneas",
    "Vibrio cholerae y Salmonella Typhi, asociados a fiebres entéricas y a la contaminación fecal grave del vaso"
@@ -9207,7 +9207,7 @@
    "Aceptar el valor calculado estadísticamente, sin más comprobaciones experimentales con muestras reales del laboratorio",
    "Multiplicar por diez el valor teórico para asegurar la detección en cualquier tipo de matriz analizada en la rutina",
    "Analizar repetidamente muestras o blancos fortificados cerca del límite, con la precisión exigida",
-   "Consultar el valor en la etiqueta del reactivo o en el manual del equipo, que lo indica el propio fabricante"
+   "Consultar el valor en la etiqueta del reactivo o en el manual del equipo"
   ],
   "correcta": 2,
   "explicacion": "Los límites estimados estadísticamente deben verificarse experimentalmente: replicados de muestras fortificadas al nivel del LC deben cumplir los criterios de precisión y recuperación establecidos para dar por válido el límite.",
@@ -9785,7 +9785,7 @@
    "Justificación, optimización (ALARA) y limitación de dosis",
    "Rapidez, comodidad y economía en el trabajo con fuentes radiactivas",
    "Dilución, dispersión y olvido de los residuos radiactivos generados",
-   "Máxima exposición permitida, siempre que esté controlada y registrada"
+   "Máxima exposición permitida"
   ],
   "correcta": 0,
   "explicacion": "La protección radiológica se sustenta en la justificación de las prácticas, la optimización de la protección (principio ALARA) y la aplicación de límites de dosis a los individuos.",
