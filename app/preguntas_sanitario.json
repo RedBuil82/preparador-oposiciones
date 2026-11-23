@@ -12001,9 +12001,9 @@
    "pregunta": "El ratón doméstico (Mus musculus) se caracteriza por:",
    "opciones": [
     "Ser pequeño (15-30 g), curioso y explorador, y vivir dentro de casas y almacenes",
-    "Desconfiar de cualquier objeto nuevo",
-    "Vivir exclusivamente en el alcantarillado",
-    "Ser el roedor más grande de la ciudad"
+    "Desconfiar de cualquier objeto nuevo que aparezca en su entorno y evitarlo durante varios días",
+    "Vivir exclusivamente en el alcantarillado y en los colectores, sin entrar nunca en edificios",
+    "Ser el roedor más grande de la ciudad, con un peso medio superior a los 300 g"
    ],
    "correcta": 0,
    "explicacion": "A diferencia de las ratas, el ratón no presenta neofobia y bebe poco."
@@ -12081,8 +12081,8 @@
    "pregunta": "Un daño económico y de seguridad característico de los roedores es:",
    "opciones": [
     "Roer cables eléctricos, con riesgo de incendio",
-    "Destruir la vegetación de los parques",
-    "Picar a las personas",
+    "Destruir la vegetación de los parques y jardines, mediante la ingesta de raíces y brotes en primavera",
+    "Picar a las personas durante la noche y transmitirles enfermedades a través de su saliva",
     "Contaminar el aire con partículas"
    ],
    "correcta": 0,
@@ -12113,9 +12113,9 @@
    "pregunta": "La primera fase de un plan de desratización es:",
    "opciones": [
     "El diagnóstico de la situación: especie, nivel de infestación, causas y focos",
-    "La evaluación de resultados",
-    "La colocación de los cebos",
-    "La redacción del certificado"
+    "La evaluación de los resultados obtenidos tras la aplicación de las medidas de control en la zona",
+    "La colocación de los cebos en los puntos de paso y en los refugios de los roedores",
+    "La redacción del certificado final"
    ],
    "correcta": 0,
    "explicacion": "Diagnóstico, plan de actuación, ejecución, seguimiento y evaluación, y documentación."
@@ -12144,9 +12144,9 @@
    "tema_nombre": "Plagas urbanas I: desratización",
    "pregunta": "Una medida de exclusión frente a roedores es:",
    "opciones": [
-    "Colocar más contenedores abiertos",
+    "Colocar más contenedores abiertos en la vía pública",
     "Sellar huecos y colocar rejillas, burletes y tapas en el alcantarillado",
-    "Retirar los portacebos",
+    "Retirar los portacebos de los puntos de paso",
     "Dar comida a los gatos callejeros"
    ],
    "correcta": 1,
@@ -12177,7 +12177,7 @@
    "pregunta": "Los rodenticidas anticoagulantes actúan:",
    "opciones": [
     "Deshidratando al animal en pocas horas",
-    "Bloqueando la vitamina K y la coagulación, causando la muerte en 3-7 días",
+    "Bloqueando la vitamina K y la coagulación, y causando la muerte en 3-7 días",
     "Esterilizando a las hembras",
     "Paralizando el sistema nervioso de forma inmediata"
    ],
@@ -12226,7 +12226,7 @@
    "opciones": [
     "Los de segunda no son tóxicos para los mamíferos",
     "Los de primera necesitan varias ingestas y los de segunda actúan con una sola",
-    "Los de primera solo sirven para ratones",
+    "Los de primera solo sirven para ratones y no son eficaces contra las ratas",
     "Los de primera actúan en minutos y los de segunda en semanas"
    ],
    "correcta": 1,
@@ -12288,8 +12288,8 @@
    "tema_nombre": "Plagas urbanas I: desratización",
    "pregunta": "Entre las medidas de mitigación de riesgos en el uso de rodenticidas está:",
    "opciones": [
-    "Cebar de forma permanente todos los puntos sin revisarlos",
-    "Dejar el cebo suelto en el suelo para que lo encuentren antes",
+    "Cebar de forma permanente todos los puntos de la red",
+    "Dejar el cebo suelto en el suelo",
     "Mezclar el cebo con comida para mascotas",
     "Usar portacebos seguros y fijados, sin acceso de otros animales, y retirar los cadáveres"
    ],
@@ -12320,8 +12320,8 @@
    "tema_nombre": "Plagas urbanas I: desratización",
    "pregunta": "Las placas de pegamento para roedores tienen un uso:",
    "opciones": [
-    "Obligatorio en el alcantarillado",
-    "Recomendado como primera opción",
+    "Obligatorio en todos los puntos del alcantarillado, por ser el método más eficaz y de menor coste económico",
+    "Recomendado como primera opción, siempre que no haya otros animales ni niños en las proximidades de las placas",
     "Limitado, por razones de bienestar animal",
     "Exclusivo en viviendas con niños"
    ],
@@ -12401,8 +12401,8 @@
    "pregunta": "Las ovitrampas se utilizan para la vigilancia de:",
    "opciones": [
     "Mosquitos, sobre todo el mosquito tigre",
-    "Cucarachas",
-    "Roedores",
+    "Cucarachas, mediante la captura de las hembras con ooteca en los refugios de cocinas y sótanos",
+    "Roedores, mediante la captura de los ejemplares que acceden a los cebos en los puntos de paso",
     "Chinches de cama"
    ],
    "correcta": 0,
@@ -12432,9 +12432,9 @@
    "tema_nombre": "Plagas urbanas II: desinsectación",
    "pregunta": "La cucaracha negra (Blatta orientalis) se caracteriza por:",
    "opciones": [
-    "Vivir en los colchones",
-    "Ser la de mayor tamaño y volar con facilidad",
-    "Vivir en alcantarillado y sótanos frescos y húmedos y no trepar por superficies lisas",
+    "Vivir en los colchones, donde se alimenta de la sangre de las personas que duermen sobre ellos durante la noche",
+    "Ser la de mayor tamaño y volar con facilidad, por lo que se la encuentra en azoteas y en el exterior",
+    "Vivir en alcantarillado y sótanos frescos y húmedos, y no trepar por superficies lisas",
     "Ser la más pequeña y vivir dentro de los electrodomésticos"
    ],
    "correcta": 2,
@@ -12465,7 +12465,7 @@
    "pregunta": "En la cucaracha rubia, la hembra:",
    "opciones": [
     "Lleva consigo la ooteca hasta poco antes de la eclosión",
-    "Pone huevos sueltos en el suelo",
+    "Pone huevos sueltos en el suelo, en grietas y rincones",
     "Deposita los huevos en el agua",
     "No pone huevos, es vivípara"
    ],
@@ -12514,7 +12514,7 @@
    "opciones": [
     "Excrementos en forma de grano de arroz en la cocina",
     "Picaduras en línea y manchas negras de excrementos en el colchón",
-    "Galerías en la madera",
+    "Galerías en la madera de los muebles",
     "Hilos de seda en las esquinas"
    ],
    "correcta": 1,
@@ -12528,9 +12528,9 @@
    "tema_nombre": "Plagas urbanas II: desinsectación",
    "pregunta": "Una medida no química eficaz contra las chinches de cama es:",
    "opciones": [
-    "Abrir las ventanas durante el día",
-    "Bajar la temperatura de la habitación a 15 ºC",
-    "El calor: lavar a 60 ºC o más, vapor o tratamiento térmico de la estancia",
+    "Abrir las ventanas durante el día, para que el aire y la luz solar eliminen los huevos y las ninfas",
+    "Bajar la temperatura de la habitación a 15 ºC durante varios días, para que los insectos mueran de frío",
+    "El calor: lavar a 60 ºC o más, vapor o tratamiento térmico",
     "Colocar trampas de feromonas sexuales"
    ],
    "correcta": 2,
@@ -12562,7 +12562,7 @@
    "opciones": [
     "Usar pinzas y tirar despacio y en línea recta",
     "Arrancarla con los dedos de un tirón rápido",
-    "Aplicar aceite o calor para que se suelte",
+    "Aplicar aceite o calor sobre ella",
     "Quemarla con un cigarrillo"
    ],
    "correcta": 0,
@@ -12577,7 +12577,7 @@
    "pregunta": "En Zaragoza, los tratamientos municipales contra garrapatas en zonas verdes se realizan:",
    "opciones": [
     "Solo en invierno",
-    "Solo cuando hay un caso de enfermedad",
+    "Solo cuando hay un caso de enfermedad notificado en la zona",
     "De principios de mayo a finales de junio, en más de 50 espacios",
     "En todos los domicilios particulares"
    ],
@@ -12609,8 +12609,8 @@
    "pregunta": "Para controlar una infestación de pulgas hay que:",
    "opciones": [
     "Tratar a la vez la mascota y el entorno, porque las larvas viven en alfombras y camas",
-    "Tratar solo el suelo",
-    "Tratar solo a la mascota",
+    "Tratar solo el suelo de la vivienda con un insecticida",
+    "Tratar solo a la mascota, con un antiparasitario, sin actuar sobre alfombras",
     "Esperar a que desaparezcan solas"
    ],
    "correcta": 0,
@@ -12657,7 +12657,7 @@
    "pregunta": "Culex pipiens se caracteriza por:",
    "opciones": [
     "Picar de noche y criar en aguas con materia orgánica, como alcantarillas y balsas",
-    "Ser una especie invasora asiática",
+    "Ser una especie invasora de origen asiático",
     "Transmitir el dengue en España",
     "Picar de día y criar en pequeños recipientes"
    ],
@@ -12720,9 +12720,9 @@
    "tema_nombre": "Plagas urbanas II: desinsectación",
    "pregunta": "El diflubenzurón, el piriproxifeno y el metopreno son:",
    "opciones": [
-    "Rodenticidas anticoagulantes",
+    "Rodenticidas anticoagulantes, que se emplean en los portacebos para el control de ratas y ratones",
     "Reguladores del crecimiento de insectos (IGR)",
-    "Piretroides",
+    "Piretroides, que son insecticidas de acción rápida utilizados contra los insectos adultos",
     "Repelentes"
    ],
    "correcta": 1,
@@ -12752,9 +12752,9 @@
    "tema_nombre": "Plagas urbanas II: desinsectación",
    "pregunta": "El plazo de seguridad de un biocida es:",
    "opciones": [
-    "El tiempo que debe transcurrir tras el tratamiento antes de volver a ocupar o usar el local",
-    "El tiempo que tarda en hacer efecto",
-    "La duración de la garantía del servicio",
+    "El tiempo que debe pasar tras el tratamiento antes de volver a usar el local",
+    "El tiempo que tarda el producto en hacer efecto sobre los organismos nocivos tras su aplicación",
+    "La duración de la garantía del servicio que la empresa ofrece al cliente tras el tratamiento",
     "La fecha de caducidad del producto"
    ],
    "correcta": 0,
@@ -12832,9 +12832,9 @@
    "tema_nombre": "Plagas urbanas III",
    "pregunta": "Las larvas de la mosca negra se desarrollan en:",
    "opciones": [
-    "Pequeños recipientes con agua de lluvia",
+    "Pequeños recipientes con agua de lluvia, como platos de macetas",
     "Aguas corrientes y bien oxigenadas, fijadas a plantas acuáticas y piedras",
-    "Excrementos de animales",
+    "Excrementos de animales y materia orgánica en descomposición",
     "Aguas estancadas con materia orgánica"
    ],
    "correcta": 1,
@@ -12864,7 +12864,7 @@
    "tema_nombre": "Plagas urbanas III",
    "pregunta": "La expansión de la mosca negra en el Ebro se relaciona con:",
    "opciones": [
-    "La desaparición de las plantas acuáticas",
+    "La desaparición de las plantas acuáticas del cauce",
     "Menor caudal, más nutrientes y más plantas acuáticas (macrófitos)",
     "Mayor caudal y agua más fría",
     "La llegada del mosquito tigre"
@@ -12881,9 +12881,9 @@
    "pregunta": "En Zaragoza, el tratamiento contra la mosca negra en el Ebro lo dirige:",
    "opciones": [
     "La Confederación Hidrográfica del Ebro en solitario",
-    "Una asociación vecinal",
+    "Una asociación vecinal de las zonas ribereñas",
     "El Gobierno de Aragón",
-    "El Instituto Municipal de Salud Pública, con el apoyo de Bomberos"
+    "El Instituto Municipal de Salud Pública, con apoyo de Bomberos"
    ],
    "correcta": 3,
    "explicacion": "El IMSP trata desde la orilla, en barca y con drones."
@@ -12913,9 +12913,9 @@
    "pregunta": "Los muestreos de larvas de mosca negra en los ríos de Zaragoza se realizan:",
    "opciones": [
     "Cada día durante todo el año",
-    "Solo si hay quejas",
+    "Solo si hay quejas de los vecinos",
     "Una vez al año",
-    "Cada 15 días, tratando cuando hay larvas"
+    "Cada 15 días, y se trata cuando hay larvas"
    ],
    "correcta": 3,
    "explicacion": "En 2026 el tratamiento comenzó el 29 de mayo en el tramo entre el Puente de Santiago y el Puente de Piedra."
@@ -12992,9 +12992,9 @@
    "tema_nombre": "Plagas urbanas III",
    "pregunta": "La medida más eficaz para prevenir la proliferación del mosquito tigre en casa es:",
    "opciones": [
-    "Poner luces amarillas",
+    "Poner luces amarillas en el exterior de la vivienda",
     "Eliminar el agua acumulada en recipientes al menos una vez por semana",
-    "Encender insecticidas eléctricos de noche",
+    "Encender insecticidas eléctricos por la noche",
     "Cerrar las ventanas por la noche"
    ],
    "correcta": 1,
@@ -13168,9 +13168,9 @@
    "tema_nombre": "Plagas urbanas III",
    "pregunta": "La significación sanitaria de las plagas urbanas incluye:",
    "opciones": [
-    "Ninguna, si se trata de especies autóctonas",
-    "Únicamente las molestias estéticas",
-    "La transmisión de enfermedades, las alergias, las picaduras y los daños en bienes e infraestructuras",
+    "Ninguna, si se trata de especies autóctonas, porque estas no causan problemas de salud pública en las ciudades",
+    "Únicamente las molestias estéticas que producen a los vecinos en los espacios públicos y en las viviendas",
+    "Transmisión de enfermedades, alergias, picaduras y daños en bienes e infraestructuras",
     "Solo los daños económicos"
    ],
    "correcta": 2,
@@ -13216,10 +13216,10 @@
    "tema_nombre": "Plagas urbanas IV: servicios de control",
    "pregunta": "El registro en el que deben inscribirse las empresas que realizan tratamientos con biocidas es el:",
    "opciones": [
-    "Registro Oficial de Establecimientos y Servicios Biocidas (ROESB)",
-    "Registro de la Propiedad Industrial",
-    "Registro de Laboratorios Acreditados",
-    "Registro General Sanitario de Empresas Alimentarias (RGSEAA)"
+    "El Registro Oficial de Establecimientos y Servicios Biocidas (ROESB)",
+    "El Registro de la Propiedad Industrial, que inscribe las marcas",
+    "El Registro de Laboratorios Acreditados",
+    "El Registro General Sanitario de Empresas Alimentarias"
    ],
    "correcta": 0,
    "explicacion": "El ROESB lo gestiona cada comunidad autónoma."
@@ -13232,10 +13232,10 @@
    "tema_nombre": "Plagas urbanas IV: servicios de control",
    "pregunta": "La norma que establece las bases del Registro Oficial de Establecimientos y Servicios Biocidas es la:",
    "opciones": [
-    "Orden SCO/3269/2006, de 13 de octubre",
-    "Orden SAN/678/2016",
-    "Ley 7/2022",
-    "RD 1054/2002"
+    "La Orden SCO/3269/2006, de 13 de octubre",
+    "La Orden SAN/678/2016",
+    "La Ley 7/2022",
+    "El RD 1054/2002"
    ],
    "correcta": 0,
    "explicacion": "La Orden SCO/3269/2006 regula la inscripción y funcionamiento del ROESB."
@@ -13265,7 +13265,7 @@
    "pregunta": "En el ROESB se inscriben:",
    "opciones": [
     "Solo los fabricantes de biocidas",
-    "Los establecimientos (almacenes y locales) y los servicios biocidas, tanto a terceros como propios o corporativos",
+    "Los establecimientos y servicios biocidas, a terceros, propios o corporativos",
     "Los productos biocidas autorizados",
     "Solo los aplicadores particulares"
    ],
@@ -13280,9 +13280,9 @@
    "tema_nombre": "Plagas urbanas IV: servicios de control",
    "pregunta": "El responsable técnico de una empresa de control de plagas debe tener el certificado de profesionalidad:",
    "opciones": [
-    "SEAG0311, \"Gestión de servicios para el control de organismos nocivos\"",
-    "SEAG0110, \"Servicios para el control de plagas\"",
-    "SEA492_2",
+    "El SEAG0311, «Gestión de servicios para el control de organismos nocivos»",
+    "El SEAG0110, «Servicios para el control de plagas», que es el certificado propio de los aplicadores de biocidas",
+    "El SEA492_2, que es el certificado de profesionalidad de los trabajos de jardinería y de mantenimiento",
     "Ninguno, basta con la experiencia"
    ],
    "correcta": 0,
@@ -13298,7 +13298,7 @@
    "opciones": [
     "Solo el precio del servicio",
     "Únicamente la firma del cliente",
-    "El número de ROESB de la empresa, el producto con su número de registro, la dosis y el plazo de seguridad",
+    "El ROESB de la empresa, el producto con su registro, la dosis y el plazo de seguridad",
     "El nombre del fabricante del pulverizador"
    ],
    "correcta": 2,
@@ -13360,8 +13360,8 @@
    "tema_nombre": "Plagas urbanas IV: servicios de control",
    "pregunta": "La norma UNE-EN 16636 consta de dos partes:",
    "opciones": [
-    "Las tarifas y los contratos tipo",
-    "Los límites de residuos y los métodos de análisis",
+    "Las tarifas y los contratos tipo, que se aplican a los servicios de control de plagas en la Unión",
+    "Los límites de residuos y los métodos de análisis que se emplean para controlar los biocidas en los alimentos",
     "Los requisitos del proceso del servicio y una matriz de competencias del personal",
     "La lista de biocidas autorizados y sus dosis"
    ],
@@ -13392,9 +13392,9 @@
    "tema_nombre": "Plagas urbanas IV: servicios de control",
    "pregunta": "La UNE-EN 16636 da prioridad a:",
    "opciones": [
-    "El uso intensivo de biocidas de amplio espectro",
-    "La aplicación de rodenticidas de forma permanente",
-    "La gestión integrada de plagas y los métodos no químicos, con un uso mínimo de biocidas",
+    "El uso intensivo de biocidas de amplio espectro, que garantizan la eliminación rápida de los organismos nocivos",
+    "La aplicación de rodenticidas de forma permanente en todos los puntos de la red de control de roedores",
+    "La gestión integrada de plagas, los métodos no químicos y un uso mínimo de biocidas",
     "La rapidez del servicio sobre la seguridad"
    ],
    "correcta": 2,
@@ -13425,8 +13425,8 @@
    "pregunta": "El certificado \"CEPA Certified\" acredita que una empresa:",
    "opciones": [
     "Cumple la norma UNE-EN 16636, tras una auditoría externa",
-    "Tiene laboratorio acreditado ISO 17025",
-    "Fabrica biocidas autorizados",
+    "Tiene un laboratorio acreditado según la norma ISO 17025, tras una auditoría realizada por una entidad externa",
+    "Fabrica biocidas autorizados, que cuentan con el número de registro que exige el reglamento europeo de biocidas",
     "Está inscrita en el ROESB"
    ],
    "correcta": 0,
@@ -13504,7 +13504,7 @@
    "tema_nombre": "Plagas urbanas IV: servicios de control",
    "pregunta": "Un aplicador de biocidas de uso profesional especializado que trabaja bajo las directrices del responsable técnico debe tener:",
    "opciones": [
-    "El certificado SEAG0110, \"Servicios para el control de plagas\"",
+    "El certificado SEAG0110, «Servicios para el control de plagas»",
     "El certificado SEAG0311",
     "Ninguna formación específica",
     "Un título universitario en biología"
@@ -13603,7 +13603,7 @@
     "Solo se registran los productos de uso doméstico",
     "No es necesaria ninguna autorización",
     "Los productos se autorizan por cada ayuntamiento",
-    "Las sustancias activas se aprueban a nivel de la UE y los productos biocidas se autorizan por los Estados o por la Unión"
+    "Las sustancias activas las aprueba la UE y los productos los autorizan los Estados o la Unión"
    ],
    "correcta": 3,
    "explicacion": "La ECHA gestiona los procedimientos a nivel europeo."
@@ -13776,10 +13776,10 @@
    "tema_nombre": "Biocidas",
    "pregunta": "La DL50 es:",
    "opciones": [
-    "La concentración en el aire que causa irritación",
-    "El nivel sin efecto adverso observado",
+    "La concentración en el aire que causa irritación en los ojos y en las vías respiratorias de las personas",
+    "El nivel sin efecto adverso observado en los estudios de toxicidad con animales de experimentación",
     "La dosis máxima diaria segura para las personas",
-    "La dosis que mata al 50 % de los animales de experimentación, expresada en mg/kg"
+    "La dosis que mata al 50 % de los animales de experimentación, en mg/kg"
    ],
    "correcta": 3,
    "explicacion": "Cuanto menor es la DL50, más tóxico es el producto."
@@ -13827,7 +13827,7 @@
     "Deshidratando al insecto",
     "Inhibiendo la acetilcolinesterasa, y su antídoto es la atropina",
     "Como reguladores del crecimiento de los insectos",
-    "Bloqueando la vitamina K, y su antídoto es la vitamina K1"
+    "Bloqueando la vitamina K"
    ],
    "correcta": 1,
    "explicacion": "Producen un cuadro colinérgico; la atropina es el antídoto."
@@ -13841,9 +13841,9 @@
    "pregunta": "Los piretroides se caracterizan por:",
    "opciones": [
     "Actuar solo sobre roedores",
-    "Su alta toxicidad en mamíferos y nula en peces",
+    "Alta toxicidad en mamíferos y nula en peces",
     "Ser anticoagulantes",
-    "Su baja toxicidad en mamíferos y su alta toxicidad en peces y abejas"
+    "Baja toxicidad en mamíferos y alta toxicidad en peces y abejas"
    ],
    "correcta": 3,
    "explicacion": "Pueden causar hormigueo e irritación en las personas."
@@ -13873,7 +13873,7 @@
    "pregunta": "El RD 830/2010 regula:",
    "opciones": [
     "La capacitación para realizar tratamientos con biocidas",
-    "Los criterios de calidad del agua",
+    "Los criterios de calidad del agua de consumo humano",
     "El almacenamiento de productos químicos",
     "El registro de los biocidas"
    ],
@@ -13889,8 +13889,8 @@
    "pregunta": "El certificado de profesionalidad SEAG0110, \"Servicios para el control de plagas\", tiene una duración de:",
    "opciones": [
     "370 horas (290 de formación y 80 de prácticas)",
-    "80 horas",
-    "510 horas (430 de formación y 80 de prácticas)",
+    "80 horas, todas ellas de prácticas profesionales no laborales, que se realizan en una empresa del sector",
+    "510 horas (430 de formación y 80 de prácticas), que corresponden al certificado SEAG0311 de gestión de servicios",
     "25 horas"
    ],
    "correcta": 0,
@@ -13904,8 +13904,8 @@
    "tema_nombre": "Biocidas",
    "pregunta": "El certificado SEAG0311, \"Gestión de servicios para el control de organismos nocivos\", tiene una duración de:",
    "opciones": [
-    "370 horas",
-    "1.000 horas",
+    "370 horas, repartidas en 290 de formación y 80 de prácticas, que corresponden al certificado SEAG0110",
+    "1.000 horas, repartidas entre la formación teórica en el aula y las prácticas profesionales no laborales",
     "80 horas",
     "510 horas (430 de formación y 80 de prácticas)"
    ],
@@ -13968,8 +13968,8 @@
    "tema_nombre": "Biocidas",
    "pregunta": "En la etiqueta de un producto químico, las frases H indican:",
    "opciones": [
-    "La composición del producto",
-    "Los consejos de prudencia",
+    "La composición del producto, con los nombres y concentraciones de sus componentes principales",
+    "Los consejos de prudencia, que indican cómo manipular, almacenar y eliminar el producto con seguridad",
     "Las indicaciones de peligro",
     "El número de registro"
    ],
@@ -14001,8 +14001,8 @@
    "pregunta": "El pictograma GHS09, con un pez y un árbol, indica:",
    "opciones": [
     "Peligro para el medio ambiente acuático",
-    "Inflamable",
-    "Comburente",
+    "Inflamable, es decir",
+    "Comburente, es decir",
     "Toxicidad aguda"
    ],
    "correcta": 0,
@@ -14017,7 +14017,7 @@
    "pregunta": "El pictograma GHS08, con una silueta humana dañada, se usa para:",
    "opciones": [
     "Sustancias cancerígenas, mutágenas, tóxicas para la reproducción o sensibilizantes respiratorios",
-    "Sustancias corrosivas",
+    "Sustancias corrosivas para la piel y los ojos, y para los metales",
     "Gases a presión",
     "Sustancias explosivas"
    ],
@@ -14048,8 +14048,8 @@
    "tema_nombre": "Biocidas",
    "pregunta": "La ficha de datos de seguridad (FDS) se regula en:",
    "opciones": [
-    "El Reglamento CLP en exclusiva",
-    "El Reglamento (UE) 528/2012 en exclusiva",
+    "El Reglamento CLP en exclusiva, que regula la clasificación, el etiquetado y el envasado de las sustancias",
+    "El Reglamento (UE) 528/2012 en exclusiva, que regula la comercialización y el uso de los biocidas",
     "El RD 830/2010",
     "El Reglamento REACH (art. 31 y Anexo II)"
    ],
@@ -14112,10 +14112,10 @@
    "tema_nombre": "Biocidas",
    "pregunta": "La diferencia entre la etiqueta y la ficha de datos de seguridad es que:",
    "opciones": [
-    "La FDS solo es obligatoria para uso doméstico",
-    "No hay diferencia, contienen lo mismo",
+    "La FDS solo es obligatoria para los productos de uso doméstico",
+    "No hay diferencia entre ambas",
     "La etiqueta es más extensa que la FDS",
-    "La etiqueta resume los peligros en el envase y la FDS es la información técnica completa para el usuario profesional"
+    "La etiqueta resume los peligros en el envase y la FDS es la información técnica completa"
    ],
    "correcta": 3,
    "explicacion": "La FDS la facilita el proveedor en la lengua del país."
@@ -14191,9 +14191,9 @@
    "pregunta": "¿Cómo clasifica los biocidas el Reglamento (UE) 528/2012?",
    "opciones": [
     "En 6 grupos según su toxicidad",
-    "En 2 grupos: uso profesional y uso por el público",
+    "En 2 grupos: de uso profesional y de uso por el público en general",
     "En 4 grupos (desinfectantes, conservantes, control de plagas y otros) y 22 tipos de producto",
-    "En 3 grupos: desinfectantes, insecticidas y raticidas"
+    "En 3 grupos: desinfectantes, insecticidas y raticidas, sin otros tipos de producto biocida"
    ],
    "correcta": 2,
    "explicacion": "Grupo 1 desinfectantes, grupo 2 conservantes, grupo 3 control de plagas (TP14 rodenticidas, TP18 insecticidas...) y grupo 4 otros biocidas, con 22 tipos de producto en total.",
@@ -14227,9 +14227,9 @@
    "tema_nombre": "Control de plagas sin productos químicos",
    "pregunta": "En la gestión integrada de plagas, los biocidas se utilizan:",
    "opciones": [
-    "De forma preventiva y permanente en todos los casos",
-    "Nunca, están prohibidos",
-    "Como último recurso, cuando las medidas preventivas y no químicas no son suficientes",
+    "De forma preventiva y permanente en todos los casos, mediante aplicaciones periódicas en toda la instalación",
+    "Nunca, porque están prohibidos en cualquier programa de gestión integrada de plagas en edificios",
+    "Como último recurso, cuando las medidas preventivas y no químicas no bastan",
     "Siempre como primera medida"
    ],
    "correcta": 2,
@@ -14277,7 +14277,7 @@
    "opciones": [
     "Suelen ser más lentos y específicos, y requieren seguimiento constante",
     "Generan resistencias en los insectos",
-    "Están prohibidos por la UNE-EN 16636",
+    "Están prohibidos por la norma UNE-EN 16636",
     "Dejan residuos tóxicos en los alimentos"
    ],
    "correcta": 0,
@@ -14291,9 +14291,9 @@
    "tema_nombre": "Control de plagas sin productos químicos",
    "pregunta": "El sellado de grietas, las mosquiteras y los burletes son métodos de control de plagas:",
    "opciones": [
-    "Biológicos",
+    "Biológicos, basados en la acción de otros organismos vivos como depredadores, parásitos o patógenos",
     "Preventivos o de exclusión",
-    "Químicos",
+    "Químicos, basados en la aplicación de productos biocidas con actividad sobre los organismos nocivos",
     "Etológicos"
    ],
    "correcta": 1,
@@ -14325,7 +14325,7 @@
    "opciones": [
     "45-50 ºC o más de forma sostenida",
     "35 ºC durante 5 minutos",
-    "25-30 ºC",
+    "25-30 ºC durante varias horas",
     "0 ºC"
    ],
    "correcta": 0,
@@ -14436,7 +14436,7 @@
    "pregunta": "La técnica del insecto estéril consiste en:",
    "opciones": [
     "Esterilizar las superficies con calor",
-    "Capturar a los insectos con feromonas",
+    "Capturar a los insectos mediante feromonas",
     "Liberar machos esterilizados para que las hembras no tengan descendencia",
     "Aplicar insecticidas a las hembras"
    ],
@@ -14451,7 +14451,7 @@
    "tema_nombre": "Control de plagas sin productos químicos",
    "pregunta": "Los métodos etológicos de control de plagas se basan en:",
    "opciones": [
-    "La modificación de la temperatura",
+    "La modificación de la temperatura del recinto",
     "El comportamiento de la especie, como las feromonas o los atrayentes",
     "La aplicación de productos químicos",
     "La depredación por otros organismos"
@@ -14564,7 +14564,7 @@
    "pregunta": "Según el Reglamento (UE) 528/2012, el uso sostenible de los biocidas implica:",
    "opciones": [
     "Usarlos siempre en la máxima dosis autorizada",
-    "Sustituirlos por productos fitosanitarios",
+    "Sustituirlos por productos fitosanitarios de uso agrícola",
     "Limitar su uso al mínimo necesario, integrando medidas físicas, biológicas y de control",
     "Aplicarlos sin necesidad de diagnóstico"
    ],
@@ -14595,8 +14595,8 @@
    "tema_nombre": "Riesgos laborales en control de plagas",
    "pregunta": "El riesgo característico del trabajo en el alcantarillado es:",
    "opciones": [
-    "La exposición al polen",
-    "El riesgo eléctrico de alta tensión",
+    "La exposición al polen de las plantas que crecen en las proximidades de los pozos de registro",
+    "El riesgo eléctrico de alta tensión, por la proximidad de las instalaciones de transporte de energía",
     "La exposición a radiaciones ultravioleta",
     "La atmósfera peligrosa de los espacios confinados: falta de oxígeno, SH2, CO o metano"
    ],
@@ -14710,7 +14710,7 @@
     "Barrerlos en seco con rapidez",
     "Aspirarlos con una aspiradora doméstica sin filtro",
     "Recogerlos sin guantes",
-    "Mojarlos con desinfectante antes de recogerlos y no barrer en seco, usando guantes y mascarilla FFP2 o FFP3"
+    "Mojarlos con desinfectante antes y no barrer en seco, con guantes y mascarilla FFP2 o FFP3"
    ],
    "correcta": 3,
    "explicacion": "Barrer en seco genera aerosoles con el virus."
@@ -14723,7 +14723,7 @@
    "tema_nombre": "Riesgos laborales en control de plagas",
    "pregunta": "¿Por qué hay que usar guantes al manipular cebos rodenticidas, además de por seguridad?",
    "opciones": [
-    "Porque lo exige la etiqueta nutricional",
+    "Porque lo exige la etiqueta nutricional del producto",
     "Porque así se activa el anticoagulante",
     "Porque las ratas detectan el olor humano y pueden rechazar el cebo",
     "Porque el cebo se estropea con el calor de las manos"
@@ -14739,9 +14739,9 @@
    "tema_nombre": "Riesgos laborales en control de plagas",
    "pregunta": "Antes de una nebulización insecticida en un local, hay que:",
    "opciones": [
-    "Desalojar a las personas y mascotas, tapar acuarios y respetar el plazo de seguridad",
-    "Abrir los frigoríficos",
-    "Mantener a los usuarios dentro para que se acostumbren",
+    "Desalojar a personas y mascotas, tapar acuarios y respetar el plazo de seguridad",
+    "Abrir los frigoríficos y los armarios",
+    "Mantener a los usuarios dentro del local",
     "Encender los fuegos de la cocina"
    ],
    "correcta": 0,
@@ -14774,7 +14774,7 @@
     "No comer, beber ni fumar durante la aplicación y lavarse al terminar",
     "Guardar el biocida junto a los alimentos",
     "Lavar la ropa de trabajo junto con la ropa de casa",
-    "Trasvasar el producto a botellas de bebida para usarlo"
+    "Trasvasar el producto a botellas de bebida"
    ],
    "correcta": 0,
    "explicacion": "Los envases deben ser los originales y la ropa de trabajo se lava aparte."
@@ -14787,9 +14787,9 @@
    "tema_nombre": "Riesgos laborales en control de plagas",
    "pregunta": "Según el Reglamento (UE) 2016/425, los EPI de categoría III son los que protegen frente a:",
    "opciones": [
-    "Molestias estéticas",
+    "Molestias estéticas que no tienen consecuencias para la salud",
     "Riesgos que pueden causar la muerte o daños irreversibles para la salud",
-    "Riesgos intermedios",
+    "Riesgos intermedios que pueden causar lesiones de gravedad media",
     "Riesgos mínimos"
    ],
    "correcta": 1,
@@ -14803,9 +14803,9 @@
    "tema_nombre": "Riesgos laborales en control de plagas",
    "pregunta": "Los EPI de categoría I:",
    "opciones": [
-    "Protegen frente a riesgos mortales",
+    "Protegen frente a riesgos mortales o con daños irreversibles, y exigen certificación de un organismo notificado",
     "Protegen frente a riesgos mínimos y el fabricante puede autocertificarlos",
-    "Requieren examen UE de tipo y control de producción",
+    "Requieren examen UE de tipo y control de la producción por parte de un organismo notificado independiente",
     "No necesitan marcado CE"
    ],
    "correcta": 1,
@@ -14836,8 +14836,8 @@
    "pregunta": "Según el RD 773/1997, los EPI:",
    "opciones": [
     "Son opcionales aunque exista riesgo",
-    "Los proporciona gratuitamente el empresario, que además debe formar a los trabajadores en su uso",
-    "Solo se usan si lo pide el delegado de prevención",
+    "Los proporciona gratuitamente el empresario, que debe formar a los trabajadores",
+    "Solo se usan si lo pide el delegado de prevención de la empresa",
     "Los compra cada trabajador"
    ],
    "correcta": 1,
@@ -14867,8 +14867,8 @@
    "tema_nombre": "Riesgos laborales en control de plagas",
    "pregunta": "El color marrón de un filtro de protección respiratoria indica protección frente a:",
    "opciones": [
-    "Gases ácidos (filtro E)",
-    "Amoniaco (filtro K)",
+    "Gases ácidos, como el cloruro de hidrógeno o el dióxido de azufre (filtro E)",
+    "Amoniaco y sus derivados orgánicos (filtro K)",
     "Gases inorgánicos (filtro B)",
     "Gases y vapores orgánicos (filtro A)"
    ],
@@ -14979,8 +14979,8 @@
    "tema_nombre": "Riesgos laborales en control de plagas",
    "pregunta": "Para el trabajador que retira nidos de avispa, una precaución específica es:",
    "opciones": [
-    "Trabajar sin guantes para tener más precisión",
-    "Usar un traje de protección específico y tener en cuenta a los trabajadores alérgicos",
+    "Trabajar sin guantes",
+    "Usar un traje de protección específico y tener en cuenta a los alérgicos",
     "Utilizar solo una mascarilla FFP1",
     "Hacerlo siempre de noche sin luz"
    ],
@@ -14995,9 +14995,9 @@
    "tema_nombre": "Riesgos laborales en control de plagas",
    "pregunta": "Para prevenir las picaduras de garrapata en trabajos en zonas verdes se recomienda:",
    "opciones": [
-    "No revisarse para no perder tiempo",
-    "Aplicar aceite en la piel",
-    "Ropa clara, el pantalón dentro de los calcetines, repelente y revisarse al terminar",
+    "No revisarse al terminar la jornada",
+    "Aplicar aceite sobre la piel expuesta",
+    "Ropa clara, pantalón por dentro de los calcetines, repelente y revisarse al terminar",
     "Trabajar en pantalón corto"
    ],
    "correcta": 2,
@@ -15060,7 +15060,7 @@
    "pregunta": "A partir del 31 de marzo de 2028:",
    "opciones": [
     "Se publica la ISO 9001:2028",
-    "Caducan todos los certificados ISO 9001:2015",
+    "Caducan todos los certificados de la versión ISO 9001:2015",
     "Las entidades de acreditación deben estar preparadas",
     "Ya no se emiten certificados iniciales con la versión ISO 9001:2015"
    ],
@@ -15092,7 +15092,7 @@
    "pregunta": "¿Qué elemento MANTIENE la ISO 9001:2026 respecto a la versión de 2015?",
    "opciones": [
     "La acción preventiva como requisito separado",
-    "El manual de calidad obligatorio",
+    "El manual de calidad como documento obligatorio",
     "La estructura de alto nivel (cláusulas 4 a 10) y el pensamiento basado en riesgos",
     "La figura del representante de la dirección obligatorio"
    ],
@@ -15221,7 +15221,7 @@
    "opciones": [
     "Ya no es obligatorio, aunque muchas organizaciones lo mantienen",
     "Se sustituye por la política de calidad",
-    "Es obligatorio y debe revisarse cada año",
+    "Es obligatorio y debe revisarse cada año por la dirección",
     "Está prohibido"
    ],
    "correcta": 0,
@@ -15316,8 +15316,8 @@
    "pregunta": "La revisión por la dirección se realiza normalmente:",
    "opciones": [
     "Únicamente antes de la auditoría de certificación inicial",
-    "Solo cuando hay una reclamación",
-    "A intervalos planificados, habitualmente una vez al año, dejando informe o acta",
+    "Solo cuando hay una reclamación grave de un cliente",
+    "A intervalos planificados, normalmente una vez al año, dejando informe o acta",
     "Cada día"
    ],
    "correcta": 2,
@@ -15395,9 +15395,9 @@
    "tema_nombre": "Sistemas de Gestión de Calidad · ISO 9001",
    "pregunta": "En la gestión de no conformidades, la \"corrección\" es:",
    "opciones": [
-    "La verificación de la eficacia de las acciones",
+    "La verificación de la eficacia de las acciones adoptadas, que se realiza tras un periodo de tiempo",
     "La acción inmediata para eliminar la no conformidad detectada",
-    "La acción para eliminar la causa y evitar que se repita",
+    "La acción para eliminar la causa y evitar que se repita la no conformidad en el futuro",
     "El registro de la no conformidad"
    ],
    "correcta": 1,
@@ -15427,10 +15427,10 @@
    "tema_nombre": "Sistemas de Gestión de Calidad · ISO 9001",
    "pregunta": "El diagrama de Ishikawa o de espina de pescado se usa para:",
    "opciones": [
-    "Planificar las auditorías",
+    "Planificar las auditorías internas del año, repartiendo los procesos entre los auditores disponibles",
     "Analizar las causas de un problema",
-    "Medir la satisfacción del cliente",
-    "Calcular la incertidumbre"
+    "Medir la satisfacción del cliente mediante encuestas, que se realizan de forma periódica",
+    "Calcular la tarifa del agua"
    ],
    "correcta": 1,
    "explicacion": "También se usan los \"5 porqués\"."
@@ -15475,9 +15475,9 @@
    "tema_nombre": "Laboratorios acreditados · ISO 17025",
    "pregunta": "La ISO/IEC 17025 se estructura en requisitos:",
    "opciones": [
-    "Solo técnicos, sin requisitos de gestión",
+    "Solo requisitos técnicos, sin requisitos de gestión, que se regulan en una norma distinta",
     "De contexto, liderazgo, planificación, apoyo, operación, evaluación y mejora",
-    "De diseño, fabricación y venta",
+    "De diseño, fabricación y venta, que son los de las normas de producto",
     "Generales, estructurales, de recursos, del proceso y del sistema de gestión (cláusulas 4 a 8)"
    ],
    "correcta": 3,
@@ -15507,8 +15507,8 @@
    "tema_nombre": "Laboratorios acreditados · ISO 17025",
    "pregunta": "La trazabilidad metrológica de los resultados, según la ISO/IEC 17025, debe referirse en último término a:",
    "opciones": [
-    "La normativa sanitaria",
-    "Las normas internas del laboratorio",
+    "La normativa sanitaria aplicable a la actividad del laboratorio, que fija los valores de referencia",
+    "Las normas internas del propio laboratorio, que se elaboran y mantienen según su procedimiento",
     "El Sistema Internacional de Unidades (SI)",
     "Los valores del fabricante del equipo"
    ],
@@ -15555,8 +15555,8 @@
    "tema_nombre": "Laboratorios acreditados · ISO 17025",
    "pregunta": "Según la ISO/IEC 17025, el sistema de gestión del laboratorio puede implantarse mediante:",
    "opciones": [
-    "La opción C (sin sistema de gestión)",
-    "La opción A (requisitos propios de la norma) o la opción B (un sistema de gestión según ISO 9001)",
+    "La opción C, sin sistema de gestión",
+    "La opción A (requisitos propios de la norma) o la B (sistema ISO 9001)",
     "Solo la opción ISO 14001",
     "Únicamente un manual de calidad"
    ],
@@ -15574,7 +15574,7 @@
     "La acreditación la concede cualquier empresa privada",
     "La certificación solo se aplica a laboratorios",
     "Son términos equivalentes",
-    "La certificación declara que se cumple una norma y la acreditación reconoce la competencia técnica para actividades concretas"
+    "La certificación declara que se cumple una norma y la acreditación reconoce la competencia técnica"
    ],
    "correcta": 3,
    "explicacion": "La certificación dice \"cumple el sistema\"; la acreditación, \"es competente para este ensayo\"."
@@ -15619,9 +15619,9 @@
    "tema_nombre": "Laboratorios acreditados · ISO 17025",
    "pregunta": "El organismo nacional de acreditación en España es:",
    "opciones": [
-    "La Comisión Europea",
+    "La Comisión Europea, que supervisa a los organismos nacionales de acreditación de los Estados miembros",
     "ENAC (Entidad Nacional de Acreditación)",
-    "AENOR",
+    "AENOR, que es una entidad de normalización y certificación y no el organismo de acreditación",
     "AESAN"
    ],
    "correcta": 1,
@@ -15635,10 +15635,10 @@
    "tema_nombre": "Laboratorios acreditados · ISO 17025",
    "pregunta": "ENAC fue designada como único organismo nacional de acreditación por el:",
    "opciones": [
-    "RD 830/2010",
-    "RD 1715/2010, conforme al Reglamento (CE) 765/2008",
-    "Reglamento (UE) 2017/625",
-    "RD 3/2023"
+    "El RD 830/2010",
+    "El RD 1715/2010, conforme al Reglamento (CE) 765/2008",
+    "El Reglamento (UE) 2017/625",
+    "El RD 3/2023"
    ],
    "correcta": 1,
    "explicacion": "En cada país solo hay un organismo nacional de acreditación."
@@ -15667,9 +15667,9 @@
    "tema_nombre": "Laboratorios acreditados · ISO 17025",
    "pregunta": "La organización europea de acreditación, con un acuerdo multilateral de reconocimiento, es:",
    "opciones": [
-    "CEN",
+    "CEN, que es el Comité Europeo de Normalización y no un organismo europeo de acreditación",
     "EA (European co-operation for Accreditation)",
-    "ILAC",
+    "ILAC, que es la cooperación internacional de acreditación de laboratorios y no la europea",
     "IAF"
    ],
    "correcta": 1,
@@ -15715,9 +15715,9 @@
    "tema_nombre": "Laboratorios acreditados · ISO 17025",
    "pregunta": "Según el RD 487/2022 modificado, la toma de muestras para el cultivo de Legionella debe estar acreditada:",
    "opciones": [
-    "Desde el 2 de enero de 2023",
+    "Desde el 2 de enero de 2023, fecha de entrada en vigor de la modificación del real decreto",
     "Antes del 1 de enero de 2030",
-    "Antes del 1 de julio de 2025",
+    "Antes del 1 de julio de 2025, fecha que fija el calendario de adaptación para los laboratorios",
     "No es necesario acreditarla"
    ],
    "correcta": 1,
@@ -15779,7 +15779,7 @@
    "tema_nombre": "Laboratorios acreditados · ISO 17025",
    "pregunta": "En el proceso de acreditación de ENAC, tras la revisión documental se realiza:",
    "opciones": [
-    "Una votación pública",
+    "Una votación pública entre los laboratorios acreditados",
     "La entrega directa del certificado",
     "Un examen escrito al director del laboratorio",
     "Una auditoría in situ con evaluadores y expertos técnicos"
@@ -15795,9 +15795,9 @@
    "tema_nombre": "Laboratorios acreditados · ISO 17025",
    "pregunta": "Tras obtener la acreditación, el laboratorio:",
    "opciones": [
-    "Debe renovarla cada mes",
+    "Debe renovarla cada mes, mediante la presentación de la documentación actualizada del sistema de gestión",
     "Está sometido a seguimiento periódico y reevaluación",
-    "No vuelve a ser auditado",
+    "No vuelve a ser auditado mientras mantenga el mismo alcance y el mismo personal técnico",
     "Puede ampliar el alcance sin evaluación"
    ],
    "correcta": 1,
@@ -15827,7 +15827,7 @@
    "tema_nombre": "Laboratorios acreditados · ISO 17025",
    "pregunta": "¿Qué entidad CERTIFICA sistemas de gestión según la ISO 9001?",
    "opciones": [
-    "Una entidad de certificación, que a su vez está acreditada por ENAC",
+    "Una entidad de certificación, que está acreditada por ENAC",
     "El Ministerio de Sanidad",
     "ENAC directamente",
     "La propia empresa certificada"
@@ -15843,10 +15843,10 @@
    "tema_nombre": "Laboratorios acreditados · ISO 17025",
    "pregunta": "El \"trabajo no conforme\" en un laboratorio acreditado es:",
    "opciones": [
-    "Una reclamación de un cliente siempre justificada",
-    "Un ensayo fuera del alcance de la acreditación que se hace correctamente",
-    "Cualquier aspecto de las actividades de laboratorio o de los resultados que no cumple los procedimientos o los requisitos acordados",
-    "Un análisis con resultado positivo"
+    "Una reclamación de un cliente que resulta siempre justificada tras la investigación del laboratorio",
+    "Un ensayo fuera del alcance de la acreditación que se realiza correctamente en el laboratorio",
+    "Cualquier aspecto de la actividad o de los resultados que no cumple los procedimientos o requisitos acordados",
+    "Un análisis con resultado positivo, que debe confirmarse siempre con un segundo ensayo en otro laboratorio"
    ],
    "correcta": 2,
    "explicacion": "Debe identificarse, evaluarse y corregirse según la cláusula 7 de la ISO/IEC 17025."
@@ -15909,7 +15909,7 @@
    "pregunta": "El objetivo del control de calidad en la toma de muestras es:",
    "opciones": [
     "Sustituir el análisis del laboratorio",
-    "Asegurar que la muestra representa el agua de origen y no se contamina ni se altera hasta el análisis",
+    "Asegurar que la muestra representa el agua de origen y no se altera hasta el análisis",
     "Reducir el número de muestras que se toman",
     "Aumentar la concentración del analito"
    ],
@@ -15940,7 +15940,7 @@
    "tema_nombre": "Control de calidad en la toma de muestras de aguas",
    "pregunta": "El blanco de transporte se utiliza para detectar:",
    "opciones": [
-    "La contaminación de las muestras durante el transporte, sobre todo de compuestos volátiles",
+    "La contaminación de las muestras durante el transporte, sobre todo de volátiles",
     "La limpieza del equipo de muestreo",
     "La esterilidad de los frascos",
     "La precisión del muestreo"
@@ -15988,9 +15988,9 @@
    "tema_nombre": "Control de calidad en la toma de muestras de aguas",
    "pregunta": "El blanco de equipo se obtiene:",
    "opciones": [
-    "Añadiendo analito a una muestra",
-    "Tomando dos muestras a la vez",
-    "Dejando un frasco cerrado en la nevera",
+    "Añadiendo una cantidad conocida de analito a una muestra, para comprobar la recuperación del método",
+    "Tomando dos muestras a la vez en el mismo punto, para comprobar la precisión del muestreo",
+    "Dejando sedimentar en un cono Imhoff",
     "Haciendo pasar agua limpia por el equipo de muestreo"
    ],
    "correcta": 3,
@@ -16005,8 +16005,8 @@
    "pregunta": "En el muestreo microbiológico, el blanco de frascos sirve para verificar:",
    "opciones": [
     "La esterilidad de los frascos",
-    "La recuperación del analito",
-    "La precisión del muestreo",
+    "La recuperación del analito, que se comprueba con una muestra enriquecida de campo",
+    "La precisión del muestreo, que se comprueba con una muestra duplicada de campo",
     "La temperatura del transporte"
    ],
    "correcta": 0,
@@ -16052,8 +16052,8 @@
    "tema_nombre": "Control de calidad en la toma de muestras de aguas",
    "pregunta": "Los gráficos de control en el control de calidad del muestreo sirven para:",
    "opciones": [
-    "Registrar la temperatura ambiente",
-    "Sustituir a las auditorías internas",
+    "Registrar la temperatura ambiente durante el muestreo",
+    "Sustituir a las auditorías internas del muestreo",
     "Calcular la tarifa del agua",
     "Detectar tendencias y desviaciones a lo largo del tiempo"
    ],
@@ -16068,7 +16068,7 @@
    "tema_nombre": "Control de calidad en la toma de muestras de aguas",
    "pregunta": "Ante una desviación en el control de calidad del muestreo, lo correcto es:",
    "opciones": [
-    "Eliminar el registro",
+    "Eliminar el registro de la desviación, para que no conste en la documentación del sistema",
     "Modificar los resultados de los blancos",
     "Ignorarla si el análisis da resultados normales",
     "Tratarla como no conformidad, aplicar una acción correctiva y, si hace falta, repetir la toma"
@@ -16085,7 +16085,7 @@
    "pregunta": "La auditoría interna del muestreo consiste en:",
    "opciones": [
     "Calibrar los equipos del laboratorio",
-    "Comprar nuevos frascos",
+    "Comprar nuevos frascos para las campañas de muestreo",
     "Repetir todos los análisis en otro laboratorio",
     "Observar directamente cómo trabaja el muestreador y revisar los registros"
    ],
@@ -16101,7 +16101,7 @@
    "pregunta": "¿Cuál de los siguientes es un elemento de la sistemática del control de calidad del muestreo?",
    "opciones": [
     "Disponer de procedimientos escritos, personal formado y equipos calibrados",
-    "Transportar las muestras sin control de temperatura",
+    "Transportar las muestras sin control de la temperatura",
     "Usar frascos reutilizados sin limpiar",
     "Tomar las muestras sin registro para ganar tiempo"
    ],
@@ -16117,9 +16117,9 @@
    "pregunta": "En la recepción del laboratorio, una muestra puede rechazarse si:",
    "opciones": [
     "Su resultado parece demasiado alto",
-    "El cliente no ha pagado",
+    "El cliente no ha pagado el análisis, y el laboratorio decide no continuar con el trabajo",
     "Viene acompañada de su ficha de muestreo",
-    "Ha llegado fuera del tiempo máximo o a una temperatura inadecuada, o el envase no es el correcto"
+    "Ha llegado fuera del tiempo máximo o a una temperatura inadecuada, o el envase no es correcto"
    ],
    "correcta": 3,
    "explicacion": "Los criterios de aceptación y rechazo deben estar definidos."
@@ -16164,10 +16164,10 @@
    "tema_nombre": "Control de calidad en la toma de muestras de aguas",
    "pregunta": "El control de calidad del muestreo en aguas residuales de una EDAR suele basarse en:",
    "opciones": [
-    "Muestras compuestas de 24 horas proporcionales al caudal, a la entrada y a la salida, con tomamuestras refrigerado a 4 ºC",
-    "Una muestra puntual semanal a la salida",
-    "Muestras tomadas solo en la línea de fangos",
-    "Muestras sin refrigerar recogidas una vez al mes"
+    "Muestras compuestas de 24 horas proporcionales al caudal, a la entrada y a la salida de la planta",
+    "Una muestra puntual semanal a la salida de la planta, tomada siempre a la misma hora del día",
+    "Muestras tomadas solo en la línea de fangos, que es donde se concentran los contaminantes",
+    "Muestras sin refrigerar, recogidas una vez al mes en el punto de entrada de la planta depuradora"
    ],
    "correcta": 0,
    "explicacion": "Así se calcula el rendimiento de la depuración."
@@ -16196,8 +16196,8 @@
    "tema_nombre": "Control de calidad en la toma de muestras de aguas",
    "pregunta": "La incertidumbre asociada al muestreo:",
    "opciones": [
-    "Solo se calcula en microbiología",
-    "No existe, solo la del análisis",
+    "Solo se calcula en los ensayos microbiológicos, y no en los fisicoquímicos de aguas residuales",
+    "No existe, porque solo se considera la incertidumbre asociada al análisis en el laboratorio",
     "Siempre es despreciable",
     "Debe estimarse cuando sea relevante para el resultado"
    ],
@@ -16228,10 +16228,10 @@
    "tema_nombre": "Análisis de aguas residuales",
    "pregunta": "La Demanda Química de Oxígeno (DQO) mide:",
    "opciones": [
-    "El oxígeno disuelto en el agua",
-    "El oxígeno consumido por los microorganismos en 5 días",
+    "El oxígeno disuelto en el agua en el momento de la toma, que se mide con un oxímetro",
+    "El oxígeno consumido por los microorganismos durante 5 días, a 20 ºC y en la oscuridad",
     "El oxígeno equivalente necesario para oxidar químicamente la materia orgánica con un oxidante fuerte",
-    "La materia en suspensión del agua"
+    "La materia en suspensión del agua, que se determina por filtración y secado a 105 ºC"
    ],
    "correcta": 2,
    "explicacion": "Se expresa en mg O2/L e incluye también materia no biodegradable."
@@ -16244,7 +16244,7 @@
    "tema_nombre": "Análisis de aguas residuales",
    "pregunta": "En la determinación de la DQO, el oxidante empleado es:",
    "opciones": [
-    "El peróxido de hidrógeno",
+    "El peróxido de hidrógeno en medio ácido",
     "El dicromato potásico en medio ácido sulfúrico",
     "El permanganato potásico en medio básico",
     "El hipoclorito sódico"
@@ -16293,7 +16293,7 @@
    "pregunta": "Tras la digestión de la DQO, el dicromato sobrante se valora con:",
    "opciones": [
     "Tiosulfato sódico, con almidón como indicador",
-    "EDTA, con negro de eriocromo",
+    "EDTA, con negro de eriocromo como indicador",
     "Sulfato ferroso amónico (sal de Mohr), con ferroína como indicador",
     "Nitrato de plata, con cromato como indicador"
    ],
@@ -16324,8 +16324,8 @@
    "tema_nombre": "Análisis de aguas residuales",
    "pregunta": "La DBO5 se determina incubando la muestra:",
    "opciones": [
-    "2 horas a 150 ºC",
-    "5 días a 35 ºC con luz",
+    "2 horas a 150 ºC en un reactor cerrado, que es la digestión propia de la determinación de la DQO",
+    "5 días a 35 ºC con luz, que son condiciones que favorecen el crecimiento de algas en el frasco",
     "5 días a 20 ºC en oscuridad",
     "24 horas a 37 ºC"
    ],
@@ -16356,8 +16356,8 @@
    "tema_nombre": "Análisis de aguas residuales",
    "pregunta": "Además del método de diluciones, la DBO5 puede medirse por:",
    "opciones": [
-    "Valoración con dicromato",
-    "Gravimetría",
+    "La valoración con dicromato",
+    "La gravimetría",
     "Respirometría manométrica, como el sistema OxiTop",
     "Espectroscopía infrarroja"
    ],
@@ -16405,8 +16405,8 @@
    "pregunta": "Los sólidos en suspensión se determinan:",
    "opciones": [
     "Midiendo la turbidez con un nefelómetro",
-    "Calcinando la muestra a 550 ºC",
-    "Filtrando por un filtro de fibra de vidrio, secando a 105 ± 2 ºC y pesando",
+    "Calcinando la muestra a 550 ºC en una mufla",
+    "Filtrando por fibra de vidrio, secando a 105 ± 2 ºC y pesando",
     "Dejando sedimentar en un cono Imhoff"
    ],
    "correcta": 2,
@@ -16485,7 +16485,7 @@
    "pregunta": "El método Kjeldahl consiste en:",
    "opciones": [
     "La oxidación con dicromato a 150 ºC",
-    "La incubación a 20 ºC durante 5 días",
+    "La incubación a 20 ºC durante 5 días, seguida de la medida del oxígeno disuelto remanente",
     "La digestión con ácido sulfúrico y catalizador, la destilación del amoniaco y su valoración",
     "La filtración y el pesado del residuo"
    ],
@@ -16501,8 +16501,8 @@
    "pregunta": "El fósforo total se determina tras una digestión con persulfato, midiendo el ortofosfato por el método:",
    "opciones": [
     "Del molibdato y ácido ascórbico (azul de molibdeno)",
-    "De la sal de Mohr",
-    "Kjeldahl",
+    "De la sal de Mohr, que es el método de valoración del dicromato sobrante en la determinación de la DQO",
+    "Kjeldahl, que es el método de determinación del nitrógeno orgánico y amoniacal de la muestra",
     "Del dicromato potásico"
    ],
    "correcta": 0,
@@ -16532,9 +16532,9 @@
    "tema_nombre": "Análisis de aguas residuales",
    "pregunta": "Los aceites y grasas de un agua residual se determinan por:",
    "opciones": [
-    "Oxidación con dicromato",
+    "Oxidación con dicromato en medio ácido",
     "Extracción con n-hexano a pH < 2, evaporación del disolvente y pesada",
-    "Incubación durante 5 días",
+    "Incubación durante cinco días a 20 ºC en la oscuridad",
     "Filtración por fibra de vidrio"
    ],
    "correcta": 1,
@@ -16550,7 +16550,7 @@
    "opciones": [
     "Cromatografía de gases o espectroscopía infrarroja (UNE-EN ISO 9377-2)",
     "Fotometría a 880 nm",
-    "Gravimetría a 105 ºC",
+    "Gravimetría tras el secado a 105 ºC",
     "Valoración con sal de Mohr"
    ],
    "correcta": 0,
@@ -16614,7 +16614,7 @@
    "opciones": [
     "8 mg/L o una reducción mínima del 80 %",
     "10 mg/L o una reducción del 70 %",
-    "5 mg/L",
+    "5 mg/L como valor máximo",
     "15 mg/L"
    ],
    "correcta": 0,
@@ -16660,9 +16660,9 @@
    "tema_nombre": "Análisis de aguas residuales",
    "pregunta": "Las muestras para la DBO5 deben:",
    "opciones": [
-    "Acidificarse con ácido sulfúrico",
+    "Acidificarse con ácido sulfúrico hasta pH inferior a 2",
     "Llenar el frasco por completo, refrigerarse a 1-5 ºC y analizarse en 24 horas",
-    "Congelarse durante una semana",
+    "Congelarse durante una semana antes de su análisis",
     "Conservarse a temperatura ambiente"
    ],
    "correcta": 1,
@@ -16677,7 +16677,7 @@
    "pregunta": "Las muestras de aceites y grasas no se deben tomar en recipientes de plástico porque:",
    "opciones": [
     "Las grasas disuelven el plástico",
-    "El plástico reacciona con el ácido",
+    "El plástico reacciona con el ácido de conservación",
     "El plástico adsorbe las grasas y falsearía el resultado",
     "No caben en ellos"
    ],
@@ -16826,7 +16826,7 @@
    "tema_nombre": "Laboratorio de fisicoquímica: seguridad",
    "pregunta": "La vía de entrada de los productos químicos más frecuente en el laboratorio es:",
    "opciones": [
-    "La absorción por el cabello",
+    "La absorción a través del cabello",
     "La vía parenteral",
     "La ingestión",
     "La inhalación de vapores, gases y aerosoles"
@@ -17002,8 +17002,8 @@
    "tema_nombre": "Laboratorio de fisicoquímica: seguridad",
    "pregunta": "¿Por qué no conviene que la velocidad frontal de una vitrina de gases supere habitualmente los 0,5-0,6 m/s?",
    "opciones": [
-    "Porque se gasta más papel de filtro",
-    "Porque se enfría la muestra",
+    "Porque se gasta más papel de filtro en el sistema de extracción, lo que encarece su mantenimiento",
+    "Porque se enfría la muestra que se manipula en el interior de la vitrina durante el trabajo",
     "Porque se crean turbulencias en la abertura que pueden hacer escapar el contaminante",
     "Porque la norma prohíbe usar ventiladores"
    ],
@@ -17051,8 +17051,8 @@
    "pregunta": "Al trabajar en una vitrina de gases, se debe:",
    "opciones": [
     "Trabajar en el borde de la abertura",
-    "Abrir la guillotina del todo para ver mejor",
-    "Trabajar al menos 15-20 cm hacia dentro, con la guillotina lo más baja posible y sin usarla de almacén",
+    "Abrir la guillotina del todo para ver mejor lo que se hace",
+    "Trabajar al menos 15-20 cm hacia dentro, con la guillotina baja y sin usarla de almacén",
     "Guardar en ella los reactivos de uso diario"
    ],
    "correcta": 2,
@@ -17066,10 +17066,10 @@
    "tema_nombre": "Laboratorio de fisicoquímica: seguridad",
    "pregunta": "La diferencia entre una vitrina de gases y una cabina de seguridad biológica es que:",
    "opciones": [
-    "La cabina biológica se usa para disolventes inflamables",
-    "La vitrina de gases tiene filtros HEPA obligatorios",
-    "Son el mismo equipo con dos nombres",
-    "La cabina de seguridad biológica protege frente a agentes biológicos con filtros HEPA y la vitrina extrae los contaminantes químicos al exterior"
+    "La cabina biológica se usa para trabajar con disolventes inflamables, que se extraen directamente al exterior",
+    "La vitrina de gases tiene filtros HEPA obligatorios, que retienen los agentes biológicos y los vapores químicos",
+    "Son el mismo equipo con dos nombres, y pueden utilizarse indistintamente para cualquier tipo de trabajo",
+    "La cabina de seguridad biológica protege frente a agentes biológicos con filtros HEPA; la vitrina extrae contaminantes químicos"
    ],
    "correcta": 3,
    "explicacion": "No deben confundirse: una vitrina no protege la muestra y una CSB no sirve para vapores químicos."
@@ -17116,7 +17116,7 @@
    "opciones": [
     "Siempre de látex",
     "Siempre de algodón",
-    "Según el producto, consultando la ficha de datos de seguridad (nitrilo para la mayoría; neopreno o butilo según la FDS)",
+    "Según el producto, consultando la FDS (nitrilo para la mayoría; neopreno o butilo según la FDS)",
     "Del mismo tipo para cualquier producto"
    ],
    "correcta": 2,
@@ -17130,10 +17130,10 @@
    "tema_nombre": "Laboratorio de fisicoquímica: seguridad",
    "pregunta": "La ley española vigente de residuos es la:",
    "opciones": [
-    "Ley 34/2007, de calidad del aire",
-    "Ley 10/1998, de residuos",
-    "Ley 7/2022, de residuos y suelos contaminados para una economía circular",
-    "Ley 22/2011, de residuos y suelos contaminados"
+    "La Ley 34/2007, de calidad del aire y protección de la atmósfera",
+    "La Ley 10/1998, de residuos, que fue derogada por la Ley 22/2011 y esta",
+    "La Ley 7/2022, de residuos y suelos contaminados para una economía circular",
+    "La Ley 22/2011, de residuos y suelos contaminados"
    ],
    "correcta": 2,
    "explicacion": "La Ley 7/2022 sustituyó a la Ley 22/2011."
@@ -17210,9 +17210,9 @@
    "tema_nombre": "Laboratorio de fisicoquímica: seguridad",
    "pregunta": "La etiqueta de un envase de residuos peligrosos debe incluir, entre otros datos:",
    "opciones": [
-    "El resultado del análisis",
+    "El resultado del análisis que dio origen al residuo",
     "El precio del reactivo original",
-    "Solo el nombre del técnico de laboratorio",
+    "Solo el nombre del técnico de laboratorio que lo ha generado, sin ningún otro dato del residuo",
     "El código LER, los pictogramas de peligro, el productor y la fecha de inicio del almacenamiento"
    ],
    "correcta": 3,
@@ -17227,8 +17227,8 @@
    "pregunta": "Los residuos peligrosos del laboratorio deben entregarse:",
    "opciones": [
     "A un gestor autorizado, con documento de identificación y archivo cronológico",
-    "Al servicio municipal de basura con los residuos domésticos",
-    "Por el desagüe, previa dilución",
+    "Al servicio municipal de basura, junto con los residuos domésticos",
+    "Por el desagüe, previa dilución con abundante agua",
     "Al proveedor de reactivos en todo caso"
    ],
    "correcta": 0,
@@ -17292,7 +17292,7 @@
    "opciones": [
     "Guardar los disolventes junto a la estufa",
     "Etiquetar todos los recipientes, incluidos los trasvases",
-    "Trabajar solo en operaciones peligrosas",
+    "Trabajar solo en las operaciones peligrosas",
     "Comer en la mesa de trabajo si se tiene cuidado"
    ],
    "correcta": 1,

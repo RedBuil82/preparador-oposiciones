@@ -4463,7 +4463,7 @@
    "opciones": [
     "Plazas vacantes no cubiertas por funcionarios de carrera, sustitución transitoria, programas temporales o exceso de tareas",
     "Únicamente la jubilación del titular de la plaza, que es la única causa de vacante prevista en el estatuto básico",
-    "La libre decisión del alcalde, sin necesidad de que concurra ninguna causa justificada ni de motivar el nombramiento",
+    "La libre decisión del alcalde",
     "La cobertura de puestos de confianza política, que corresponden exclusivamente al personal eventual de la entidad local"
    ],
    "correcta": 0,
@@ -5024,10 +5024,10 @@
    "tema_nombre": "Empleados públicos locales y prevención de riesgos laborales",
    "pregunta": "Son funciones públicas necesarias en todas las corporaciones locales, reservadas a funcionarios con habilitación de carácter nacional:",
    "opciones": [
-    "La jefatura de la policía local, que corresponde a un funcionario con habilitación de carácter nacional en todas las corporaciones",
-    "La dirección de los servicios de laboratorio municipal, que se reserva a funcionarios con habilitación de carácter nacional",
-    "La gestión de personal y nóminas, que se reserva en todos los casos a funcionarios con habilitación de carácter nacional",
-    "La secretaría (fe pública y asesoramiento legal) y el control interno económico-financiero, con contabilidad, tesorería y recaudación"
+    "La jefatura de la policía local",
+    "La dirección de los servicios de laboratorio municipal",
+    "La gestión de personal y nóminas",
+    "La secretaría (fe pública y asesoramiento legal) y el control interno económico-financiero y presupuestario"
    ],
    "correcta": 3,
    "explicacion": "El art. 92 bis.1 LBRL reserva a la habilitación nacional la secretaría (fe pública y asesoramiento legal preceptivo) y el control y fiscalización interna de la gestión económico-financiera y presupuestaria, junto con contabilidad, tesorería y recaudación.",
@@ -5092,10 +5092,10 @@
    "tema_nombre": "Empleados públicos locales y prevención de riesgos laborales",
    "pregunta": "Los Delegados de Prevención son:",
    "opciones": [
-    "Personal sanitario del servicio de prevención, que realiza la vigilancia de la salud y los reconocimientos médicos de la plantilla",
-    "Los jefes de cada servicio administrativo, que son designados por el empresario para velar por la seguridad de su unidad",
+    "Personal sanitario del servicio de prevención",
+    "Los jefes de cada servicio administrativo, designados por el empresario para velar por la seguridad de los trabajadores de su unidad",
     "Los representantes de los trabajadores con funciones específicas de prevención, designados por y entre los representantes del personal",
-    "Técnicos de la Inspección de Trabajo, que visitan los centros para comprobar el cumplimiento de la normativa de prevención"
+    "Técnicos de la Inspección de Trabajo, que visitan los centros de trabajo para comprobar el cumplimiento de la normativa de prevención"
    ],
    "correcta": 2,
    "explicacion": "El art. 35 LPRL configura a los Delegados de Prevención como representantes de los trabajadores con funciones específicas en materia de prevención, designados por y entre los representantes del personal según la escala del propio artículo.",
@@ -5126,10 +5126,10 @@
    "tema_nombre": "Empleados públicos locales y prevención de riesgos laborales",
    "pregunta": "El Comité de Seguridad y Salud:",
    "opciones": [
-    "Se compone exclusivamente de técnicos de prevención, designados por el empresario entre los profesionales de su servicio de prevención",
-    "Es un órgano unipersonal designado por el empresario, que decide por sí solo sobre las medidas preventivas de la empresa",
-    "Es el órgano paritario y colegiado de participación, con Delegados de Prevención y representantes del empresario, en empresas de 50 o más trabajadores",
-    "Solo existe en la Administración General del Estado, y no es obligatorio en las demás Administraciones ni en las empresas"
+    "Se compone exclusivamente de técnicos de prevención",
+    "Es un órgano unipersonal designado por el empresario, que decide por sí solo sobre las medidas preventivas de la empresa en cada caso",
+    "Es el órgano paritario de participación, con Delegados de Prevención y representantes del empresario, en empresas de 50 o más trabajadores",
+    "Solo existe en la Administración General del Estado, sin que sea obligatorio en las demás Administraciones ni en las empresas privadas"
    ],
    "correcta": 2,
    "explicacion": "El art. 38 LPRL configura el Comité de Seguridad y Salud como órgano paritario (Delegados de Prevención y representantes del empresario en igual número), destinado a la consulta regular y periódica en materia preventiva, obligatorio a partir de 50 trabajadores.",
@@ -5194,10 +5194,10 @@
    "tema_nombre": "Empleados públicos locales y prevención de riesgos laborales",
    "pregunta": "El Plan de prevención de riesgos laborales es:",
    "opciones": [
-    "El listado de teléfonos de emergencia y de los servicios de urgencias más próximos a cada uno de los centros de trabajo de la empresa",
+    "El listado de teléfonos de emergencia y de los servicios de urgencias más próximos a cada uno de los centros de trabajo de la empresa y sus anexos",
     "La herramienta que integra la actividad preventiva en el sistema general de gestión de la empresa, con estructura y responsabilidades",
-    "Un seguro de accidentes que el empresario contrata para cubrir los daños sufridos por los trabajadores durante la jornada de trabajo",
-    "Un cartel informativo colocado en el tablón de anuncios, con las normas básicas de seguridad que deben conocer los trabajadores"
+    "Un seguro de accidentes que el empresario contrata para cubrir los daños sufridos por los trabajadores durante la jornada de trabajo y en los desplazamientos",
+    "Un cartel informativo con las normas básicas de seguridad, colocado en el tablón de anuncios del centro"
    ],
    "correcta": 1,
    "explicacion": "El art. 16.1 LPRL exige integrar la prevención mediante un plan de prevención que incluya la estructura organizativa, responsabilidades, funciones, prácticas, procedimientos, procesos y recursos necesarios.",
@@ -5245,10 +5245,10 @@
    "tema_nombre": "Empleados públicos locales y prevención de riesgos laborales",
    "pregunta": "Según la LPRL, la protección de los trabajadores especialmente sensibles a determinados riesgos:",
    "opciones": [
-    "Solo se aplica a los trabajadores mayores de 60 años, que tienen derecho a un cambio de puesto por motivos de edad",
+    "Solo se aplica a los trabajadores mayores de 60 años",
     "Obliga al empresario a proteger de forma específica a quienes, por sus características personales, sean sensibles a los riesgos",
-    "Depende de la voluntad del trabajador exclusivamente, sin que el empresario deba adoptar ninguna medida si este no la solicita",
-    "No está contemplada en la ley, que establece las mismas medidas de protección para todos los trabajadores sin distinción alguna"
+    "Depende de la voluntad del trabajador exclusivamente",
+    "No está contemplada en la ley"
    ],
    "correcta": 1,
    "explicacion": "El art. 25 LPRL obliga al empresario a proteger específicamente a los trabajadores especialmente sensibles por sus características personales, estado biológico o discapacidad, no empleándolos en puestos donde puedan ponerse en peligro ellos u otros.",
@@ -6888,7 +6888,7 @@
    "pregunta": "Según la Ley 10/2017 de régimen especial de Zaragoza como capital de Aragón, los órganos de gobierno del municipio son:",
    "opciones": [
     "Únicamente el Alcalde",
-    "El Pleno, la Alcaldía y el Gobierno de Zaragoza (que sustituye a la Junta de Gobierno Local de la LBRL), además de las comisiones del Pleno",
+    "El Pleno, la Alcaldía y el Gobierno de Zaragoza, además de las comisiones del Pleno",
     "El Consejo de Gerencia y el Director Municipal",
     "La Asamblea Vecinal y el Síndico"
    ],
@@ -6921,10 +6921,10 @@
    "tema_nombre": "El Estatuto de Autonomía de Aragón",
    "pregunta": "El Gobierno de Aragón (Diputación General) es:",
    "opciones": [
-    "El órgano legislativo de Aragón",
-    "El órgano colegiado que ejerce las funciones ejecutivas y administrativas y dirige la política general de la Comunidad Autónoma",
-    "Un tribunal de justicia",
-    "El órgano de fiscalización de cuentas"
+    "El órgano legislativo de Aragón, que representa al pueblo aragonés, aprueba las leyes y controla la acción del Ejecutivo autonómico",
+    "El órgano colegiado que ejerce las funciones ejecutivas y administrativas y dirige la política de la Comunidad",
+    "Un tribunal de justicia que resuelve en última instancia los recursos contra los actos del Ejecutivo y de la Administración autonómica",
+    "El órgano de fiscalización de cuentas y de la gestión económica del sector público de la Comunidad Autónoma y de sus entidades"
    ],
    "correcta": 1,
    "explicacion": "El Gobierno de Aragón o Diputación General es el órgano colegiado que ejerce las funciones ejecutivas y administrativas y dirige la política general de la Comunidad, integrado por el Presidente, los Vicepresidentes en su caso y los Consejeros.",
@@ -7984,7 +7984,7 @@
    "opciones": [
     "El Título VII, arts. 89 a 104 bis",
     "El Título X, arts. 121 a 138",
-    "El Título VIII, desde el art. 105",
+    "El Título VIII",
     "El Título V, arts. 75 y 75 bis"
    ],
    "correcta": 0,
@@ -9744,9 +9744,9 @@
    "pregunta": "¿Qué trámite exige el art. 72.4 bis TRLRHL para declarar un inmueble como desocupado con carácter permanente?",
    "opciones": [
     "Informe favorable de la Comunidad Autónoma",
-    "Audiencia previa del sujeto pasivo y acreditación municipal de indicios de desocupación",
+    "Audiencia previa del sujeto pasivo y acreditación de indicios de desocupación",
     "Autorización del Catastro",
-    "Resolución judicial"
+    "Resolución judicial previa"
    ],
    "correcta": 1,
    "explicacion": "La declaración municipal exige la previa audiencia del sujeto pasivo y que el ayuntamiento acredite indicios de desocupación, que regula la ordenanza fiscal (por ejemplo datos del padrón o consumos de suministros).",
@@ -9761,9 +9761,9 @@
    "id": "RDL29_012",
    "pregunta": "¿Qué modifica el apartado 4 del art. 72 TRLRHL tras el RDL 29/2026 respecto de los tipos diferenciados del IBI?",
    "opciones": [
-    "Los tipos diferenciados se aplican a los bienes urbanos excluidos los de uso residencial, como máximo al 10 % de los inmuebles de mayor valor catastral de cada uso",
+    "Los tipos diferenciados se aplican a bienes urbanos excluido el uso residencial, como máximo al 10 % de los inmuebles de mayor valor",
     "Los tipos diferenciados se aplican a todos los inmuebles residenciales",
-    "Los tipos diferenciados se eliminan",
+    "Los tipos diferenciados se eliminan, de modo que todos los inmuebles tributan al mismo tipo de gravamen en cada municipio",
     "Solo se aplican a bienes rústicos"
    ],
    "correcta": 0,
@@ -10087,10 +10087,10 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "¿Cuál es el objetivo general del II Plan de Igualdad para empleadas y empleados del Ayuntamiento de Zaragoza?",
    "opciones": [
-    "Reducir a cero la brecha salarial en el plazo de cuatro años",
-    "Garantizar la igualdad real y efectiva de oportunidades entre mujeres y hombres y evitar cualquier tipo de discriminación por razón de sexo en el Ayuntamiento",
-    "Alcanzar una plantilla con el 50 % de mujeres en todas las áreas",
-    "Sustituir el Pacto-Convenio por un régimen específico de igualdad"
+    "Reducir a cero la brecha salarial entre mujeres y hombres de la plantilla en el plazo de cuatro años desde la aprobación del Plan",
+    "Garantizar la igualdad real y efectiva de oportunidades entre mujeres y hombres y evitar toda discriminación por razón de sexo",
+    "Alcanzar una plantilla con el 50 % de mujeres en todas las áreas del Ayuntamiento en el plazo que fije la Comisión de Igualdad",
+    "Sustituir el Pacto-Convenio por un régimen específico"
    ],
    "correcta": 1,
    "explicacion": "Es el objetivo general recogido en el apartado 8 del Plan. Los cuatro ejes lo desarrollan con sus propios objetivos.",
@@ -10123,8 +10123,8 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "En el II Plan de Igualdad municipal, ¿qué medida se propone respecto a las listas electorales sindicales?",
    "opciones": [
-    "Reservar el 60 % de los puestos de las listas a mujeres",
-    "Prohibir las listas con mayoría de hombres",
+    "Reservar el 60 % de los puestos de las listas electorales sindicales a mujeres",
+    "Prohibir las listas electorales sindicales con mayoría de hombres",
     "Sustituir las listas por candidaturas individuales",
     "Impulsar el compromiso de presentar listas cremallera en todos los procesos electorales municipales"
    ],
@@ -10213,9 +10213,9 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "¿Qué acción del II Plan de Igualdad municipal responde al objetivo de transparencia retributiva (B.3.1)?",
    "opciones": [
-    "Un estudio bienal de productividad por áreas",
-    "La publicación de las nóminas individuales en el portal",
-    "Una auditoría externa de las retribuciones de los puestos directivos",
+    "Un estudio bienal de productividad por áreas y servicios, que sirva para fijar los complementos de los puestos de trabajo",
+    "La publicación de las nóminas individuales de todo el personal en el portal de transparencia del Ayuntamiento de Zaragoza",
+    "Una auditoría externa de las retribuciones directivas",
     "Un informe anual de retribuciones, básicas y complementarias, con datos desagregados por sexo"
    ],
    "correcta": 3,
@@ -10231,10 +10231,10 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "Según el II Plan de Igualdad municipal, ¿qué se propone para identificar por qué cuesta más que las mujeres lleguen a puestos de mayor responsabilidad (B.2.3)?",
    "opciones": [
-    "Reservar por norma la mitad de los puestos directivos",
-    "Eliminar la libre designación",
+    "Reservar por norma la mitad de los puestos directivos para mujeres, con independencia del proceso de selección que corresponda",
+    "Eliminar la libre designación en todos los puestos directivos y sustituirla por un sistema de sorteo entre las personas candidatas",
     "Crear una escala propia de promoción para mujeres",
-    "Realizar un estudio de las causas que dificultan su acceso y adoptar medidas para corregirlas"
+    "Realizar un estudio de las causas que dificultan su acceso y adoptar medidas correctoras"
    ],
    "correcta": 3,
    "explicacion": "La acción B.2.3.1 prevé un estudio de las causas que dificultan el acceso de las mujeres a los puestos de mayor responsabilidad para adoptar medidas de corrección.",
@@ -10249,8 +10249,8 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "¿Qué estudio prevé el Eje C del II Plan de Igualdad municipal respecto a las medidas de conciliación?",
    "opciones": [
-    "Un estudio sobre el coste económico de los permisos",
-    "Un estudio sobre las bajas por paternidad en otras administraciones",
+    "Un estudio sobre el coste económico de los permisos de conciliación, que se calcula con los datos de nómina de la plantilla",
+    "Un estudio sobre las bajas por paternidad en otras administraciones públicas, que se utiliza para comparar los resultados",
     "Un estudio sobre las causas de denegación de las medidas de conciliación",
     "Un estudio sobre el teletrabajo en el sector privado"
    ],
@@ -10267,9 +10267,9 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "En el objetivo C.2.1 del II Plan de Igualdad municipal, las campañas sobre los beneficios de compartir tareas domésticas y de cuidados se dirigen principalmente a:",
    "opciones": [
-    "Las trabajadoras municipales",
+    "Las trabajadoras municipales, que son las personas a las que se dirigen de forma prioritaria las campañas del Plan",
     "Los trabajadores municipales",
-    "Las jefaturas de servicio",
+    "Las jefaturas de servicio, que son las responsables de organizar los horarios y las medidas de conciliación",
     "El personal de nuevo acceso"
    ],
    "correcta": 1,
@@ -10285,9 +10285,9 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "¿Qué prevé la acción D.1.2.2 del II Plan de Igualdad municipal?",
    "opciones": [
-    "Adecuar equipos y ropa de trabajo a las características físicas de mujeres y hombres, incluyendo el embarazo",
-    "Ampliar el permiso por riesgo durante el embarazo",
-    "Eliminar el uniforme en los puestos administrativos",
+    "Adecuar equipos y ropa de trabajo a las características físicas de mujeres y hombres, incluido el embarazo",
+    "Ampliar el permiso por riesgo durante el embarazo hasta la fecha del parto",
+    "Eliminar el uniforme en los puestos administrativos de todos los servicios",
     "Sustituir el reconocimiento médico por un autoexamen"
    ],
    "correcta": 0,
@@ -10303,7 +10303,7 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "¿Qué línea del Eje D se ocupa del acoso sexual, el acoso por razón de sexo y el acoso por orientación sexual?",
    "opciones": [
-    "D.3 Protección frente al acoso sexual, acoso por razón de sexo y acoso por orientación sexual",
+    "D.3 Protección frente al acoso sexual, por razón de sexo y por orientación sexual",
     "D.1 Prevención y salud laboral",
     "D.2 Clima laboral",
     "C.2 Corresponsabilidad"
@@ -10467,8 +10467,8 @@
    "opciones": [
     "Al ser aprobado por la Comisión Negociadora",
     "Al ser aprobado por el Gobierno de Zaragoza y publicado en el Boletín Oficial de la Provincia",
-    "Al día siguiente de su aprobación por el Pleno",
-    "Al registrarse en el Ministerio competente"
+    "Al día siguiente de su aprobación por el Pleno del Ayuntamiento",
+    "Al registrarse en el Ministerio"
    ],
    "correcta": 1,
    "explicacion": "El período de vigencia es de cuatro años desde su aprobación y registro; la entrada en vigor se produce al aprobarlo el Gobierno de Zaragoza y publicarse en el BOP.",
@@ -10485,7 +10485,7 @@
    "opciones": [
     "Es un plan colectivo, porque mejora también la situación de los hombres de la plantilla",
     "Es un plan exclusivo para las mujeres de la plantilla",
-    "Es un plan cerrado, que no se adapta a nuevas normas",
+    "Es un plan cerrado",
     "Es un plan sectorial, limitado al área de Recursos Humanos"
    ],
    "correcta": 0,
@@ -10501,10 +10501,10 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "Según el apartado 6 del II Plan de Igualdad municipal, ¿por qué es un plan «transversal»?",
    "opciones": [
-    "Porque se aplica solo a las áreas más masculinizadas",
-    "Porque lo negocian todos los sindicatos",
+    "Porque se aplica solo a las áreas más masculinizadas del Ayuntamiento",
+    "Porque lo negocian todos los sindicatos presentes en el Ayuntamiento",
     "Porque se financia con fondos de varias administraciones",
-    "Porque comprende a todas las Áreas del Ayuntamiento y a la totalidad de la plantilla"
+    "Porque comprende a todas las áreas del Ayuntamiento y a la totalidad de la plantilla"
    ],
    "correcta": 3,
    "explicacion": "Transversal: afecta a todas las Áreas y a toda la plantilla. Específico: responde al diagnóstico de la plantilla del Ayuntamiento.",
@@ -10519,10 +10519,10 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "¿Cómo está compuesta la Comisión de Igualdad del Ayuntamiento de Zaragoza según el II Plan?",
    "opciones": [
-    "Solo por la Alcaldía y la Concejalía de Personal",
-    "Exclusivamente por representantes sindicales",
-    "Por la Unidad Municipal de Igualdad y la Asesoría Jurídica",
-    "Equipo de Gobierno, servicios municipales con competencias, sindicatos con derecho a negociación colectiva y agentes de igualdad, con representación paritaria entre corporación y sindicatos"
+    "Solo por la Alcaldía y la Concejalía de Personal, sin participación de los sindicatos ni de los servicios municipales competentes",
+    "Exclusivamente por representantes sindicales, designados por las organizaciones con derecho a negociación colectiva en el Ayuntamiento",
+    "Por la Unidad Municipal de Igualdad y la Asesoría Jurídica municipal, con representación de la Alcaldía",
+    "Equipo de Gobierno, servicios con competencias, sindicatos con derecho a negociación y agentes de igualdad, con representación paritaria"
    ],
    "correcta": 3,
    "explicacion": "La representación es paritaria entre la corporación y las secciones sindicales y tiende al equilibrio entre mujeres y hombres siempre que sea posible. Se puede delegar la asistencia.",
@@ -10555,8 +10555,8 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "¿Qué debe elaborar anualmente la Comisión de Igualdad según el II Plan municipal?",
    "opciones": [
-    "Un nuevo diagnóstico completo de la plantilla",
-    "Una memoria de carácter público con las reuniones, el trabajo ejecutado y la evaluación del desarrollo del Plan",
+    "Un nuevo diagnóstico completo de la situación de la plantilla",
+    "Una memoria pública con las reuniones, el trabajo ejecutado y la evaluación del desarrollo del Plan",
     "Un informe reservado para el Gobierno de Zaragoza",
     "Un presupuesto de igualdad"
    ],
@@ -10611,8 +10611,8 @@
    "opciones": [
     "Prorrogar automáticamente el Plan por cuatro años",
     "Disolver la Comisión de Igualdad",
-    "Aprobar el protocolo de acoso",
-    "El diagnóstico de la situación de la plantilla, que se aprueba en la Comisión de Igualdad, para iniciar el siguiente Plan"
+    "Aprobar el protocolo",
+    "El diagnóstico de la situación de la plantilla, aprobado en la Comisión de Igualdad, para iniciar el siguiente Plan"
    ],
    "correcta": 3,
    "explicacion": "Apartado 11: en el último año se hace el diagnóstico, se aprueba en la Comisión de Igualdad y se inicia la elaboración y negociación del siguiente Plan.",
@@ -10699,8 +10699,8 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "¿Quién nombra a las personas de la Asesoría Confidencial y del Comité de Asesoramiento?",
    "opciones": [
-    "El Servicio de Relaciones Laborales",
-    "La Alcaldía",
+    "El Servicio de Relaciones Laborales, que gestiona los expedientes de personal y tramita las denuncias presentadas en el Ayuntamiento",
+    "La Alcaldía, mediante un decreto dictado a propuesta de la Concejalía de Personal",
     "La Mesa General de Negociación",
     "La Presidencia de la Comisión de Igualdad"
    ],
@@ -10735,8 +10735,8 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "En el protocolo de acoso municipal, si una persona de la plantilla denuncia de forma motivada por otra, ¿qué es necesario?",
    "opciones": [
-    "Que la denuncia se presente por registro electrónico",
-    "Que la ratifique la representación sindical",
+    "Que la denuncia se presente por registro electrónico, con certificado digital de la persona que la presenta ante el Ayuntamiento",
+    "Que la ratifique la representación sindical de la plantilla, en nombre de la persona que ha presentado la denuncia",
     "Que la presunta víctima ratifique la existencia del acoso",
     "Nada más: basta con la denuncia"
    ],
@@ -10773,7 +10773,7 @@
    "opciones": [
     "Los estereotipos de género, desarrollado de forma sistemática en el ámbito laboral",
     "La opción religiosa de la persona",
-    "La antigüedad en el puesto",
+    "La antigüedad en el puesto de trabajo",
     "Exclusivamente conductas de naturaleza sexual"
    ],
    "correcta": 0,
@@ -10808,7 +10808,7 @@
    "pregunta": "En el procedimiento del protocolo de acoso, tras el análisis inicial, la Asesoría Confidencial puede:",
    "opciones": [
     "Solo iniciar el procedimiento formal",
-    "Imponer directamente una sanción",
+    "Imponer directamente una sanción a la persona denunciada",
     "Archivar la denuncia sin notificarlo",
     "No admitir a trámite, iniciar el procedimiento informal o iniciar el formal"
    ],
@@ -10827,7 +10827,7 @@
    "opciones": [
     "Una sanción firme",
     "Una resolución del Gobierno de Zaragoza",
-    "Iniciación de un expediente informativo a resolver por el Servicio de Relaciones Laborales u órgano competente",
+    "El inicio de un expediente informativo a resolver por Relaciones Laborales u órgano competente",
     "Un mero trámite sin efectos"
    ],
    "correcta": 2,
@@ -10897,8 +10897,8 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "Según el marco conceptual del II Plan municipal, la presencia o composición equilibrada se da cuando:",
    "opciones": [
-    "Cada sexo ocupa exactamente el 50 %",
-    "Las mujeres superan el 60 %",
+    "Cada sexo ocupa exactamente el 50 % de los puestos",
+    "Las mujeres superan el 60 % de los puestos",
     "Ningún sexo supera el 70 %",
     "Las personas de cada sexo no superan el 60 % ni son menos del 40 %"
    ],
@@ -10915,10 +10915,10 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "Según el marco conceptual del II Plan municipal, ¿qué es la segregación horizontal?",
    "opciones": [
-    "El predominio de hombres en los puestos superiores",
-    "La diferencia retributiva entre sexos",
+    "El predominio de hombres en los puestos de los niveles superiores de la organización",
+    "La diferencia retributiva entre sexos que se produce en puestos de igual valor dentro de la misma organización",
     "La concentración de mujeres y hombres en ocupaciones feminizadas o masculinizadas por los estereotipos de género",
-    "La separación física de los puestos de trabajo"
+    "La separación física"
    ],
    "correcta": 2,
    "explicacion": "Segregación vertical: hombres mayoría en los escalafones superiores (techo de cristal).",
@@ -10951,7 +10951,7 @@
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
    "pregunta": "¿Qué se prevé en la evaluación final del II Plan municipal para medir el impacto?",
    "opciones": [
-    "Un referéndum entre la plantilla",
+    "Un referéndum entre la plantilla del Ayuntamiento",
     "Comparar los datos del diagnóstico de partida con los obtenidos al finalizar la implementación",
     "Una auditoría externa obligatoria",
     "Solo contar las acciones ejecutadas"
