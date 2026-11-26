@@ -977,19 +977,19 @@
    "id": 27,
    "tema": 2,
    "tema_nombre": "Igualdad efectiva de mujeres y hombres",
-   "pregunta": "Según el TREBEP (art. 49), tras el Real Decreto-ley 9/2025, ¿cuál es la duración del permiso por nacimiento del progenitor distinto de la madre biológica?",
+   "pregunta": "Según el artículo 49 del TREBEP, en su redacción vigente, ¿cuál es la duración del permiso por nacimiento del progenitor diferente de la madre biológica?",
    "opciones": [
-    "16 semanas, como establecía la regulación anterior",
-    "19 semanas, igual que el permiso de la madre biológica",
+    "16 semanas, como establecía la regulación anterior a 2025",
+    "20 semanas, igual que el permiso de la madre biológica",
     "15 días de permiso, ampliables a un mes cuando existan hijos menores a cargo del empleado público",
-    "17 semanas, dos menos que las que corresponden a la madre biológica, según la modificación del año 2025"
+    "17 semanas, tres menos que las que corresponden a la madre biológica según la reforma vigente"
    ],
    "correcta": 1,
-   "explicacion": "Desde el RDL 9/2025 el permiso por nacimiento es de 19 semanas para cada progenitor (32 en familias monoparentales): 6 semanas obligatorias tras el parto, 11 a distribuir hasta los 12 meses y 2 para el cuidado del menor hasta que cumpla 8 años. Antes eran 16 semanas.",
+   "explicacion": "Según el art. 49.a) y c) del TREBEP vigente, cada progenitor tiene un permiso individual e intransferible de 20 semanas (34 en familias monoparentales): 6 semanas obligatorias e ininterrumpidas tras el parto, 11 a distribuir hasta los 12 meses (22 si es monoparental) y 3 para el cuidado del menor hasta que cumpla 8 años (6 si es monoparental). El RDL 9/2025 lo había fijado en 19 semanas (32 en monoparentales) y antes eran 16; la ampliación a 20 semanas figura en el texto consolidado del BOE a 25/11/2026 (según la prensa jurídica, por el RDL 42/2026).",
    "bloque": "comun",
    "ambito": "aragon",
    "fuente": "Banco Sanitario (revisada)",
-   "revisada": "2026-10"
+   "revisada": "2026-11"
   },
   {
    "id": 28,
