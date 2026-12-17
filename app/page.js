@@ -9,6 +9,7 @@ import BANCO_DELINEANTE from "./preguntas_delineante.json";
 import BANCO_AUTOCAD from "./preguntas_autocad.json";
 import BANCO_COMUNES from "./preguntas_comunes.json";
 import BANCO_COMUNICACION from "./preguntas_comunicacion.json";
+import BANCO_UNIZAR from "./preguntas_unizar.json";
 import CASOS_JSON from "./casos_practicos.json";
 
 // ====== BANCOS DE PREGUNTAS ======
@@ -101,6 +102,15 @@ const OPOSICIONES = {
     simulacro: { preguntas: 25, minutos: 30 }, // 1.er ejercicio: 25 preguntas en 30 min
     casos: { supuestos: 2, minutos: 20 }, // 2.º ejercicio: 2 supuestos (aquí en versión test de 5 preguntas cada uno)
     preguntas: normalizarBanco(BANCO_COMUNICACION),
+  },
+  unizar: {
+    id: "unizar",
+    nombre: "Universidad de Zaragoza · Escala Administrativa (C1, acceso libre)",
+    nombreCorto: "Unizar · Administrativa",
+    color: "#003A70",
+    divisor: 3, // bases 9.2: cada error resta 1/3 del valor de una correcta
+    simulacro: { preguntas: 100, minutos: 90 }, // 1.er ejercicio turno libre
+    preguntas: normalizarBanco(BANCO_UNIZAR),
   },
 };
 

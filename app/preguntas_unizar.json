@@ -1,0 +1,1260 @@
+[
+ {
+  "id": "UZR24L_011",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la creación de las universidades públicas y el reconocimiento de las universidades privadas se llevará a cabo:",
+  "opciones": [
+   "Por ley de la Asamblea Legislativa de la Comunidad Autónoma en cuyo territorio vaya a ubicarse, previo informe preceptivo del Consejo de Estado.",
+   "Por Decreto del Consejo de Gobierno de la Comunidad Autónoma en cuyo territorio vaya a ubicarse, previo informe preceptivo de la Conferencia General de Política Universitaria.",
+   "Por ley de la Asamblea Legislativa de la Comunidad Autónoma en cuyo territorio vaya a ubicarse, previo informe preceptivo del Consejo de Universidades.",
+   "Por ley de la Asamblea Legislativa de la Comunidad Autónoma en cuyo territorio vaya a ubicarse, previo informe preceptivo de la Conferencia General de Política Universitaria."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 4.1.a) LOSU: ley de la Asamblea Legislativa de la CA, previo informe preceptivo de la Conferencia General de Política Universitaria (CGPU). No es un decreto ni informa el Consejo de Universidades.",
+  "fuente": "Examen real Unizar Escala Administrativa, acceso libre (22/09/2024) · pregunta 11"
+ },
+ {
+  "id": "UZR24L_081",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la autonomía de las universidades no comprende:",
+  "opciones": [
+   "El establecimiento de las líneas estratégicas de la universidad, entre otras, en las políticas docentes, de investigación e innovación, de aseguramiento de la calidad, de gestión financiera, de personal, de estudiantado, de cultura y de internacionalización.",
+   "La elaboración y aprobación de planes de estudio conducentes a la obtención de títulos universitarios oficiales de Grado o de Máster Universitario, o que conduzcan a la obtención de títulos propios, así como la oferta de programas de Doctorado.",
+   "La aprobación de sus Estatutos, en el caso de las universidades públicas, y de sus normas de organización y funcionamiento, en el caso de las universidades privadas, así como de las demás normas de régimen interno.",
+   "La elección, designación y remoción de las personas titulares de los correspondientes órganos de gobierno y de representación."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 3.2.b) LOSU: la autonomía comprende la ELABORACIÓN de sus Estatutos, no su aprobación. Las demás opciones son las letras a), g) y d) del art. 3.2.",
+  "fuente": "Examen real Unizar Escala Administrativa, acceso libre (22/09/2024) · pregunta 81"
+ },
+ {
+  "id": "UZR24L_091",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, ¿a quién corresponde regular las condiciones de homologación de títulos oficiales extranjeros de educación superior con títulos universitarios oficiales españoles?",
+  "opciones": [
+   "A las Universidades.",
+   "A las Comunidades Autónomas.",
+   "Al Gobierno, previo informe del Consejo de Universidades.",
+   "Al Gobierno, previo informe de la Conferencia General de Política Universitaria."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 10.b) LOSU: corresponde al Gobierno, previo informe del Consejo de Universidades.",
+  "fuente": "Examen real Unizar Escala Administrativa, acceso libre (22/09/2024) · pregunta 91"
+ },
+ {
+  "id": "UZR24P_016",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, ¿a quién corresponde articular las medidas que resulten precisas para promover la internacionalización del sistema universitario en todos los ámbitos de su actividad y, en particular, su articulación en el Espacio Europeo de Educación Superior?",
+  "opciones": [
+   "A las Comunidades Autónomas, sin perjuicio de las competencias del Ministerio que tenga atribuidas las competencias en materia de universidades y de las propias universidades.",
+   "Al Ministerio que tenga atribuidas las competencias en materia de universidades, sin perjuicio de las competencias de las Comunidades Autónomas y de las propias universidades.",
+   "A las Universidades, sin perjuicio de las competencias del Ministerio que tenga atribuidas las competencias en materia de universidades y de las Comunidades Autónomas.",
+   "Todas las respuestas anteriores son incorrectas."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 23.2 LOSU: el Ministerio de Universidades, sin perjuicio de las competencias de las CCAA y de las propias universidades.",
+  "fuente": "Examen real Unizar Escala Administrativa, promoción interna (22/09/2024) · pregunta 16"
+ },
+ {
+  "id": "UZR24P_048",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, señalar la respuesta correcta respecto a una de las vocalías que componen el Consejo de Universidades:",
+  "opciones": [
+   "Siete miembros designados por el Presidente o Presidenta del Consejo, uno de los cuales habrá de ser una persona perteneciente a la Conferencia de Consejos Sociales de las Universidades Españolas y otra al Consejo de Estudiantes Universitario del Estado, a propuesta de estos órganos de representación, y otra un representante a propuesta de los sindicatos más representativos en el ámbito universitario. De los cuatro restantes, uno será el titular de un órgano directivo del ministerio que ejercerá como secretario, y tres profesionales de reconocido prestigio. Se procurará, en todo caso, la presencia equilibrada de mujeres y hombres.",
+   "Cinco miembros designados por el Presidente o Presidenta del Consejo, uno de los cuales habrá de ser una persona perteneciente a la Conferencia de Consejos Sociales de las Universidades Españolas y otra al Consejo de Estudiantes Universitario del Estado, a propuesta de estos órganos de representación, y otra un representante a propuesta de los sindicatos más representativos en el ámbito universitario. De los dos restantes, uno será el titular de un órgano directivo del ministerio que ejercerá como secretario, y otro, un profesional de reconocido prestigio. Se procurará, en todo caso, la presencia equilibrada de mujeres y hombres.",
+   "Cinco miembros designados por el Presidente o Presidenta del Consejo, dos de los cuales habrá de ser una persona perteneciente a la Conferencia de Consejos Sociales de las Universidades Españolas y una al Consejo de Estudiantes Universitario del Estado, a propuesta de estos órganos de representación, y otra un representante a propuesta de los sindicatos más representativos en el ámbito universitario. El restante será el titular de un órgano directivo del ministerio que ejercerá como secretario. Se procurará, en todo caso, la presencia equilibrada de mujeres y hombres.",
+   "Seis miembros designados por el Presidente o Presidenta del Consejo, uno de los cuales habrá de ser una persona perteneciente a la Conferencia de Consejos Sociales de las Universidades Españolas y otra al Consejo de Estudiantes Universitario del Estado, a propuesta de estos órganos de representación, y otra un representante a propuesta de los sindicatos más representativos en el ámbito universitario. De los tres restantes, uno será el titular de un órgano directivo del ministerio que ejercerá como secretario, y otro, un profesional de reconocido prestigio. Se procurará, en todo caso, la presencia equilibrada de mujeres y hombres."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 16.2.b) LOSU: cinco miembros designados por el Presidente: uno de la Conferencia de Consejos Sociales, otro del CEUNE y otro de los sindicatos más representativos; de los dos restantes, uno es el directivo del ministerio que actúa como secretario y otro un profesional de reconocido prestigio. (Opciones resumidas respecto al examen original, sin cambiar su sentido.)",
+  "fuente": "Examen real Unizar Escala Administrativa, promoción interna (22/09/2024) · pregunta 48"
+ },
+ {
+  "id": "UZR24P_055",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según el artículo 29 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario:",
+  "opciones": [
+   "Las universidades podrán crear centros en el extranjero, que impartan enseñanzas conducentes a la obtención de títulos universitarios de carácter oficial y validez y eficacia en todo el Estado o títulos propios, siempre mediante acuerdos con otras instituciones supranacionales o extranjeras, que tendrán la estructura y el régimen establecido en la normativa aplicable.",
+   "Los centros en el extranjero podrán actuar como agentes de internacionalización de las universidades que los hayan creado, en colaboración con el Servicio Exterior del Estado, en ejercicio de las competencias de acción exterior en materia educativa previstas en su normativa específica.",
+   "La propuesta de creación y supresión de los centros en el extranjero corresponderá al Consejo de Gobierno de la universidad y se aprobará por el Gobierno del Estado, previo informe favorable de los Ministerios de Universidades y de Asuntos Exteriores, Unión Europea y Cooperación.",
+   "Todas las respuestas anteriores son incorrectas."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 29.2 LOSU (opción b). La a) es falsa porque pueden crearlos «por sí solos o mediante acuerdos», no «siempre» mediante acuerdos; la c) es falsa porque los aprueba la Comunidad Autónoma, no el Gobierno del Estado.",
+  "fuente": "Examen real Unizar Escala Administrativa, promoción interna (22/09/2024) · pregunta 55"
+ },
+ {
+  "id": "UZR24P_069",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, ¿qué estudios tienen como finalidad la adquisición de las competencias y las habilidades concernientes a la investigación dentro de un ámbito del conocimiento científico, técnico, humanístico, artístico o cultural?",
+  "opciones": [
+   "Los estudios de Grado.",
+   "Los estudios de Máster.",
+   "Los estudios de Doctorado.",
+   "Todas las respuestas anteriores son incorrectas."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 9.4 LOSU: los estudios de Doctorado.",
+  "fuente": "Examen real Unizar Escala Administrativa, promoción interna (22/09/2024) · pregunta 69"
+ },
+ {
+  "id": "UZR24P_073",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según el artículo 1.2 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, ¿qué entendemos por sistema universitario?",
+  "opciones": [
+   "El conjunto de universidades, exclusivamente públicas, y de los centros y estructuras que les sirven para el desarrollo de funciones.",
+   "El conjunto de universidades, públicas y privadas, y de los centros y estructuras que les sirven para el desarrollo de sus titulaciones.",
+   "El conjunto de universidades, públicas y privadas, y de los centros y estructuras que les sirven para el desarrollo de sus funciones.",
+   "El conjunto de universidades, exclusivamente públicas, y de los centros y estructuras que les sirven para el desarrollo de sus titulaciones."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 1.2 LOSU: universidades públicas y privadas, y los centros y estructuras que les sirven para el desarrollo de sus funciones.",
+  "fuente": "Examen real Unizar Escala Administrativa, promoción interna (22/09/2024) · pregunta 73"
+ },
+ {
+  "id": "UZ14_001",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, ¿qué instituciones se consideran universidades?",
+  "opciones": [
+   "Las que desarrollan docencia, investigación y transferencia y ofertan Grado, Máster y Doctorado en la mayoría de ramas.",
+   "Las que desarrollan docencia e investigación, aunque solo oferten títulos propios y formación a lo largo de la vida.",
+   "Solo las instituciones públicas creadas por ley autonómica que expidan títulos oficiales de Grado y Máster en todas las ramas de conocimiento.",
+   "Las que imparten al menos un título oficial de Grado en cualquier rama de conocimiento, aunque no desarrollen investigación ni transferencia."
+  ],
+  "correcta": 0,
+  "explicacion": "Art. 1.2: funciones centrales de docencia, investigación y transferencia e intercambio del conocimiento, y oferta de títulos oficiales de Grado, Máster Universitario y Doctorado en la mayoría de ramas de conocimiento.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_002",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, constituye su objeto:",
+  "opciones": [
+   "La regulación de las universidades públicas, de su personal funcionario y laboral y del régimen de acceso a sus cuerpos docentes y escalas.",
+   "La regulación del sistema universitario y de la coordinación, cooperación y colaboración entre las AAPP con competencias universitarias.",
+   "La regulación del régimen económico y financiero de las universidades privadas y de sus fundaciones y entidades dependientes.",
+   "La regulación exclusiva de las enseñanzas oficiales de Grado, Máster y Doctorado y de los procedimientos de verificación de sus planes."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 1.1 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_003",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, el sistema universitario presta y garantiza el servicio público de la educación superior universitaria mediante:",
+  "opciones": [
+   "La docencia, la gestión y la extensión universitaria.",
+   "La docencia, la investigación y la transferencia del conocimiento.",
+   "La docencia y la formación permanente del conjunto de la ciudadanía.",
+   "La investigación, la innovación y la cooperación al desarrollo."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 2.1 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_004",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, no es una función de las universidades recogida en su artículo 2.2:",
+  "opciones": [
+   "La generación de espacios de creación y difusión de pensamiento crítico.",
+   "La acreditación del profesorado de los cuerpos docentes universitarios.",
+   "La formación de la ciudadanía a través de la transmisión de los valores y principios democráticos.",
+   "La promoción de la innovación a partir del conocimiento."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 2.2: las funciones f), h) y d) sí están. La acreditación del profesorado corresponde a la ANECA y a las agencias autonómicas (art. 5.4), no es una función de las universidades.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_005",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, el ejercicio de las funciones de las universidades tendrá como referente, entre otros:",
+  "opciones": [
+   "La unidad de doctrina y la tradición académica de cada universidad.",
+   "La memoria democrática y los valores de los Objetivos de Desarrollo Sostenible.",
+   "La rentabilidad económica y la competitividad internacional.",
+   "Los criterios del Consejo de Estudiantes Universitario del Estado."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 2.3: derechos humanos y fundamentales, memoria democrática, equidad e igualdad, sostenibilidad, lucha contra el cambio climático y valores de los ODS.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_006",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, las universidades desarrollan sus funciones en régimen de autonomía en virtud del derecho fundamental reconocido en:",
+  "opciones": [
+   "El artículo 44 de la Constitución Española.",
+   "El artículo 20.1.c) de la Constitución Española.",
+   "El artículo 27.10 de la Constitución Española.",
+   "El artículo 149.1.30.ª de la Constitución Española."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 3.1 LOSU: art. 27.10 CE («Se reconoce la autonomía de las Universidades…»).",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_007",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la libertad de cátedra del profesorado se manifiesta en la libertad:",
+  "opciones": [
+   "De docencia, de investigación y de estudio.",
+   "De docencia, de evaluación y de asociación.",
+   "De docencia y de elección de los planes de estudio.",
+   "De investigación y de publicación en abierto."
+  ],
+  "correcta": 0,
+  "explicacion": "Art. 3.3 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_008",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, forma parte de la autonomía de las universidades:",
+  "opciones": [
+   "El establecimiento de sus relaciones de puestos de trabajo o plantillas, y su eventual modificación.",
+   "La aprobación de la oferta general de enseñanzas y plazas de todo el sistema.",
+   "La homologación de títulos extranjeros con los títulos oficiales españoles.",
+   "La verificación de sus propios planes de estudios oficiales."
+  ],
+  "correcta": 0,
+  "explicacion": "Art. 3.2.k). La homologación la regula el Gobierno (art. 10), la verificación es del Consejo de Universidades (art. 16) y la oferta general la aprueba la CGPU (art. 15).",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_009",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, en relación con las becas, la autonomía universitaria comprende:",
+  "opciones": [
+   "Nada, porque las becas y ayudas al estudio son competencia exclusiva del Estado y de las CCAA.",
+   "La concesión, pago y control de todas las becas de carácter general, aunque las convoque el Ministerio.",
+   "La fijación de los umbrales de renta y patrimonio y de las cuantías de las becas de carácter general del Estado.",
+   "El impulso de programas propios de becas y la colaboración en la gestión de los establecidos por las AAPP."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 3.2.ñ) LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_010",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, para el desarrollo efectivo de la autonomía universitaria, las Administraciones Públicas deberán asegurar a las universidades públicas:",
+  "opciones": [
+   "La cobertura de su déficit presupuestario.",
+   "Una financiación mínima del 1 % del PIB.",
+   "La gratuidad de las matrículas de Grado.",
+   "Su suficiencia y estabilidad financieras."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 3.4 LOSU, conforme al título IX.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_011",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, en el ejercicio de su autonomía, las universidades deberán:",
+  "opciones": [
+   "Pedir autorización previa a la Comunidad Autónoma para elegir, designar o cesar a sus órganos unipersonales de gobierno.",
+   "Rendir cuentas a la sociedad del uso de sus medios, con una gestión transparente y un servicio público de calidad.",
+   "Publicar sus cuentas en el Boletín Oficial del Estado cada trimestre y remitirlas al Tribunal de Cuentas cada mes.",
+   "Someter su presupuesto anual y sus modificaciones a la aprobación previa del Ministerio que tenga las competencias en universidades."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 3.5 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_012",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la autonomía de las universidades comprende el desarrollo de:",
+  "opciones": [
+   "Las normas de convivencia y los mecanismos de mediación para la solución alternativa de los conflictos.",
+   "Los criterios generales de convalidación de estudios extranjeros.",
+   "Los requisitos básicos para crear universidades.",
+   "El régimen sancionador del estudiantado de todo el sistema universitario."
+  ],
+  "correcta": 0,
+  "explicacion": "Art. 3.2.r). Los criterios de convalidación y los requisitos básicos de creación los fija el Gobierno (arts. 10 y 4.2).",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_013",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, las universidades de especiales características se crean o reconocen:",
+  "opciones": [
+   "Por real decreto del Consejo de Ministros, a propuesta del Ministerio y de acuerdo con la Comunidad Autónoma, previo informe del Consejo de Universidades.",
+   "Por ley de las Cortes Generales, a propuesta del Gobierno y de acuerdo con el Consejo de Gobierno de la CA, previo informe preceptivo de la CGPU.",
+   "Por ley de la Asamblea Legislativa de la Comunidad Autónoma, a propuesta de su Consejo de Gobierno, previo informe preceptivo del Consejo de Estado.",
+   "Por orden del Ministerio de Universidades, de acuerdo con el Consejo de Gobierno de la Comunidad Autónoma, previo informe favorable de la ANECA."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 4.1.b) LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_014",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, ¿a quién corresponde otorgar la autorización para el inicio de las actividades de una universidad?",
+  "opciones": [
+   "A la Conferencia General de Política Universitaria.",
+   "Al Consejo de Universidades.",
+   "A los órganos competentes de la Comunidad Autónoma en la que radique.",
+   "Al Ministerio de Universidades."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 4.2 LOSU: la CA autoriza el inicio una vez comprobados los requisitos, y supervisa y controla su cumplimiento.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_015",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, el incumplimiento grave de las condiciones y requisitos de la autorización de una universidad será causa de:",
+  "opciones": [
+   "La revocación de la autorización.",
+   "La intervención por el Ministerio.",
+   "Su fusión con otra universidad.",
+   "Una sanción económica."
+  ],
+  "correcta": 0,
+  "explicacion": "Art. 4.2 LOSU: revocación, en los términos que se establezcan reglamentariamente.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_016",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, no es un requisito para la creación y reconocimiento de las universidades recogido en su artículo 4.3:",
+  "opciones": [
+   "Contar con planes que garanticen la igualdad de género en todas sus actividades.",
+   "Contar con un mínimo de veinte titulaciones oficiales de Grado.",
+   "Contar con medidas de prevención y respuesta frente a la violencia, la discriminación o el acoso.",
+   "Contar con medidas para la corrección de la brecha salarial entre mujeres y hombres."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 4.3: igualdad de género, brecha salarial, accesibilidad y ajustes razonables, y prevención frente a violencia, discriminación y acoso (Ley 3/2022 de convivencia universitaria). El número de titulaciones no figura en este artículo.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_017",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, las medidas de prevención y respuesta frente a la violencia, la discriminación o el acoso exigidas para crear universidades son las amparadas en:",
+  "opciones": [
+   "La Ley 3/2022, de 24 de febrero, de convivencia universitaria.",
+   "La Ley 31/1995, de Prevención de Riesgos Laborales.",
+   "El Real Decreto 822/2021.",
+   "La Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres."
+  ],
+  "correcta": 0,
+  "explicacion": "Art. 4.3 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_018",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la promoción y el aseguramiento de la calidad del sistema universitario es responsabilidad:",
+  "opciones": [
+   "Exclusiva de cada universidad, que la ejerce a través de su Consejo Social y de su Claustro.",
+   "Del Consejo de Universidades, previo informe de la Conferencia General de Política Universitaria.",
+   "Exclusiva de la ANECA, que la ejerce en todo el territorio sin intervención de las agencias autonómicas.",
+   "Compartida por las universidades, las agencias de evaluación y las AAPP competentes."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 5.2 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_019",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, las funciones de acreditación y evaluación del profesorado universitario corresponden a:",
+  "opciones": [
+   "La ANECA exclusivamente, aunque las CCAA tengan agencias propias inscritas en registros europeos.",
+   "El Consejo de Universidades y la Conferencia General de Política Universitaria, de forma conjunta.",
+   "La ANECA y las agencias autonómicas inscritas en el Registro Europeo de Agencias de Calidad (EQAR).",
+   "Las universidades, mediante las comisiones de selección y de reclamaciones previstas en sus Estatutos."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 5.4 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_020",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, las agencias de evaluación deberán contar con un plan de igualdad relativo a su organización cuando tengan:",
+  "opciones": [
+   "Más de 100 personas trabajadoras.",
+   "Más de 250 personas trabajadoras.",
+   "Cualquier número de personas trabajadoras.",
+   "Más de 50 personas trabajadoras."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 5.4 LOSU: más de 50 personas trabajadoras (además, todas deben tener medidas de igualdad en sus procesos de evaluación).",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_021",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, el aseguramiento de la calidad se hará efectivo mediante los procedimientos de evaluación, certificación y acreditación que establezca:",
+  "opciones": [
+   "El Gobierno, mediante real decreto, previo informe de la CGPU.",
+   "La ANECA mediante resolución.",
+   "Cada Comunidad Autónoma por decreto.",
+   "El Consejo de Universidades mediante acuerdo."
+  ],
+  "correcta": 0,
+  "explicacion": "Art. 5.2 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_022",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, las universidades garantizarán la calidad académica de las actividades de sus centros a través de:",
+  "opciones": [
+   "Las encuestas del Consejo de Estudiantes Universitario del Estado.",
+   "Los sistemas internos de garantía de calidad.",
+   "La inspección educativa de la Comunidad Autónoma.",
+   "La auditoría anual de la Intervención General."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 5.3 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_023",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la docencia universitaria:",
+  "opciones": [
+   "Debe impartirse siempre de forma presencial, salvo en los títulos propios y en la formación a lo largo de la vida.",
+   "Será preferentemente virtual en los títulos de Máster Universitario y presencial en los de Grado y Doctorado.",
+   "Será preferentemente presencial, y también podrá ser virtual o híbrida.",
+   "Solo puede ser virtual o híbrida en los títulos propios autorizados expresamente por la Comunidad Autónoma."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 6.1 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_024",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la docencia, respecto del personal docente e investigador, constituye:",
+  "opciones": [
+   "Un derecho, pero no un deber.",
+   "Un derecho y un deber.",
+   "Un deber, pero no un derecho.",
+   "Una función delegable en el personal técnico."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 6.1 LOSU: derecho y deber del PDI, sin más límites que los de la Constitución, las leyes y la organización de las enseñanzas.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_025",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, los títulos propios podrán establecerse conjuntamente:",
+  "opciones": [
+   "Entre universidades y la Administración Pública, para atender a determinados colectivos.",
+   "Solo entre universidades españolas, siempre que pertenezcan a la misma Comunidad Autónoma.",
+   "Solo con universidades de la Unión Europea que formen parte de una alianza interuniversitaria reconocida.",
+   "Únicamente con empresas privadas que financien al menos la mitad del coste de la titulación."
+  ],
+  "correcta": 0,
+  "explicacion": "Art. 6.6 LOSU: las titulaciones pueden ser conjuntas entre universidades españolas o con extranjeras; los títulos propios, además, con la Administración Pública.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_026",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la inscripción de los títulos universitarios oficiales en el Registro de Universidades, Centros y Títulos:",
+  "opciones": [
+   "Tiene efectos meramente informativos, porque el título es oficial desde que lo aprueba el Consejo de Gobierno de la universidad.",
+   "Solo es necesaria para los títulos de Doctorado y para los títulos conjuntos con universidades extranjeras.",
+   "Tiene efectos constitutivos respecto de la creación del título y supone considerarlo inicialmente acreditado.",
+   "Es obligatoria para las universidades públicas y voluntaria para las privadas, que pueden inscribirlos a efectos informativos."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 7.3 LOSU. Los títulos no oficiales pueden inscribirse a efectos informativos.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_027",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la formación a lo largo de la vida podrá desarrollarse mediante distintas modalidades, incluidas:",
+  "opciones": [
+   "Microcredenciales, micromódulos u otros programas de corta duración.",
+   "Solo cursos de verano.",
+   "Títulos oficiales de Grado a tiempo parcial.",
+   "Únicamente títulos de Máster propio."
+  ],
+  "correcta": 0,
+  "explicacion": "Art. 7.5 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_028",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, los títulos universitarios oficiales serán expedidos:",
+  "opciones": [
+   "En nombre del Rey, por el Rector o Rectora de la universidad.",
+   "Por el Secretario General de la universidad.",
+   "Por el Presidente de la Comunidad Autónoma.",
+   "Por el Ministerio de Universidades."
+  ],
+  "correcta": 0,
+  "explicacion": "Art. 8.1 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_029",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la verificación del plan de estudios de un título universitario oficial corresponde a:",
+  "opciones": [
+   "La Comunidad Autónoma.",
+   "La agencia de calidad correspondiente.",
+   "El Consejo de Universidades.",
+   "La Conferencia General de Política Universitaria."
+  ],
+  "correcta": 2,
+  "explicacion": "Arts. 8.2 y 16.1.e) LOSU. La agencia emite informe favorable sobre la memoria y la CA informa e implanta.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_030",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, una vez establecido el carácter oficial del título e inscrito en el RUCT, ¿quién ordenará publicar el plan de estudios en el BOE y en el diario oficial de la Comunidad Autónoma?",
+  "opciones": [
+   "El Rector o Rectora.",
+   "El Consejo de Universidades.",
+   "El Gobierno.",
+   "La agencia de calidad."
+  ],
+  "correcta": 0,
+  "explicacion": "Art. 8.3 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_031",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, las directrices y condiciones para la obtención y expedición de los títulos universitarios oficiales las establece el Gobierno, mediante real decreto, previo informe de:",
+  "opciones": [
+   "La ANECA.",
+   "El Consejo de Estado.",
+   "La CGPU y el Consejo de Universidades.",
+   "El Consejo de Estudiantes Universitario del Estado."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 8.1 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_032",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, las enseñanzas universitarias oficiales se estructuran en:",
+  "opciones": [
+   "Dos ciclos: Grado y Posgrado.",
+   "Tres ciclos: Diplomatura, Licenciatura y Doctorado.",
+   "Tres ciclos: Grado, Máster Universitario y Doctorado.",
+   "Cuatro ciclos: Grado, Máster, Doctorado y formación permanente."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 9.1 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_033",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, los estudios de Grado tienen como finalidad:",
+  "opciones": [
+   "La adquisición de las competencias y habilidades concernientes a la investigación en un ámbito determinado.",
+   "La formación avanzada, de carácter especializado temáticamente, dirigida a la especialización académica o profesional.",
+   "Una formación básica y generalista en una disciplina determinada.",
+   "La iniciación en tareas de investigación dentro de un ámbito del conocimiento científico o técnico."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 9.2 LOSU. La formación avanzada es propia del Máster (9.3) y las competencias de investigación, del Doctorado (9.4).",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_034",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, las prácticas académicas externas en los estudios de Grado y Máster Universitario:",
+  "opciones": [
+   "Solo pueden realizarse en entidades públicas o en empresas con convenio firmado con la Comunidad Autónoma.",
+   "Son una actividad plenamente formativa que complementa la formación académica.",
+   "Son obligatorias en todos los títulos de Grado y Máster, con una duración mínima fijada por cada universidad.",
+   "Tienen naturaleza laboral y dan derecho a una retribución mínima fijada por el Gobierno mediante real decreto."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 9.5 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_035",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, el doctorado con mención industrial:",
+  "opciones": [
+   "Lo regula cada universidad sin intervención del Gobierno.",
+   "Solo puede desarrollarse en empresas públicas.",
+   "Requiere en todo caso un convenio con la universidad.",
+   "No puede desarrollarse mediante contrato predoctoral."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 9.7 LOSU: requiere convenio y puede desarrollarse mediante el contrato predoctoral del art. 21 de la Ley 14/2011.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_036",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, los criterios para la obtención del título de Doctor o Doctora los aprueba:",
+  "opciones": [
+   "El Gobierno, por real decreto, previo informe del Consejo de Universidades.",
+   "La Comunidad Autónoma competente, previo informe de su agencia de calidad inscrita en el EQAR.",
+   "La ANECA, de acuerdo con los criterios europeos de aseguramiento de la calidad del doctorado.",
+   "Cada universidad en sus Estatutos o normas de organización y funcionamiento, sin necesidad de criterios estatales."
+  ],
+  "correcta": 0,
+  "explicacion": "Art. 9.7 LOSU. Los estudios se organizan según los Estatutos de cada universidad, pero de acuerdo con esos criterios del Gobierno.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_037",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, entre las estrategias de innovación docente que pueden desarrollar las universidades en las enseñanzas oficiales figuran:",
+  "opciones": [
+   "Los títulos sin créditos ECTS.",
+   "Los títulos oficiales sin verificación previa.",
+   "Los títulos oficiales con itinerario abierto, mención dual y dobles titulaciones.",
+   "La supresión de las prácticas externas."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 9.8 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_038",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, los criterios generales de convalidación de estudios cursados en centros extranjeros deben ajustarse, entre otros, al Convenio sobre reconocimiento de cualificaciones relativas a la educación superior en la Región Europea, hecho en:",
+  "opciones": [
+   "Bolonia el 19 de junio de 1999.",
+   "Lisboa el 11 de abril de 1997.",
+   "Bruselas el 1 de enero de 2000.",
+   "París el 25 de mayo de 1998."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 10.a) LOSU: Convenio de Lisboa de 11/04/1997 (número 165 del Consejo de Europa).",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_039",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, los títulos de Grado expedidos por universidades de Estados miembros de la Unión Europea:",
+  "opciones": [
+   "Son equivalentes, a todos los efectos, a los expedidos por universidades españolas.",
+   "Requieren superar una prueba de conjunto en una universidad española para tener efectos profesionales.",
+   "Deben homologarse siempre por el Ministerio, previo informe del Consejo de Universidades, para surtir efectos en España.",
+   "Solo tienen efectos académicos, salvo que se obtenga la declaración de equivalencia a nivel de Grado."
+  ],
+  "correcta": 0,
+  "explicacion": "Art. 10.c) LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_040",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, las condiciones para el reconocimiento académico de la experiencia laboral o profesional las regula:",
+  "opciones": [
+   "La Comunidad Autónoma.",
+   "El Servicio Público de Empleo.",
+   "Cada universidad libremente.",
+   "El Gobierno, previo informe del Consejo de Universidades."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 10.d) LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_041",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, las actividades de investigación y de transferencia del personal docente e investigador:",
+  "opciones": [
+   "No se tienen en cuenta en su evaluación, que se basa solo en la docencia y en la gestión universitaria.",
+   "Solo cuentan para el profesorado laboral, y no para el de los cuerpos docentes universitarios.",
+   "Son incompatibles con la docencia a tiempo completo salvo autorización expresa del Consejo de Gobierno.",
+   "Son conceptos evaluables a efectos retributivos y de promoción."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 11.6 LOSU. Además, la interdisciplinariedad es un mérito (11.7).",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_042",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, respecto de la investigación, el personal docente e investigador:",
+  "opciones": [
+   "No tiene el deber de investigar, porque la investigación es un derecho del PDI, pero no un deber.",
+   "Solo puede investigar si no tiene asignada docencia en el curso académico correspondiente.",
+   "Debe dedicarle siempre la misma intensidad, fijada en el plan de dedicación aprobado por su departamento.",
+   "Podrá investigar con intensidades distintas a lo largo de su trayectoria."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 11.2 LOSU: la investigación es derecho y deber del PDI.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_043",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, el conocimiento científico tendrá la consideración de:",
+  "opciones": [
+   "Bien patrimonial de la universidad.",
+   "Secreto empresarial hasta su publicación.",
+   "Bien común.",
+   "Bien de dominio público estatal."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 12.1 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_044",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, el personal docente e investigador deberá depositar la versión final aceptada para publicación y los datos asociados en repositorios de acceso abierto:",
+  "opciones": [
+   "De forma simultánea a la fecha de publicación.",
+   "Solo si la investigación tuvo financiación pública europea.",
+   "Un año después de la publicación.",
+   "En el plazo de seis meses desde la publicación."
+  ],
+  "correcta": 0,
+  "explicacion": "Art. 12.2 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_045",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, los datos de investigación deberán seguir los principios FAIR, es decir, ser:",
+  "opciones": [
+   "Fiables, anónimos, íntegros y reservados.",
+   "Financiados, auditados, inventariados y registrados.",
+   "Formales, abiertos, independientes y revisados.",
+   "Fáciles de encontrar, accesibles, interoperables y reutilizables."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 12.5 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_046",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la composición de las comisiones de evaluación y selección de las convocatorias de fomento de la investigación se ajustará:",
+  "opciones": [
+   "A lo que decida cada Comunidad Autónoma.",
+   "A una mayoría de catedráticos.",
+   "Al principio de composición equilibrada entre hombres y mujeres.",
+   "A una presencia mínima del 60 % de mujeres."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 13.2 LOSU: composición equilibrada y mecanismos para evitar los sesgos de género.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_047",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, son los órganos de cooperación y coordinación entre las universidades y las AAPP con competencias en política universitaria:",
+  "opciones": [
+   "Los Consejos Sociales y los Claustros.",
+   "El Consejo de Universidades y el Consejo de Estudiantes Universitario del Estado.",
+   "La Conferencia General de Política Universitaria y el Consejo de Universidades.",
+   "La ANECA y las agencias autonómicas."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 14.1 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_048",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la Conferencia General de Política Universitaria está presidida por:",
+  "opciones": [
+   "El Presidente del Gobierno.",
+   "El Secretario General de Universidades.",
+   "Un Rector elegido por la Conferencia de Rectores.",
+   "El Ministro o Ministra de Universidades."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 15.2 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_049",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, forman parte de la Conferencia General de Política Universitaria:",
+  "opciones": [
+   "Los Presidentes de los Consejos Sociales y los Rectores de las universidades públicas de cada Comunidad.",
+   "Los Rectores y Rectoras de las universidades públicas y privadas, bajo la presidencia del Ministro o Ministra.",
+   "Los responsables de educación universitaria de los Consejos de Gobierno de las CCAA.",
+   "Representantes del estudiantado elegidos por el Consejo de Estudiantes Universitario del Estado."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 15.2 LOSU. Los Rectores forman parte del Consejo de Universidades (art. 16.2).",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_050",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, ¿qué órgano aprueba, para cada curso, la oferta general de enseñanzas y plazas de las titulaciones oficiales del sistema universitario?",
+  "opciones": [
+   "Cada Comunidad Autónoma.",
+   "El Ministerio de Universidades.",
+   "El Consejo de Universidades.",
+   "La Conferencia General de Política Universitaria."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 15.1.e) LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_051",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la organización y el funcionamiento de la Conferencia General de Política Universitaria se establecerán:",
+  "opciones": [
+   "En los Estatutos de cada universidad.",
+   "Por orden ministerial.",
+   "Por real decreto del Consejo de Ministros.",
+   "En su reglamento interno, en el marco de la Ley 40/2015."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 15.3 LOSU. El Consejo de Universidades, en cambio, se regula por real decreto del Consejo de Ministros (art. 16.3).",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_052",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, el Consejo de Universidades es:",
+  "opciones": [
+   "El órgano de participación, deliberación y consulta del estudiantado universitario ante el Ministerio de Universidades.",
+   "El órgano de cooperación y coordinación de la política universitaria entre las distintas Administraciones Públicas.",
+   "El órgano de gobierno y representación de cada universidad pública, presidido por su Rector o Rectora.",
+   "El órgano de coordinación académica del sistema universitario y de cooperación, consulta y propuesta."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 16.1 LOSU. La coordinación de la política universitaria entre AAPP es de la CGPU (art. 15).",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_053",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, en los asuntos del Consejo de Universidades que afecten en exclusiva a las universidades públicas tendrán derecho a voto:",
+  "opciones": [
+   "Solo los Rectores y Rectoras de las universidades públicas, sin el Presidente ni los miembros designados.",
+   "El Presidente, los Rectores de universidades públicas y los cinco miembros designados.",
+   "Todos los miembros del Consejo, incluidos los Rectores y Rectoras de las universidades privadas.",
+   "El Presidente y los Rectores de las universidades públicas, pero no los miembros designados por el Presidente."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 16.3 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_054",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, en la composición del Consejo de Estudiantes Universitario del Estado se garantizará la presencia equilibrada de mujeres y hombres, de forma que incluya como mínimo:",
+  "opciones": [
+   "Un cincuenta por ciento de mujeres.",
+   "Un cuarenta por ciento de cada uno de los sexos.",
+   "Un veinticinco por ciento de cada uno de los sexos.",
+   "Un treinta por ciento de cada uno de los sexos."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 17.4 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_055",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, en el Consejo de Estudiantes Universitario del Estado actuará como Vicepresidente o Vicepresidenta primera:",
+  "opciones": [
+   "Un representante del estudiantado.",
+   "El Secretario o Secretaria General de Universidades.",
+   "El Presidente de la Conferencia de Rectores.",
+   "El Ministro o Ministra de Universidades."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 17.4 LOSU: lo preside el Ministro/a; la vicepresidencia primera es del Secretario/a General de Universidades y la segunda corresponde al estudiantado.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_056",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, para que sus campus sean climáticamente sostenibles, las universidades desarrollarán:",
+  "opciones": [
+   "Una auditoría energética anual.",
+   "Un Plan de Movilidad Sostenible obligatorio.",
+   "Una Estrategia de Mitigación y Adaptación al Cambio Climático.",
+   "Un Plan de Residuos Cero."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 18.2 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_057",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, las universidades impulsarán el voluntariado universitario de conformidad con:",
+  "opciones": [
+   "Sus Estatutos exclusivamente, porque el voluntariado universitario no tiene regulación estatal ni autonómica.",
+   "La Ley 14/2011, de 1 de junio, de la Ciencia, la Tecnología y la Innovación, y sus normas de desarrollo.",
+   "La Ley 45/2015, de Voluntariado, y la normativa autonómica.",
+   "La Ley 3/2022, de 24 de febrero, de convivencia universitaria, y los Estatutos de cada universidad."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 18.5 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_058",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la creación y transmisión de la cultura universitaria en toda su diversidad constituye:",
+  "opciones": [
+   "Una actividad reservada a los colegios mayores.",
+   "Una competencia exclusiva de las CCAA.",
+   "Una función complementaria y voluntaria.",
+   "Una misión fundamental de la Universidad."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 19.1 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_059",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, respecto de su patrimonio histórico, artístico, cultural y documental, las universidades:",
+  "opciones": [
+   "Deberán registrar y catalogar con criterios científicos los bienes que lo forman.",
+   "No tienen obligaciones específicas, porque su protección corresponde a la Administración del Estado.",
+   "Podrán enajenarlo libremente, previo acuerdo del Consejo Social y autorización de la Comunidad Autónoma.",
+   "Deberán cederlo al Estado para su inclusión en el Inventario General de Bienes Muebles del Patrimonio Histórico."
+  ],
+  "correcta": 0,
+  "explicacion": "Art. 21.1 LOSU. Además lo harán accesible (exposiciones y museos) y digitalizarán progresivamente sus archivos y fondos bibliotecarios.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_060",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la ordenación y organización de actividades y competiciones deportivas en el ámbito de cada universidad corresponde:",
+  "opciones": [
+   "Al Consejo de Estudiantes.",
+   "A las propias universidades.",
+   "A las federaciones deportivas autonómicas.",
+   "Al Consejo Superior de Deportes."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 22.2 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_061",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la Estrategia de Internacionalización del Sistema Universitario la aprobará:",
+  "opciones": [
+   "Cada universidad, mediante acuerdo de su Consejo de Gobierno y previo informe del Consejo Social.",
+   "El Consejo de Universidades, previo informe de la Conferencia General de Política Universitaria.",
+   "El Gobierno, con las CCAA y las universidades.",
+   "La Conferencia General de Política Universitaria, a propuesta del Ministerio de Asuntos Exteriores."
+  ],
+  "correcta": 2,
+  "explicacion": "Art. 24.1 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_062",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la implantación de los planes o estrategias de internacionalización de las universidades y su nivel de cumplimiento constituirán:",
+  "opciones": [
+   "Una obligación sancionable.",
+   "Criterios para la financiación por objetivos.",
+   "Un requisito para crear títulos oficiales.",
+   "Un mérito para la elección del Rector."
+  ],
+  "correcta": 1,
+  "explicacion": "Art. 24.2 LOSU, de acuerdo con el art. 56.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_063",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, las universidades incentivarán los doctorados en:",
+  "opciones": [
+   "Cotutela internacional.",
+   "Colaboración con la Administración Local.",
+   "Modalidad exclusivamente virtual.",
+   "Régimen de mención dual."
+  ],
+  "correcta": 0,
+  "explicacion": "Art. 26.2 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_064",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, los programas de movilidad financiados con fondos de la Unión Europea que deben promoverse y difundirse, con particular referencia a:",
+  "opciones": [
+   "El programa Fulbright.",
+   "El programa Séneca.",
+   "El programa Horizonte Europa exclusivamente.",
+   "El programa Erasmus+."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 27.2 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_065",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, en materia de atracción de talento, el Gobierno agilizará y simplificará los trámites de homologación y declaración de equivalencia atendiendo al principio de:",
+  "opciones": [
+   "Territorialidad.",
+   "Subsidiariedad.",
+   "Jerarquía.",
+   "Reciprocidad."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 28.2 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ },
+ {
+  "id": "UZ14_066",
+  "bloque": "especifica",
+  "ambito": "estatal",
+  "tema": 14,
+  "tema_nombre": "LOSU (I): disposiciones generales, funciones, autonomía, calidad, enseñanzas, investigación, cooperación, sociedad e internacionalización",
+  "pregunta": "Según la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, las universidades fomentarán actividades orientadas al cumplimiento de los Objetivos de Desarrollo Sostenible en el marco de:",
+  "opciones": [
+   "La selección de su personal docente e investigador y de su personal técnico, de gestión y de administración.",
+   "La gestión de su patrimonio histórico, artístico y cultural, y de sus bibliotecas y archivos universitarios.",
+   "La acreditación institucional de sus centros y la evaluación de sus titulaciones oficiales por las agencias.",
+   "La cooperación internacional universitaria para la solidaridad y el desarrollo."
+  ],
+  "correcta": 3,
+  "explicacion": "Art. 30 LOSU.",
+  "fuente": "Elaborada a partir de la LO 2/2023 consolidada (BOE 02/08/2024)"
+ }
+]
